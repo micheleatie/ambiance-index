@@ -10345,6 +10345,313 @@
           "shadow_aspect:semi-obscur": "Au rez-de-chaussée, le vestibule peu éclairé précède la cage d’escalier puis la salle de lecture à grandes fenêtres."
         }
       }
+    },
+    {
+      "id": "hikma_dandaji",
+      "name": "Complexe communautaire Hikma",
+      "architect_or_period": "Mariam Issoufou Architects (atelier masōmī) et Studio Chahar",
+      "location": "Dandaji, Niger",
+      "year": "2018",
+      "physical_tags": [
+        "material_aspect:terre"
+      ],
+      "subjective_tags": [
+        "atmosphere_effect:studieux",
+        "symbolic_atmosphere:rituel"
+      ],
+      "keywords_fr": [
+        "bibliothèque communautaire",
+        "mosquée",
+        "adobe",
+        "blocs de terre comprimée",
+        "prière",
+        "lecture"
+      ],
+      "sources": [
+        "https://studiochahar.com/hikma-complex/",
+        "https://awards.holcimfoundation.org/past-winners/hikma-complex",
+        "https://www.peeb.build/imglib/downloads/PEEB_Eco-mat%C3%A9riaux%20locaux%20au%20Niger%20%E2%80%93%20Etat%20des%20lieux%20et%20recommandations.pdf#page=36"
+      ],
+      "intention_tags": [
+        "site_intention:reconvertir l'existant",
+        "social_intention:étudier",
+        "social_intention:rassembler"
+      ],
+      "ambiance": {
+        "description": "On vient lire et étudier dans l’ancienne mosquée en terre, à quelques pas de la nouvelle salle de prière.",
+        "expressions": [
+          "lecture dans l’ancienne mosquée",
+          "murs en terre de la bibliothèque",
+          "proximité de la salle de prière"
+        ],
+        "tag_context": {
+          "material_aspect:terre": "La bibliothèque conserve les murs en adobe de l’ancienne mosquée. La nouvelle mosquée emploie des blocs de terre comprimée.",
+          "atmosphere_effect:studieux": "La bibliothèque installe la lecture et l’étude dans l’ancienne mosquée.",
+          "symbolic_atmosphere:rituel": "La nouvelle salle de prière maintient le culte à côté de la bibliothèque.",
+          "site_intention:reconvertir l'existant": "L’ancienne mosquée est restaurée et aménagée en bibliothèque communautaire."
+        }
+      }
+    },
+    {
+      "id": "bibliotheque_muyinga",
+      "name": "Bibliothèque de Muyinga",
+      "architect_or_period": "BC architects & studies",
+      "location": "Muyinga, Burundi",
+      "year": "2012",
+      "physical_tags": [
+        "material_aspect:terre",
+        "light_aspect:filtrée",
+        "light_device:perforation",
+        "thermal_context:ventilé",
+        "threshold:porche"
+      ],
+      "subjective_tags": [
+        "atmosphere_effect:studieux",
+        "affective_effect:abrité"
+      ],
+      "keywords_fr": [
+        "lecture",
+        "blocs de terre comprimée",
+        "tuiles de terre cuite",
+        "ajours",
+        "ventilation traversante",
+        "débord de toit"
+      ],
+      "sources": [
+        "https://www.archdaily.com/467129/library-of-muyinga-bc-architects",
+        "https://arquitecturaviva.com/works/library-for-the-community-of-muyinga",
+        "https://lup.lub.lu.se/luur/download?fileOId=9116915&func=downloadFile&recordOId=9096037#page=87"
+      ],
+      "intention_tags": [
+        "climate_intention:ventiler naturellement",
+        "climate_intention:protéger du soleil",
+        "social_intention:étudier"
+      ],
+      "ambiance": {
+        "description": "Sous le débord du toit, un passage ombragé longe la bibliothèque, où des ajours dans les murs de terre laissent passer l’air et le jour.",
+        "expressions": [
+          "passage à l’ombre du débord de toit",
+          "jour à travers les ajours en partie haute",
+          "air traversant la salle de lecture"
+        ],
+        "tag_context": {
+          "light_aspect:filtrée": "Dans la salle de lecture, le jour passe par les ajours ménagés en partie haute dans les murs en blocs de terre comprimée.",
+          "light_device:perforation": "Les intervalles laissés entre les blocs de terre, en haut des murs de la bibliothèque, forment des prises de jour et des passages d’air.",
+          "thermal_context:ventilé": "Les ajours en partie haute permettent à l’air de traverser la salle de lecture sans équipement mécanique.",
+          "threshold:porche": "Le passage couvert longe la bibliothèque entre la cour et la salle de lecture.",
+          "climate_intention:protéger du soleil": "Le débord du toit ombrage le passage et la façade de la bibliothèque."
+        },
+        "tag_labels": {
+          "light_aspect:filtrée": "Jour filtré par les ajours des murs",
+          "light_device:perforation": "Ajours entre les blocs de terre",
+          "thermal_context:ventilé": "Ventilation traversante de la salle de lecture"
+        }
+      }
+    },
+    {
+      "id": "sala_beckett_poblenou",
+      "name": "Sala Beckett – Obrador Internacional de Dramatúrgia",
+      "architect_or_period": "Flores & Prats (Ricardo Flores et Eva Prats)",
+      "location": "Barcelone, Espagne",
+      "year": "2016",
+      "physical_tags": [
+        "material_aspect:patiné"
+      ],
+      "subjective_tags": [
+        "memory_effect:strate",
+        "affective_effect:convivial"
+      ],
+      "keywords_fr": [
+        "théâtre",
+        "coopérative ouvrière",
+        "patine",
+        "carreaux de ciment",
+        "réemploi",
+        "bar de quartier",
+        "Poblenou"
+      ],
+      "sources": [
+        "https://floresprats.com/books/sala-beckett-international-drama-centre/",
+        "https://www.salabeckett.cat/es/activitat-resta/antigua-cooperativa-centro-creacion-teatral/",
+        "https://floresprats.com/wordpress/wp-content/uploads/2022/10/4.PUB_SALA_BECKETT_84.pdf#page=5"
+      ],
+      "intention_tags": [
+        "site_intention:reconvertir l'existant",
+        "material_intention:réemployer",
+        "social_intention:rassembler"
+      ],
+      "ambiance": {
+        "description": "Dans l’ancienne coopérative, les portes et les carreaux récupérés ponctuent le parcours entre le bar du quartier et les salles de théâtre.",
+        "expressions": [
+          "portes récupérées de la coopérative",
+          "carreaux conservés",
+          "passage du bar aux salles de théâtre"
+        ],
+        "tag_context": {
+          "material_aspect:patiné": "Les boiseries et revêtements conservés rendent visibles les marques d’usage de l’ancienne coopérative.",
+          "memory_effect:strate": "Des portes, des carrelages et des moulures de la coopérative subsistent dans les locaux du théâtre.",
+          "affective_effect:convivial": "Au rez-de-chaussée, le bar offre un lieu de rencontre ouvert sur la vie du quartier.",
+          "material_intention:réemployer": "Les architectes ont inventorié les sols en carreaux et les menuiseries avant de les conserver ou de les réinstaller dans le nouveau programme."
+        },
+        "tag_labels": {
+          "memory_effect:strate": "Traces de l’ancienne coopérative"
+        }
+      }
+    },
+    {
+      "id": "the_arc_green_school",
+      "name": "The Arc at Green School",
+      "architect_or_period": "IBUKU, avec Jörg Stamm (concept) et Atelier One (ingénierie)",
+      "location": "Sibang Kaja, Bali, Indonésie",
+      "year": "2021",
+      "physical_tags": [
+        "spatial_device:toiture",
+        "thermal_context:ventilé"
+      ],
+      "subjective_tags": [
+        "affective_effect:abrité"
+      ],
+      "keywords_fr": [
+        "gymnase",
+        "bambou",
+        "arc",
+        "coque réticulée",
+        "grande portée",
+        "ombrage",
+        "ventilation naturelle"
+      ],
+      "sources": [
+        "https://ibuku.com/rise-of-the-arc/",
+        "https://www.atelierone.com/green-school-gymnasium",
+        "https://the.akdn/en/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/the-arc-at-green-school"
+      ],
+      "intention_tags": [
+        "climate_intention:ventiler naturellement",
+        "climate_intention:protéger du soleil",
+        "structure_intention:franchir",
+        "structure_intention:montrer la structure",
+        "social_intention:rassembler"
+      ],
+      "ambiance": {
+        "description": "Sous les grandes arches de bambou, le terrain de sport est à l’ombre du toit et reste ouvert à l’air sur ses côtés.",
+        "expressions": [
+          "grandes arches de bambou",
+          "terrain couvert ouvert sur les côtés",
+          "air traversant le gymnase"
+        ],
+        "tag_context": {
+          "spatial_device:toiture": "Une toiture à larges débords couvre le gymnase, dont les côtés restent ouverts.",
+          "thermal_context:ventilé": "L’air traverse le gymnase par ses côtés ouverts. Des ouvertures en toiture favorisent aussi la circulation de l’air.",
+          "climate_intention:protéger du soleil": "Les débords de toiture abritent du soleil l’aire de sport et ses bords.",
+          "structure_intention:franchir": "Les arches en bambou franchissent environ 19 mètres au-dessus de l’aire de sport, sans poteau au milieu."
+        },
+        "tag_labels": {
+          "thermal_context:ventilé": "Ventilation naturelle du gymnase ouvert"
+        }
+      }
+    },
+    {
+      "id": "parque_educativo_saberes_ancestrales",
+      "name": "Parc éducatif Saberes Ancestrales",
+      "architect_or_period": "Mauricio Valencia, Diana Herrera, Lucas Serna et Farhid Maya",
+      "location": "Vigía del Fuerte, Colombie",
+      "year": "2014",
+      "physical_tags": [
+        "material_aspect:bois",
+        "spatial_device:toiture",
+        "path_aspect:progressif",
+        "thermal_context:ventilé"
+      ],
+      "subjective_tags": [
+        "affective_effect:abrité",
+        "affective_effect:convivial"
+      ],
+      "keywords_fr": [
+        "Atrato",
+        "plaine inondable",
+        "pilotis",
+        "patio couvert",
+        "rampe-gradin",
+        "ventilation traversante",
+        "façade ajourée"
+      ],
+      "sources": [
+        "https://iqd.it/en/architecture/the-park-of-ancestral-knowledge-mauricio-valencia-diana-herrera-lucas-serna-farhid-maya-per-iqd/",
+        "https://agenciadenoticias.unal.edu.co/detalle/parque-en-vigia-del-fuerte-gana-lapiz-de-acero",
+        "https://www.elcolombiano.com/amp/historico/un_parque_hecho_de_las_memorias-NXEC_298603"
+      ],
+      "intention_tags": [
+        "climate_intention:protéger du soleil",
+        "climate_intention:ventiler naturellement",
+        "social_intention:rassembler",
+        "social_intention:apprendre"
+      ],
+      "ambiance": {
+        "description": "Depuis la place, une rampe monte vers un patio à l’abri de la pluie entre deux bâtiments sur pilotis au bord de l’Atrato.",
+        "expressions": [
+          "rampe qui sert aussi de gradin",
+          "patio abrité de la pluie",
+          "air traversant les façades ajourées"
+        ],
+        "tag_context": {
+          "material_aspect:bois": "Les façades des deux volumes sont habillées de bois traité et ajourées pour laisser passer l’air.",
+          "spatial_device:toiture": "Entre les deux bâtiments sur pilotis, le toit protège le patio public du soleil et de la pluie.",
+          "path_aspect:progressif": "Côté fleuve, la rampe depuis la place rejoint la plateforme surélevée à environ 2,50 mètres.",
+          "thermal_context:ventilé": "Les façades ajourées des deux volumes permettent une ventilation traversante des espaces intérieurs.",
+          "affective_effect:convivial": "Le patio couvert accueille les rencontres, et la rampe sert aussi de gradin face à la place."
+        },
+        "tag_labels": {
+          "thermal_context:ventilé": "Ventilation traversante par les façades ajourées"
+        }
+      }
+    },
+    {
+      "id": "maison_ecriture_montricher",
+      "name": "Maison de l’écriture – Fondation Jan Michalski",
+      "architect_or_period": "Vincent Mangeat et Pierre Wahlen, avec plusieurs équipes pour les cabanes",
+      "location": "Montricher, Suisse",
+      "year": "2013–2017",
+      "physical_tags": [
+        "material_aspect:béton",
+        "spatial_device:toiture"
+      ],
+      "subjective_tags": [
+        "affective_effect:refuge",
+        "atmosphere_effect:studieux"
+      ],
+      "keywords_fr": [
+        "bibliothèque",
+        "place centrale",
+        "toiture ajourée",
+        "cabanes",
+        "résidence d’écriture",
+        "Jura",
+        "Alpes"
+      ],
+      "sources": [
+        "https://fondation-janmichalski.com/en/fondation",
+        "https://fondation-janmichalski.com/fr/residences"
+      ],
+      "intention_tags": [
+        "structure_intention:suspendre",
+        "social_intention:travailler",
+        "social_intention:se retirer",
+        "site_intention:cadrer le paysage"
+      ],
+      "ambiance": {
+        "description": "Sous une toiture ajourée en béton, on passe de la bibliothèque aux cabanes suspendues où les écrivains se retirent pour travailler.",
+        "expressions": [
+          "passage sous la toiture ajourée",
+          "cabanes suspendues",
+          "retrait pour écrire"
+        ],
+        "tag_context": {
+          "spatial_device:toiture": "Une toiture ajourée en béton relie la bibliothèque au bâtiment de l’auditorium et se prolonge au-dessus de la place.",
+          "structure_intention:suspendre": "Les cabanes sont suspendues à la toiture par des tirants en acier et reliées au sol par un socle ou un escalier.",
+          "affective_effect:refuge": "Chaque cabane de résidence réunit un logement individuel et un espace réservé au travail d’écriture.",
+          "site_intention:cadrer le paysage": "Depuis la place centrale, la vue s’ouvre sur le Léman et les Alpes."
+        }
+      }
     }
   ]
 }

@@ -500,3 +500,40 @@ Sources de cadrage utilisées pour stabiliser les rubriques :
 - [Bundestag — Conduits d’air et évacuation par la coupole](https://webarchiv.bundestag.de/archive/2007/0525/interakt/infomat/grundlegende_informationen/downloads/einblickeFr_download.pdf#page=15).
 - [The High Line — Nature in the City, vent, température et plantations](https://files.thehighline.org/pdf/2025_Nature_in_the_City.pdf#page=10).
 - [Herzog & de Meuron — Rôle thermique des gabions de basalte](https://www.herzogdemeuron.com/projects/137-dominus-winery/).
+
+## Équipements de proximité et lieux de travail, six nouvelles références
+
+### Complexe communautaire Hikma
+
+- [Studio Chahar — programme et équipe du complexe Hikma](https://studiochahar.com/hikma-complex/).
+- [Holcim Foundation — entretien avec Mariam Issoufou sur la reconversion](https://awards.holcimfoundation.org/past-winners/hikma-complex).
+- [PEEB — dossier sur les matériaux en terre au Niger, p. 36](https://www.peeb.build/imglib/downloads/PEEB_Eco-mat%C3%A9riaux%20locaux%20au%20Niger%20%E2%80%93%20Etat%20des%20lieux%20et%20recommandations.pdf#page=36).
+
+### Bibliothèque de Muyinga
+
+- [BC Architects sur ArchDaily — construction, passage couvert et ventilation](https://www.archdaily.com/467129/library-of-muyinga-bc-architects).
+- [Arquitectura Viva — ajours de la maçonnerie et débord du toit](https://arquitecturaviva.com/works/library-for-the-community-of-muyinga).
+- [Université de Lund — étude des ouvertures dans les murs en terre](https://lup.lub.lu.se/luur/download?fileOId=9116915&func=downloadFile&recordOId=9096037#page=87).
+
+### Sala Beckett – Obrador Internacional de Dramatúrgia
+
+- [Flores i Prats — dossier de la reconversion](https://floresprats.com/books/sala-beckett-international-drama-centre/).
+- [Sala Beckett — de la coopérative au centre théâtral](https://www.salabeckett.cat/es/activitat-resta/antigua-cooperativa-centro-creacion-teatral/).
+- [Flores i Prats — dossier de presse sur les éléments conservés](https://floresprats.com/wordpress/wp-content/uploads/2022/10/4.PUB_SALA_BECKETT_84.pdf#page=5).
+
+### The Arc at Green School
+
+- [IBUKU — portée des arches en bambou et équipe de conception](https://ibuku.com/rise-of-the-arc/).
+- [Atelier One — système structurel du gymnase](https://www.atelierone.com/green-school-gymnasium).
+- [Aga Khan Development Network — ouvertures et ventilation naturelle](https://the.akdn/en/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/the-arc-at-green-school).
+
+### Parc éducatif Saberes Ancestrales
+
+- [IQD — patio, rampe-gradin et façades ajourées](https://iqd.it/en/architecture/the-park-of-ancestral-knowledge-mauricio-valencia-diana-herrera-lucas-serna-farhid-maya-per-iqd/).
+- [Universidad Nacional de Colombia — équipe et usage collectif du parc](https://agenciadenoticias.unal.edu.co/detalle/parque-en-vigia-del-fuerte-gana-lapiz-de-acero).
+- [El Colombiano — ouverture du parc et mémoire des habitants](https://www.elcolombiano.com/amp/historico/un_parque_hecho_de_las_memorias-NXEC_298603).
+
+### Maison de l’écriture – Fondation Jan Michalski
+
+- [Fondation Jan Michalski — toiture, bibliothèque et construction des cabanes](https://fondation-janmichalski.com/en/fondation).
+- [Fondation Jan Michalski — fonction et conception des résidences](https://fondation-janmichalski.com/fr/residences).

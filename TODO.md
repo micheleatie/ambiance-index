@@ -100,6 +100,7 @@
 - [ ] Tester plus finement les combinaisons multisensorielles et conceptuelles restantes, notamment silence + matière, eau + son, site + climat et parcours + matière.
 - [ ] Ajouter dans l'interface un indicateur de nombre de sources et de niveau de confiance par référence.
 - [x] Rédiger les phrases des 120 références et préciser les expressions d’ambiance dans les fiches et les filtres.
+- [x] Ajouter six projets moins présents dans le corpus, avec expressions situées et sources par fiche.
 - [ ] Valider les retraits proposés dans [la relecture du vocabulaire](research/13-relecture-du-vocabulaire.md).
 - [ ] Ajouter un champ de score : fréquence de citation, autorité de la source, pertinence pédagogique.
 - [ ] Décider si le prototype doit rester statique ou évoluer vers React/Next.js.
@@ -113,4 +114,4 @@
 - Faut-il commencer par un corpus international ou par un corpus français/européen ?
 - Les références doivent-elles inclure uniquement des bâtiments visitables ou aussi des projets disparus, non construits, textes et installations ?
 - Le vocabulaire doit-il rester académique ou être adapté à une recherche plus intuitive pour étudiants et praticiens ?
-- Après le seuil de 120 références, faut-il continuer par lots canoniques internationaux ou rééquilibrer vers un corpus plus français/européen ?
+- Quels territoires et usages sont encore peu représentés après le premier lot de projets moins connus ?
