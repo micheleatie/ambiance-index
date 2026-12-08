@@ -19,11 +19,9 @@ import {
   getAllTags,
   getFilteredReferences,
   getPalette,
-  getReferenceAmbianceTags,
   getReferenceFamilyTags,
-  getReferenceIntentionTags,
+  getRubricId,
   getRubricMeta,
-  getTagFamilyClass,
   getTagLabel,
   getTaxonomy,
   makeTag
@@ -44,6 +42,7 @@ export interface RenderHandlers {
 }
 
 const lazyImageRoots = new WeakSet<HTMLElement>();
+const lightingRubrics = new Set(["light_aspect", "light_device", "shadow_aspect"]);
 
 export function renderApp(state: AppState, els: AppElements, handlers: RenderHandlers): void {
   const results = getFilteredReferences(state);
@@ -151,9 +150,13 @@ function renderRubricFilter(
       const tag = makeTag(rubric.id, value);
       const selected = state.selectedTags.has(tag);
       const count = counts.get(tag) ?? 0;
+      const wording = getTagLabel(state, tag);
       return `
         <button class="tag-button ${variant === "list" ? "tag-button-list" : ""} ${selected ? "is-selected" : ""}" type="button" data-tag="${escapeAttribute(tag)}">
-          <span class="tag-label">${escapeHtml(value)}</span>
+          <span class="tag-label">
+            ${escapeHtml(wording.value)}
+            ${renderTagExpression(wording.expression)}
+          </span>
           <span class="tag-count">${count}</span>
         </button>
       `;
@@ -225,11 +228,8 @@ function renderResults(
             <span class="reference-meta">
               ${escapeHtml(reference.architect_or_period)} · ${escapeHtml(reference.location)}
             </span>
-            ${renderReferenceTagBlock(state, "Ambiances", getReferenceAmbianceTags(reference))}
-            ${renderReferenceTagBlock(state, "Intentions", getReferenceIntentionTags(reference), "intention-block")}
-            <span class="keyword-row">
-              ${reference.keywords_fr.slice(0, 5).map((keyword) => `<span class="keyword">${escapeHtml(keyword)}</span>`).join("")}
-            </span>
+            ${reference.ambiance ? `<span class="reference-ambiance">${escapeHtml(reference.ambiance.description)}</span>` : ""}
+            ${renderKeywords(reference.ambiance?.expressions ?? reference.keywords_fr.slice(0, 5))}
           </span>
         </button>
       `;
@@ -254,7 +254,12 @@ function renderDetail(state: AppState, els: AppElements, results: ReferenceRecor
   }
 
   const annotations = getStoredAnnotations(selected);
-  const physicalTags = getReferenceFamilyTags(state, selected, "physical");
+  const lightTags: string[] = [];
+  const otherPhysicalTags: string[] = [];
+  for (const tag of getReferenceFamilyTags(state, selected, "physical")) {
+    const group = lightingRubrics.has(getRubricId(tag)) ? lightTags : otherPhysicalTags;
+    group.push(tag);
+  }
   const subjectiveTags = getReferenceFamilyTags(state, selected, "subjective");
 
   els.detailCard.innerHTML = `
@@ -262,33 +267,49 @@ function renderDetail(state: AppState, els: AppElements, results: ReferenceRecor
     <h2>${escapeHtml(selected.name)}</h2>
     <p class="reference-meta">${escapeHtml(selected.architect_or_period)} · ${escapeHtml(selected.location)} · ${escapeHtml(selected.year)}</p>
 
-    <section class="detail-section">
-      <h3>Caractéristiques physiques</h3>
-      <div class="mini-tags">
-        ${physicalTags.map((tag) => renderTagPill(state, tag, "physical")).join("")}
-      </div>
-    </section>
+    ${selected.ambiance ? `
+      <section class="reference-ambiance-section" aria-labelledby="reference-ambiance-title">
+        <h3 id="reference-ambiance-title">Expression caractéristique du lieu</h3>
+        <p class="reference-ambiance">${escapeHtml(selected.ambiance.description)}</p>
+        ${renderKeywords(selected.ambiance.expressions)}
+        ${selected.sources.length ? '<a class="reference-sources-link" href="#reference-sources">Sources de la fiche</a>' : ""}
+      </section>
+    ` : renderKeywords(selected.keywords_fr)}
+
+    ${lightTags.length ? `
+      <section class="detail-section" aria-labelledby="reference-light-title">
+        <h3 id="reference-light-title">Lumière et ombre</h3>
+        <dl class="reference-light-list">
+          ${lightTags.map((tag) => {
+            const label = selected.ambiance?.tag_labels?.[tag] ?? getTagLabel(state, tag).value;
+            const context = selected.ambiance?.tag_context?.[tag] ?? "L’emplacement ou le dispositif reste à préciser.";
+            return `<div>
+              <dt>${escapeHtml(label)}</dt>
+              <dd>${escapeHtml(context)}</dd>
+            </div>`;
+          }).join("")}
+        </dl>
+      </section>
+    ` : ""}
+
+    ${otherPhysicalTags.length ? `
+      <section class="detail-section">
+        <h3>Caractéristiques physiques</h3>
+        ${renderGroupedTags(state, selected, otherPhysicalTags, "physical")}
+      </section>
+    ` : ""}
 
     <section class="detail-section">
       <h3>Effets ressentis</h3>
-      <div class="mini-tags">
-        ${subjectiveTags.map((tag) => renderTagPill(state, tag, "subjective")).join("")}
-      </div>
+      ${renderGroupedTags(state, selected, subjectiveTags, "subjective")}
     </section>
 
     <section class="detail-section intentions-detail-section">
       <h3>Intentions de conception</h3>
-      ${renderGroupedTags(state, selected.intention_tags ?? [], "intention")}
+      ${renderGroupedTags(state, selected, selected.intention_tags ?? [], "intention")}
     </section>
 
-    <section class="detail-section">
-      <h3>Mots figuratifs</h3>
-      <div class="keyword-row">
-        ${selected.keywords_fr.map((keyword) => `<span class="keyword">${escapeHtml(keyword)}</span>`).join("")}
-      </div>
-    </section>
-
-    <section class="detail-section">
+    <section class="detail-section" id="reference-sources" tabindex="-1">
       <h3>Sources</h3>
       <div class="source-list">
         ${selected.sources.map((source) => renderSourceLink(source)).join("")}
@@ -543,25 +564,31 @@ function isImageDisplayAllowed(image: ReferenceRecord["image"]): boolean {
   return Boolean(image && image.rights_status !== "needs-permission");
 }
 
-function renderReferenceTagBlock(state: AppState, label: string, tags: string[], className = ""): string {
-  if (!tags.length) return "";
-  return `
-    <span class="reference-tag-block ${className}">
-      <span class="tag-block-label">${escapeHtml(label)}</span>
-      <span class="mini-tags">
-        ${tags.map((tag) => renderTagPill(state, tag, getTagFamilyClass(state, tag))).join("")}
-      </span>
-    </span>
-  `;
+function renderKeywords(expressions: string[]): string {
+  if (!expressions.length) return "";
+  return `<span class="keyword-row">
+    ${expressions.map((expression) => `<span class="keyword">${escapeHtml(expression)}</span>`).join("")}
+  </span>`;
 }
 
-function renderGroupedTags(state: AppState, tags: string[], className = ""): string {
+function renderTagExpression(expression?: string): string {
+  return expression ? `<span class="tag-expression">${escapeHtml(expression)}</span>` : "";
+}
+
+function renderGroupedTags(
+  state: AppState,
+  reference: ReferenceRecord,
+  tags: string[],
+  className: string
+): string {
   if (!tags.length) return `<p class="muted-line">Non renseigné.</p>`;
-  const groups = new Map<string, Array<{ tag: string; value: string }>>();
+  const groups = new Map<string, Array<{ value: string; expression?: string }>>();
   for (const tag of tags) {
     const label = getTagLabel(state, tag);
-    if (!groups.has(label.rubric)) groups.set(label.rubric, []);
-    groups.get(label.rubric)?.push({ tag, value: label.value });
+    const expression = reference.ambiance?.tag_context?.[tag] ?? label.expression;
+    const entries = groups.get(label.rubric) ?? [];
+    entries.push({ value: reference.ambiance?.tag_labels?.[tag] ?? label.value, expression });
+    groups.set(label.rubric, entries);
   }
 
   return `
@@ -571,20 +598,18 @@ function renderGroupedTags(state: AppState, tags: string[], className = ""): str
           ([rubric, entries]) => `
           <div class="grouped-tag-row">
             <span class="grouped-tag-label">${escapeHtml(rubric)}</span>
-            <span class="mini-tags">
-              ${entries.map((entry) => `<span class="mini-tag ${className}">${escapeHtml(entry.value)}</span>`).join("")}
-            </span>
-          </div>
-        `
+            <div class="mini-tags">
+              ${entries.map((entry) => `
+                <span class="mini-tag ${className}${entry.expression ? " has-expression" : ""}">
+                  ${escapeHtml(entry.value)}
+                  ${renderTagExpression(entry.expression)}
+                </span>`).join("")}
+            </div>
+          </div>`
         )
         .join("")}
     </div>
   `;
-}
-
-function renderTagPill(state: AppState, tag: string, fallbackClass = ""): string {
-  const label = getTagLabel(state, tag);
-  return `<span class="mini-tag ${fallbackClass}">${escapeHtml(label.rubric)} · ${escapeHtml(label.value)}</span>`;
 }
 
 function hydrateImageState(root: ParentNode): void {

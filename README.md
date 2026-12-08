@@ -18,24 +18,24 @@ Dans une fenêtre plus étroite, `Recherche` se replie en bouton pour laisser `R
 
 ## Chercher Une Référence
 
-Le champ de recherche accepte un nom de bâtiment, un architecte, un lieu ou un mot d'ambiance. Par exemple : `Zumthor`, `lumière`, `eau`, `refuge`, `béton`, `sacré`.
+Le champ de recherche accepte un nom de bâtiment, un architecte, un lieu ou une expression d'ambiance, avec ou sans accents. Par exemple : `Zumthor`, `lumière`, `eau`, `refuge`, `béton`, `sacré`.
 
-Les thèmes rapides permettent de tester directement des associations d'aspects, d'effets et d'intentions comme `Lumière filtrée`, `Eau et rituel`, `Son et rituel`, `Site et climat`, `Mémoire / absence`, `Refuge et étude` ou `Matière et corps`.
+Les thèmes rapides permettent de tester directement des associations d'aspects, d'effets et d'intentions comme `Lumière filtrée`, `Eau et rituel`, `Son et rituel`, `Site et climat`, `Traces et lieux de mémoire`, `Refuge et étude` ou `Matière et corps`.
 
 Les rubriques servent à affiner la recherche. Plusieurs choix dans une même rubrique élargissent la recherche ; des choix dans plusieurs rubriques la resserrent.
 
 ## Lire Une Fiche
 
-Chaque fiche rassemble :
+Une phrase d’ambiance et trois expressions courtes présentent chaque référence dans les résultats. En tête de fiche, la rubrique « Expression caractéristique du lieu » propose cette lecture et donne accès aux sources. La fiche rassemble ensuite les éléments suivants.
 
 - une image illustrative quand les droits de réutilisation sont vérifiés, avec crédit, auteur, source et licence ;
-- les caractéristiques physiques associées à la référence ;
+- la lumière et l’ombre, décrites dans les espaces où elles se manifestent ;
+- les autres caractéristiques physiques associées à la référence ;
 - les effets ressentis ;
 - les intentions de conception ;
-- des mots figuratifs utiles pour la recherche ;
 - les sources consultables en ligne.
 
-Les tags ne sont pas une vérité définitive : ils indiquent une indexation pédagogique en cours, construite à partir de sources et destinée à être corrigée ou enrichie.
+Dans « Lumière et ombre », chaque terme est précisé par l’espace concerné et, selon la documentation, par l’ouverture, la surface ou le dispositif qui produit l’effet. Les termes liés à l’eau précisent également leur origine dans le projet. La rubrique « Ventilation et exposition au climat » décrit les ouvertures, les dispositifs qui distribuent l’air et les zones exposées. La température et l’humidité ressenties ont leur propre rubrique. L’indexation pédagogique s’appuie sur les sources et peut être corrigée ou enrichie.
 
 ## Proposer Une Annotation Experte
 

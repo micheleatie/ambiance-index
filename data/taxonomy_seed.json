@@ -232,7 +232,7 @@
         },
         {
           "id": "thermal_context",
-          "label": "Sources et contextes thermiques",
+          "label": "Ventilation et exposition au climat",
           "micro_rubrics": [
             "ventilation",
             "exposition"
@@ -321,7 +321,7 @@
         },
         {
           "id": "thermal_effect",
-          "label": "Effets thermiques ressentis",
+          "label": "Température et humidité ressenties",
           "values": [
             "chaud",
             "frais",
@@ -554,7 +554,7 @@
         },
         {
           "id": "climate_intention",
-          "label": "Stratégie climatique",
+          "label": "Éclairage, ventilation et protection climatique",
           "micro_rubrics": [
             "lumière",
             "soleil",
@@ -567,6 +567,7 @@
             "filtrer la lumière",
             "protéger du soleil",
             "ventiler naturellement",
+            "ventiler mécaniquement",
             "rafraîchir par l'eau",
             "créer un microclimat",
             "exploiter l'inertie",

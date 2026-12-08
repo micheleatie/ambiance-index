@@ -420,3 +420,83 @@ Sources de cadrage utilisées pour stabiliser les rubriques :
 - [Kéré Architecture - Gando Primary School](https://www.kerearchitecture.com/work/building/gando-primary-school-3)
 - [Guggenheim Bilbao - The construction](https://www.guggenheim-bilbao.eus/en/the-building/the-construction/)
 - [Jewish Museum Berlin - Libeskind Building](https://www.jmberlin.de/en/libeskind-building)
+
+## Sources complémentaires pour la révision des phrases d’ambiance
+
+- [Kimbell Art Museum — Kahn Building in Detail](https://kimbellart.org/content/kahn-building-detail) pour la lumière réfléchie sur les voûtes.
+- [Cathédrale de Chartres — Le labyrinthe](https://www.cathedrale-chartres.org/cathedrale/monument/le-labyrinthe/) pour le tracé du dallage et sa lecture liée au pèlerinage.
+- [Ministère de la Culture — Acoustique de Notre-Dame de Paris](https://notre-dame-de-paris.culture.gouv.fr/fr/acoustique) et [Le grand orgue](https://notre-dame-de-paris.culture.gouv.fr/fr/le-grand-orgue).
+- [Archives de la Villa Tugendhat — The Structure](https://archiv.tugendhat.eu/en/the-building/the-structure.html) pour les baies escamotables et l’onyx.
+- [Fondation Cartier — La Fondation Cartier et l’architecture](https://www.fondationcartier.com/la-fondation/la-fondation-cartier-et-larchitecture) pour les reflets dans le bâtiment du boulevard Raspail.
+- [Paimio Sanatorium — The Architecture of Empathy](https://paimiosanatorium.com/the-architecture-of-empathy/) pour l’usage des terrasses et le jaune des circulations.
+
+## Origine de la lumière et de l’eau
+
+- [Fondo Ambiente Italiano — La fontaine du magasin Olivetti](https://fondoambiente.it/news/negozio-olivetti-dietro-le-quinte-di-unicona-del-novecento).
+- [Kyoto Travel — Temple Ryōan-ji](https://kyoto.travel/en/destinations/ryoanji-temple/) pour l’étang Kyōyōchi et le jardin sec.
+- [Elbphilharmonie — Architecture](https://www.elbphilharmonie.de/media/filer_public/8d/88/8d8895bc-62a1-4b53-871b-6ef565d2cad8/15_basic_text_architecture.pdf) pour la relation à l’Elbe et les ouvertures de la Plaza.
+- [Lloyd’s — The Lloyd’s building](https://www.lloyds.com/about-lloyds/the-lloyds-building) pour la verrière de l’atrium.
+- [Salk Institute — Architecture Guide](https://www.salk.edu/explore-salk-architecture-guide/) pour le canal de la cour.
+
+## Prises de jour, matériaux et ombres situés dans les fiches
+
+- [UNESCO et UAI — Lumière solaire à l’intérieur du Panthéon](https://web.astronomicalheritage.net/index.php/show-entity?identity=28&idsubentity=1).
+- [Kolumba — Architecture et salle des fouilles](https://www.kolumba.de/index.php?art=822&cat=22&language=en).
+- [Sagrada Família — Les fenêtres et les vitraux](https://sagradafamilia.org/documents/20142/1820634/booklet%2B9.pdf/eb5ecb7a-b3ed-7066-8822-9995983ef6d5#page=8).
+- [Menil Collection — Renzo Piano and Light](https://www.menil.org/read-watch/renzo-piano-and-light).
+- [Benesse Art Site Naoshima — La lumière dans le Chichu Art Museum](https://benesse-artsite.jp/en/story/20210611-1671.html).
+- [Guggenheim Museum — La verrière circulaire de la rotonde](https://www.guggenheim.org/press-release/guggenheim-museum-announces-naming-of-the-oculus-the-iconic-skylight-over-the-museums-open-rotunda).
+- [Google Arts & Culture — The Cathedral of Brasília](https://artsandculture.google.com/story/the-cathedral-of-bras%C3%ADlia/MgVRXcLqDHwkfg?hl=en).
+- [Association Kikuyō — Villa impériale de Katsura et pavillon Shōiken](https://www.kikuyou.or.jp/gosyo_rikyu/katsura-rikyu.html).
+- [SAH Archipedia — Seagram Building](https://sah-archipedia.org/buildings/NY-01-061-0005).
+- [Frank Lloyd Wright Trust — Frank Lloyd Wright’s Leaded Glass](https://cal.flwright.org/explore/frank-lloyd-wrights-leaded-glass).
+- [Frank Lloyd Wright Foundation — Taliesin West Preservation Master Plan](https://franklloydwright.org/wp-content/uploads/2017/01/Taliesin-West-Preservation-Master-Plan_copyright-2015-Frank-Lloyd-Wright-Foundation-2.pdf#page=151).
+- [The Fifth Desk — Maison de verre](https://www.thefifthdesk.org/work/maison-de-verre/).
+- [AD&C — Reflections on the Maison de Verre](https://ad-c.org/2025/11/03/reflections-maison-de-verre-adc/).
+- [Fondo Ambiente Italiano — Negozio Olivetti et ses fenêtres sur le portique](https://fondoambiente.it/luoghi/negozio-olivetti).
+- [Bangladesh Parliament — History](https://www.parliament.gov.bd/about/history).
+- [MoMA — L’Assemblée nationale du Bangladesh](https://assets.moma.org/documents/moma_press-release_387012.pdf#page=2).
+- [Google Arts & Culture — Le temple de l’Eau de Tadao Ando](https://artsandculture.google.com/story/JwXx0nvw6UdO0A).
+- [Fondazione Renzo Piano — Aéroport international du Kansai](https://www.fondazionerenzopiano.org/en/project/kansai-international-airport-passenger-terminal-building/).
+- [Parsons — SESC Pompéia et la reconversion de l’usine](https://adht.parsons.edu/historyofdesign/objectives/lina-bo-bardi-and-the-sesc-pompeia-leisure-center-a-case-study-in-adaptive-reuse/).
+- [Barragan Foundation — Gilardi House](https://barragan-foundation.org/works/list/gilardi-house).
+- [EPFL — Dossier sur le Rolex Learning Center](https://www.epfl.ch/campus/visitors/wp-content/uploads/2019/02/ENGLISH-Kit2012.pdf#page=5).
+- [Architectural Record — Disappearing Act: SANAA’s Louvre-Lens](https://www.architecturalrecord.com/articles/5814-disappearing-act-sanaas-louvre-lens).
+- [City Tech OpenLab — Coupe de la Médiathèque de Sendai](https://openlab.citytech.cuny.edu/etioarch1112fa23/files/2021/10/Overview-of-Drawing-TypesPLAN-ELEV-SEC.pdf).
+- [National Museum of Western Art — Discover Architecture Map](https://www.nmwa.go.jp/jp/about/pdf/DiscoverArchitectureMap_en.pdf).
+- [Pilkington — Vitrages de Kiasma](https://projects.pilkington.com/show/7372/Kiasma-Museum-of-Contemporary-Art-Helsinki-Finland.aspx).
+- [MAXXI — Dossier OFARCH sur le projet](https://www.maxxi.art/content/attach/schede/Maxxi_OFARCH112_10.pdf).
+- [Richard Kelly Grant — Yale Center for British Art](https://richardkellygrant.org/exhibit/yale-center-of-british-art/).
+- [Herzog & de Meuron — Elbphilharmonie Hamburg](https://www.herzogdemeuron.com/projects/230-elbphilharmonie-hamburg/).
+- [Foster + Partners — Le dispositif du jour au Reichstag](https://www.fosterandpartners.com/news/the-plenary-building-in-the-converted-reichstag/).
+- [Cité de l’architecture et du patrimoine — Coupe de la salle de lecture](https://www.citedelarchitecture.fr/sites/default/files/documents/2017-09/fo_bibliothequesaintegenevieve_def.pdf).
+- [Bibliothèque Sainte-Geneviève — Histoire et architecture](https://www.bsg.univ-paris3.fr/iguana/uploads/file/histoire%20et%20archi.pdf).
+- [Louvre-Lens — La lumière zénithale de la Galerie du temps](https://www.louvrelens.fr/la-galerie-du-temps/).
+- [Mucem — Dossier pédagogique sur la résille du J4](https://admin.mucem.org/wp-content/uploads/2025/07/dossier_pedagogique_architecture_mucem.pdf#page=11).
+
+## Mémoire, accès du public et dispositifs situés
+
+- [Fondation du Mémorial — Centre d’information sous le champ de stèles](https://www.stiftung-denkmal.de/en/ausstellung/information-centre-under-the-field-of-stelae/).
+- [National Park Service — Rôle et signification de la Gateway Arch](https://www.nps.gov/jeff/learn/news/gateway-arch-national-park-purpose-and-significance.htm).
+- [New York City Landmarks Preservation Commission — L’intérieur du TWA Flight Center](https://s-media.nyc.gov/agencies/lpc/lp/1916.pdf#page=13).
+- [Barragan Foundation — Cuadra San Cristóbal, cour et fontaine](https://www.barragan-foundation.org/works/list/cuadra-san-cristobal).
+- [Menil Collection — Accès à la Cy Twombly Gallery](https://www.menil.org/visit).
+- [The Music Center — Visite autonome du Walt Disney Concert Hall](https://www.musiccenter.org/visit-explore/visit-explore/tours/walt-disney-concert-hall-self-guided-tours/).
+- [Centre Pompidou — La Piazza dans le projet architectural](https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-piazza-of-the-centre-pompidou).
+- [21st Century Museum — Organisation de la zone publique et des galeries](https://www.kanazawa21.jp/en/12press/pdf/0925PressRelease9.pdf#page=6).
+- [Casa da Música — Programmation du service éducatif](https://casadamusica.com/wp-content/uploads/2025/11/Plano-de-Atividades-e-Orcamento-2026.pdf#page=38).
+- [Mucem — Rampes, toit-terrasse et accès aux espaces extérieurs du J4](https://mucem.org/infos-pratiques/j4/).
+- [Sesc São Paulo — Réutilisation des hangars et ouverture du site sur la rue](https://portal.sescsp.org.br/online/artigo/4567_25%2BANOS%2BDO%2BSESC%2BPOMPEIA).
+- [Ville de Vérone — Musée de Castelvecchio et parcours aménagé par Carlo Scarpa](https://www.comune.verona.it/Vivere-il-Comune/Luoghi/Museo-di-Castelvecchio2).
+- [ENSA Paris-Belleville — Transparence, écrans et intimité à la Maison de verre](https://www.paris-belleville.archi.fr/app/uploads/2019/06/Annuel-2016-2017-web.pdf#page=233).
+
+## Équipements sonores, ventilation et espaces d’habitation
+
+- [Centre Pompidou — Dans les tuyaux, enregistrement et transcription de la visite sonore](https://www.centrepompidou.fr/fileadmin/user_upload/Les_visites_du_Centre_Pompidou_-_Dans_les_tuyaux_-_transcription_du_podcast.pdf#page=14).
+- [The Fifth Desk — Distribution de l’air climatisé au terminal du Kansai](https://thefifthdesk.org/work/kansai-international-airport-terminal/).
+- [Architectural Institute of Japan — Rapport sur les installations de la tour Nakagin](https://www.jstage.jst.go.jp/article/aijt/28/69/28_1015/_pdf#page=1).
+- [Esra Akcan — Open Architecture, les cloisons pleines de la Maison de Verre](https://static1.squarespace.com/static/671863586d974d3626beecd8/t/68a62be2327e5a1b77a89333/1755720674381/AkcanOpenArchitectureToCPrefaceIntro.pdf#page=15).
+- [Renzo Piano Building Workshop — La double façade du Centre culturel Jean-Marie Tjibaou](https://www.rpbw.com/project/jean-marie-tjibaou-cultural-center).
+- [Bundestag — Conduits d’air et évacuation par la coupole](https://webarchiv.bundestag.de/archive/2007/0525/interakt/infomat/grundlegende_informationen/downloads/einblickeFr_download.pdf#page=15).
+- [The High Line — Nature in the City, vent, température et plantations](https://files.thehighline.org/pdf/2025_Nature_in_the_City.pdf#page=10).
+- [Herzog & de Meuron — Rôle thermique des gabions de basalte](https://www.herzogdemeuron.com/projects/137-dominus-winery/).

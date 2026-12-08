@@ -99,7 +99,8 @@
 - [ ] Transformer les justifications v0 du lot 1 en citations courtes ou paraphrases affichables dans l'app.
 - [ ] Tester plus finement les combinaisons multisensorielles et conceptuelles restantes, notamment silence + matière, eau + son, site + climat et parcours + matière.
 - [ ] Ajouter dans l'interface un indicateur de nombre de sources et de niveau de confiance par référence.
-- [ ] Relire et corriger la taxonomie avec un vocabulaire d'architecte plus précis.
+- [x] Rédiger les phrases des 120 références et préciser les expressions d’ambiance dans les fiches et les filtres.
+- [ ] Valider les retraits proposés dans [la relecture du vocabulaire](research/13-relecture-du-vocabulaire.md).
 - [ ] Ajouter un champ de score : fréquence de citation, autorité de la source, pertinence pédagogique.
 - [ ] Décider si le prototype doit rester statique ou évoluer vers React/Next.js.
 - [ ] Définir la fiche type d'une référence : images, sources, mots-clés, annotations, citations courtes, projets comparables.

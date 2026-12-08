@@ -31,6 +31,12 @@ export interface ReferenceRecord {
   keywords_fr: string[];
   sources: string[];
   intention_tags?: string[];
+  ambiance?: {
+    description: string;
+    expressions: string[];
+    tag_context?: Partial<Record<string, string>>;
+    tag_labels?: Partial<Record<string, string>>;
+  };
   image?: ReferenceImage;
 }
 
@@ -150,6 +156,7 @@ export interface TagLabel {
   rubric: string;
   value: string;
   familyId: string;
+  expression?: string;
 }
 
 export type TilePalette = readonly [string, string, string, string];

@@ -1,3 +1,4 @@
+import vocabularySeed from "../../data/vocabulaire_fr.json";
 import { TILE_PALETTES } from "./constants";
 import type {
   AppState,
@@ -9,12 +10,19 @@ import type {
   TilePalette
 } from "./types";
 
+const vocabulary: Readonly<Record<string, { label?: string; expression?: string }>> = vocabularySeed;
+
+export function normalizeSearchText(text: string): string {
+  return text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/’/g, "'");
+}
+
 export function getFilteredReferences(state: AppState): ReferenceRecord[] {
   const selectedGroups = groupSelectedTagsByRubric(state);
+  const query = normalizeSearchText(state.query);
   const results = state.references.filter((reference) => {
     const tags = getAllTags(reference);
     const matchesTags = matchesSelectedGroups(tags, selectedGroups);
-    const matchesQuery = !state.query || getSearchText(state, reference).includes(state.query);
+    const matchesQuery = !query || getSearchText(state, reference).includes(query);
     return matchesTags && matchesQuery;
   });
 
@@ -31,7 +39,6 @@ export function scoreReference(state: AppState, reference: ReferenceRecord): num
   for (const tag of state.selectedTags) {
     if (tags.includes(tag)) score += 5;
   }
-  if (state.query && getSearchText(state, reference).includes(state.query)) score += 2;
   return score + reference.sources.length * 0.2 + reference.keywords_fr.length * 0.05;
 }
 
@@ -77,37 +84,38 @@ export function getAllTags(reference: ReferenceRecord): string[] {
 }
 
 export function getSearchText(state: AppState, reference: ReferenceRecord): string {
-  const tagText = getAllTags(reference).map((tag) => {
+  const tagText = getAllTags(reference).flatMap((tag) => {
     const label = getTagLabel(state, tag);
-    return `${label.rubric} ${label.value}`;
+    return [
+      `${label.rubric} ${getTagValue(tag)}`,
+      label.value,
+      label.expression ?? "",
+      reference.ambiance?.tag_labels?.[tag] ?? "",
+      reference.ambiance?.tag_context?.[tag] ?? ""
+    ];
   });
-  return [
+  return normalizeSearchText([
     reference.name,
     reference.architect_or_period,
     reference.location,
     reference.year,
+    reference.ambiance?.description ?? "",
+    ...(reference.ambiance?.expressions ?? []),
     ...reference.keywords_fr,
     ...tagText
-  ]
-    .join(" ")
-    .toLowerCase();
+  ].join(" "));
 }
 
 export function getTagLabel(state: AppState, tag: string): TagLabel {
   const rubricId = getRubricId(tag);
-  const value = getTagValue(tag);
+  const wording = vocabulary[tag];
   const rubric = state.rubricLookup.get(rubricId);
   return {
     rubric: rubric?.label ?? rubricId,
-    value,
-    familyId: rubric?.familyId ?? "unknown"
+    value: wording?.label ?? getTagValue(tag),
+    familyId: rubric?.familyId ?? "unknown",
+    expression: wording?.expression
   };
-}
-
-export function getTagFamilyClass(state: AppState, tag: string): string {
-  const familyId = getTagLabel(state, tag).familyId;
-  if (familyId === "design_intentions") return "intention";
-  return familyId === "physical" ? "physical" : "subjective";
 }
 
 export function getPalette(reference: ReferenceRecord): TilePalette {
@@ -115,17 +123,6 @@ export function getPalette(reference: ReferenceRecord): TilePalette {
     .map((tag) => getRubricId(tag))
     .find((rubric) => TILE_PALETTES[rubric]);
   return found ? TILE_PALETTES[found] : TILE_PALETTES.default;
-}
-
-export function getReferenceAmbianceTags(reference: ReferenceRecord): string[] {
-  return [
-    ...(reference.physical_tags ?? []).slice(0, 2),
-    ...(reference.subjective_tags ?? []).slice(0, 2)
-  ];
-}
-
-export function getReferenceIntentionTags(reference: ReferenceRecord): string[] {
-  return (reference.intention_tags ?? []).slice(0, 2);
 }
 
 export function getReferenceFamilyTags(
