@@ -507,7 +507,7 @@ Sources de cadrage utilisées pour stabiliser les rubriques :
 
 - [Studio Chahar — programme et équipe du complexe Hikma](https://studiochahar.com/hikma-complex/).
 - [Holcim Foundation — entretien avec Mariam Issoufou sur la reconversion](https://awards.holcimfoundation.org/past-winners/hikma-complex).
-- [PEEB — dossier sur les matériaux en terre au Niger, p. 36](https://www.peeb.build/imglib/downloads/PEEB_Eco-mat%C3%A9riaux%20locaux%20au%20Niger%20%E2%80%93%20Etat%20des%20lieux%20et%20recommandations.pdf#page=36).
+- [Mariam Issoufou Architects — dossier du complexe et photographies](https://www.mariamissoufou.com/3-hikma).
 
 ### Bibliothèque de Muyinga
 
