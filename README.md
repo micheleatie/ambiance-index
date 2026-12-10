@@ -59,4 +59,4 @@ Le bouton `Enregistrer localement` garde une copie privée dans le navigateur ut
 
 ## Données Et Modération
 
-La base actuelle contient 126 références indexées. Les contributions publiques sont modérées avant publication afin de préserver la cohérence du vocabulaire, distinguer les faits sourcés des hypothèses et éviter de confondre une caractéristique physique, un effet ressenti et une intention de conception.
+La base actuelle contient 150 références indexées. Les contributions publiques sont modérées avant publication afin de préserver la cohérence du vocabulaire, distinguer les faits sourcés des hypothèses et éviter de confondre une caractéristique physique, un effet ressenti et une intention de conception.

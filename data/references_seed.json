@@ -506,7 +506,9 @@
       ],
       "sources": [
         "https://www.salk.edu/de/about/about-salk-architecture/",
-        "https://www.salk.edu/explore-salk-architecture-guide/"
+        "https://www.salk.edu/explore-salk-architecture-guide/",
+        "https://www.salk.edu/about/visiting-salk/virtual-architecture-tour/",
+        "https://inside.salk.edu/fall-2026/tim-ball-and-the-facilities-services-team-maintaining-the-life-of-the-institute/"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -531,22 +533,31 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "ambiance": {
-        "description": "Entre les deux rangées de laboratoires, un mince canal traverse la cour de travertin et conduit le regard jusqu’à l’horizon du Pacifique.",
+        "description": "Dans la cour de travertin, l’eau coule dans une rigole au ras du sol. Entre les deux ailes de laboratoires, cette ligne dirige le regard vers l’horizon du Pacifique.",
         "expressions": [
-          "horizon du Pacifique",
-          "cour de travertin",
-          "canal dans l’axe de la cour"
+          "eau de pluie récupérée dans la rigole de la cour",
+          "dallage de travertin à ciel ouvert",
+          "vue axiale vers le Pacifique"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "La cour de travertin entre les laboratoires est ouverte au ciel sur toute sa largeur.",
-          "water_aspect:canal": "Un mince canal suit l’axe de la cour de travertin.",
-          "sound_aspect:aquatique": "Le canal de la cour transporte un mince filet d’eau. L’intensité du bruit reste à préciser.",
-          "sound_aspect:extérieur": "Entre les laboratoires, un mince filet d’eau traverse la cour à ciel ouvert. Les autres bruits perceptibles à cet endroit restent à préciser.",
-          "thermal_context:exposé": "Entre les laboratoires, le dallage de travertin de la cour est à découvert et reçoit directement le soleil."
+          "light_aspect:naturelle": "La cour centrale est à ciel ouvert. Des puits de lumière distincts apportent aussi le jour aux laboratoires situés sous le niveau du sol.",
+          "water_aspect:canal": "L’eau de pluie est stockée dans une citerne enterrée, puis remise en circulation par une pompe dans la rigole de la cour. Le filet d’eau s’écoule d’est en ouest, vers le Pacifique.",
+          "sound_aspect:aquatique": "Lorsque le circuit est en service, l’eau coule le long de la rigole, à hauteur du dallage entre les deux ailes de laboratoires.",
+          "sound_aspect:extérieur": "La source sonore décrite se trouve à l’extérieur, dans la cour centrale, au niveau de la rigole et de ses bassins.",
+          "thermal_context:exposé": "Entre les laboratoires, le dallage de travertin de la cour est à découvert et reçoit directement le soleil.",
+          "sound_effect:continu": "La pompe entretient le mouvement de l’eau pendant le fonctionnement du circuit. La perception de l’écoulement dépend de la distance à la rigole.",
+          "path_aspect:axial": "Depuis l’accès est, la rigole traverse la cour dans le sens de sa longueur. Les deux ailes cadrent la vue vers l’ouest.",
+          "visual_effect:horizon": "L’extrémité ouest de la cour reste ouverte sur l’océan entre les deux bâtiments."
         },
         "tag_labels": {
-          "sound_aspect:extérieur": "Filet d’eau dans la cour",
-          "thermal_context:exposé": "Cour ouverte au soleil"
+          "sound_aspect:extérieur": "Eau en mouvement dans la cour ouverte",
+          "thermal_context:exposé": "Cour ouverte au soleil",
+          "light_aspect:naturelle": "Jour direct dans la cour, puits de lumière pour les laboratoires",
+          "water_aspect:canal": "Rigole alimentée par de l’eau de pluie récupérée",
+          "sound_aspect:aquatique": "Écoulement d’eau dans la cour",
+          "sound_effect:continu": "Écoulement régulier quand la rigole est en service",
+          "path_aspect:axial": "Rigole dans l’axe entre les deux ailes",
+          "visual_effect:horizon": "Horizon du Pacifique au bout de la cour"
         }
       }
     },
@@ -635,7 +646,8 @@
         "material_aspect:brique",
         "material_aspect:bois",
         "light_aspect:naturelle",
-        "spatial_device:alcôve"
+        "spatial_device:alcôve",
+        "material_aspect:béton"
       ],
       "subjective_tags": [
         "atmosphere_effect:studieux",
@@ -657,7 +669,9 @@
         "son murmuré"
       ],
       "sources": [
-        "https://exeter.edu/about/our-campus/facilities/class-of-1945-library/"
+        "https://exeter.edu/about/our-campus/facilities/class-of-1945-library/",
+        "https://exeter.edu/library-design/",
+        "https://exeter.edu/a-beacon-for-exeter/"
       ],
       "intention_tags": [
         "site_intention:ancrer dans le site",
@@ -681,14 +695,22 @@
         "license": "Public domain"
       },
       "ambiance": {
-        "description": "À la bibliothèque d’Exeter, on passe du grand vide central aux petits postes de lecture en bois, chacun abrité près d’une fenêtre.",
+        "description": "Depuis l’atrium, de grands cercles découpés dans le béton laissent voir les rayonnages. Les postes de lecture en chêne se rangent près des fenêtres de façade.",
         "expressions": [
-          "grand vide central",
-          "alcôves de lecture",
-          "bois près des fenêtres"
+          "rayonnages vus depuis l’atrium",
+          "grandes ouvertures circulaires dans le béton",
+          "postes de lecture en chêne près des fenêtres"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "Les fenêtres de façade éclairent les postes de lecture en bois disposés sur le pourtour de la bibliothèque."
+          "light_aspect:naturelle": "Les fenêtres de façade éclairent les postes de lecture en bois disposés sur le pourtour de la bibliothèque.",
+          "spatial_device:atrium": "Les ouvertures circulaires entre l’atrium et les étages donnent à voir les rayonnages depuis le hall central.",
+          "spatial_device:alcôve": "Au pourtour des niveaux de lecture, des postes individuels en chêne blanc sont installés devant les fenêtres.",
+          "affective_effect:refuge": "Les cloisons en bois de chaque poste délimitent un espace de travail individuel près du vitrage."
+        },
+        "tag_labels": {
+          "spatial_device:atrium": "Atrium et rayonnages visibles",
+          "spatial_device:alcôve": "Postes de lecture individuels",
+          "affective_effect:refuge": "Retrait à un poste de lecture"
         }
       }
     },
@@ -824,15 +846,15 @@
         "perceptual_intention:surprendre"
       ],
       "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20051009.jpg/1280px-Therme_Vals_facade%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20051009.jpg",
-        "alt": "Façade extérieure des Thermes de Vals, volumes horizontaux en pierre intégrés dans la pente.",
-        "credit": "Image : Wikimedia Commons, fichier Therme Vals facade, Vals, Graubünden, Switzerland - 20051009",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Therme_Vals_facade,_Vals,_Graub%C3%BCnden,_Switzerland_-_20051009.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg/1280px-Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
+        "alt": "Façade des thermes de Vals, avec des baies profondes dans les murs de pierre.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg",
         "local_url": "images/references/therme_vals.jpg",
         "rights_status": "open-license",
-        "rights_note": "Auteur non renseigné dans les métadonnées Commons ; vérifier la page source avant réutilisation avancée.",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+        "author": "p2cl",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
       },
       "ambiance": {
         "description": "À Vals, la pierre se retrouve sous les pieds et sur les parois, jusqu’au bord des bassins où l’on descend dans l’eau thermale.",
@@ -1206,12 +1228,16 @@
         "social_intention:démocratiser la culture"
       ],
       "image": {
-        "url": "https://blob.production.menil.org/images/twill/5afd72fa-03fb-4552-9b75-c5e195868043/the-cy-twombly-gallery-exterior-photo-by-peter-molick.jpg",
-        "alt": "Extérieur de la Cy Twombly Gallery à Houston.",
-        "credit": "Image : The Menil Collection, photo Peter Molick",
-        "source_url": "https://www.menil.org/campus/cy-twombly-gallery",
-        "rights_status": "needs-permission",
-        "rights_note": "Aucune licence ouverte de réutilisation large n'est enregistrée dans les données pour cette source."
+        "url": "https://live.staticflickr.com/4006/5129415287_696d241fa7_b.jpg",
+        "alt": "Angle de la galerie Cy Twombly, entre les murs clairs et la grille de la toiture en débord.",
+        "credit": "Photo sur Flickr",
+        "source_url": "https://www.flickr.com/photos/kewing/5129415287/",
+        "local_url": "images/references/cy_twombly_gallery.jpg",
+        "rights_status": "limited-license",
+        "author": "Keith Ewing",
+        "license": "CC BY-NC 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+        "rights_note": "Usage non commercial. Image affichée sans recadrage."
       },
       "ambiance": {
         "description": "Au-dessus des tableaux, une toile de lin filtre le jour et répartit la lumière sur les murs pâles de la galerie.",
@@ -1297,157 +1323,6 @@
           "light_aspect:naturelle": "Dans les galeries, le jour vient du toit vitré et entre aussi par certaines grandes baies tournées vers le parc.",
           "light_aspect:filtrée": "Au-dessus des salles d’exposition, plusieurs surfaces dans la toiture vitrée atténuent et répartissent le jour avant son entrée.",
           "visual_effect:clair": "Dans les galeries, le jour arrive à travers la toiture vitrée. Certaines baies prolongent le regard vers le parc."
-        }
-      }
-    },
-    {
-      "id": "hagia_sophia",
-      "name": "Hagia Sophia",
-      "architect_or_period": "Anthemius de Tralles et Isidore de Milet",
-      "location": "Istanbul, Turquie",
-      "year": "532-537",
-      "physical_tags": [
-        "light_aspect:zénithale",
-        "light_aspect:diffuse",
-        "spatial_device:voûte",
-        "material_aspect:pierre"
-      ],
-      "subjective_tags": [
-        "visual_effect:monumental",
-        "sound_effect:enveloppant",
-        "symbolic_atmosphere:sacré",
-        "symbolic_atmosphere:spirituel",
-        "symbolic_effect:majestueux",
-        "sound_effect:ample",
-        "sound_effect:réverbérant",
-        "sound_effect:écho",
-        "symbolic_atmosphere:rituel"
-      ],
-      "keywords_fr": [
-        "dôme",
-        "anneau de lumière",
-        "pendentifs",
-        "mosaïque",
-        "flottement",
-        "sacré",
-        "son réverbérant",
-        "son ample",
-        "son écho",
-        "ambiance rituelle",
-        "immersion son"
-      ],
-      "sources": [
-        "https://www.hagiasophia.com/architecture",
-        "https://whc.unesco.org/en/list/356/",
-        "https://www.britannica.com/topic/Hagia-Sophia"
-      ],
-      "intention_tags": [
-        "site_intention:ancrer dans le site",
-        "spatial_intention:séquence rituelle",
-        "climate_intention:contrôler l'éclairage",
-        "material_intention:rendre tactile",
-        "structure_intention:faire forme porteuse",
-        "social_intention:célébrer",
-        "symbolic_intention:sacraliser",
-        "perceptual_intention:envelopper",
-        "perceptual_intention:intensifier"
-      ],
-      "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/1280px-Hagia_Sophia_%28228968325%29.jpeg",
-        "alt": "Hagia Sophia à Istanbul, avec son grand volume central et ses coupoles.",
-        "credit": "Image : Wikimedia Commons, fichier Hagia Sophia (228968325)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg",
-        "local_url": "images/references/hagia_sophia.jpg",
-        "rights_status": "open-license",
-        "author": "Adli Wahid",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      },
-      "ambiance": {
-        "description": "À Sainte-Sophie, un anneau de fenêtres éclaire le pied de la grande coupole, qui semble ainsi se détacher au-dessus de la salle.",
-        "expressions": [
-          "anneau de fenêtres",
-          "coupole en surplomb",
-          "impression de flottement"
-        ],
-        "tag_context": {
-          "light_aspect:zénithale": "Au-dessus du vaisseau central, le jour entre par les fenêtres disposées au pied de la grande coupole.",
-          "light_aspect:diffuse": "La couronne de fenêtres répartit le jour sur le pourtour de la coupole et en souligne la base depuis la nef."
-        }
-      }
-    },
-    {
-      "id": "great_mosque_cordoba",
-      "name": "Grande Mosquée-Cathédrale de Cordoue",
-      "architect_or_period": "Architecture omeyyade et extensions chrétiennes",
-      "location": "Cordoue, Espagne",
-      "year": "8e-16e siècles",
-      "physical_tags": [
-        "shadow_aspect:pénombre",
-        "material_aspect:pierre",
-        "path_aspect:exploratoire"
-      ],
-      "subjective_tags": [
-        "symbolic_effect:labyrinthique",
-        "visual_effect:vaste",
-        "symbolic_atmosphere:sacré",
-        "symbolic_effect:mystérieux",
-        "symbolic_effect:impressionnant",
-        "sound_effect:feutré",
-        "sound_effect:réverbérant",
-        "symbolic_atmosphere:rituel"
-      ],
-      "keywords_fr": [
-        "forêt de colonnes",
-        "arcs",
-        "salle hypostyle",
-        "pénombre",
-        "marbre",
-        "rythme",
-        "son réverbérant",
-        "ambiance rituelle",
-        "son feutré"
-      ],
-      "sources": [
-        "https://www.britannica.com/topic/Mosque-Cathedral-of-Cordoba",
-        "https://whc.unesco.org/en/list/313/",
-        "https://mezquita-catedraldecordoba.es/en/discover-the-monument/"
-      ],
-      "intention_tags": [
-        "site_intention:créer un repère",
-        "spatial_intention:séquence rituelle",
-        "climate_intention:exploiter l'inertie",
-        "material_intention:rendre tactile",
-        "social_intention:célébrer",
-        "symbolic_intention:sacraliser",
-        "perceptual_intention:surprendre",
-        "perceptual_intention:désorienter",
-        "spatial_intention:labyrinthe"
-      ],
-      "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg/1280px-Mezquita_de_C%C3%B3rdoba_desde_el_aire_%28C%C3%B3rdoba%2C_Espa%C3%B1a%29.jpg",
-        "alt": "Vue aérienne de la Grande Mosquée-Cathédrale de Cordoue.",
-        "credit": "Image : Wikimedia Commons, fichier Mezquita de Córdoba desde el aire",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg",
-        "local_url": "images/references/great_mosque_cordoba.jpg",
-        "rights_status": "open-license",
-        "author": "Toni Castillo Quero",
-        "license": "CC BY-SA 2.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
-      },
-      "ambiance": {
-        "description": "Dans la pénombre, les colonnes et les arcs bicolores se répètent de travée en travée, et leurs alignements se recomposent à chaque déplacement.",
-        "expressions": [
-          "arcs bicolores",
-          "pénombre entre les colonnes",
-          "alignements changeants"
-        ],
-        "tag_context": {
-          "shadow_aspect:pénombre": "Dans l’ancienne salle de prière, les travées couvertes entre les colonnes sont plus sombres que la cour à ciel ouvert.",
-          "climate_intention:exploiter l'inertie": "Les espaces couverts autour des colonnes sont à l’écart du soleil direct. La part de l’inertie des matériaux reste à documenter."
-        },
-        "tag_labels": {
-          "climate_intention:exploiter l'inertie": "Maçonnerie de la salle hypostyle"
         }
       }
     },
@@ -3106,15 +2981,24 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "ambiance": {
-        "description": "Dans la grande salle de l’école, les tables des ateliers se partagent un espace unique, d’un seul tenant, sans poteaux intérieurs.",
+        "description": "Quatre poutres d’acier portent la toiture au-dessus du grand atelier, où des cloisons basses dessinent des zones de travail dans une même salle.",
         "expressions": [
-          "halle sans poteaux intérieurs",
-          "tables d’atelier",
-          "plateau libre"
+          "atelier sans poteau intérieur",
+          "cloisons basses en chêne",
+          "poutres d’acier au-dessus du toit"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "Les ateliers de la grande salle reçoivent le jour par la façade vitrée, transparente en haut et en grande partie translucide à mi-hauteur.",
-          "visual_effect:clair": "Les façades vitrées bordent la grande salle d’atelier, où les postes de travail occupent un plateau sans poteaux."
+          "light_aspect:naturelle": "Le jour arrive par les façades vitrées de l’atelier. En partie basse, le verre sablé diffuse la lumière. Au-dessus, le verre transparent laisse voir l’extérieur.",
+          "visual_effect:clair": "Les façades vitrées bordent la grande salle d’atelier, où les postes de travail occupent un plateau sans poteaux.",
+          "material_aspect:verre": "Le verre sablé en bas limite les vues à hauteur de travail, tandis que le vitrage supérieur reste transparent.",
+          "spatial_intention:plan libre": "Sur le plateau principal, des cloisons basses en chêne délimitent les zones de travail. Les poteaux porteurs restent en périphérie.",
+          "structure_intention:montrer la structure": "Quatre grandes poutres apparentes franchissent la largeur du bâtiment. La toiture est suspendue à ces poutres."
+        },
+        "tag_labels": {
+          "light_aspect:naturelle": "Jour latéral dans la grande salle",
+          "material_aspect:verre": "Vitrage transparent et verre sablé",
+          "spatial_intention:plan libre": "Plateau d’atelier sans poteaux",
+          "structure_intention:montrer la structure": "Poutres d’acier visibles au-dessus de la toiture"
         }
       }
     },
@@ -3411,7 +3295,8 @@
       "sources": [
         "https://bauhaus-dessau.de/en/institution/foundation/",
         "https://whc.unesco.org/en/list/729/",
-        "https://www.visitdessau.com/en/world-heritage/bauhaus/"
+        "https://www.visitdessau.com/en/world-heritage/bauhaus/",
+        "https://bauhaus-dessau.de/en/venues/bauhaus-building/"
       ],
       "intention_tags": [
         "site_intention:ouvrir sur la ville",
@@ -3435,14 +3320,23 @@
         "license_url": "http://artlibre.org/licence/lal/en"
       },
       "ambiance": {
-        "description": "La grande façade vitrée fait entrer le jour dans les ateliers et laisse percevoir leur volume depuis l’extérieur.",
+        "description": "La façade de verre tourne autour de l’aile des ateliers. Depuis l’extérieur, on voit les planchers et les poteaux derrière le vitrage.",
         "expressions": [
-          "atelier collectif",
-          "façade vitrée",
-          "éclairage naturel des ateliers"
+          "mur-rideau autour des ateliers",
+          "ossature visible derrière le verre",
+          "passerelle entre ateliers et école technique"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "La façade vitrée fait entrer le jour dans les ateliers sur plusieurs niveaux, au-delà de l’ossature de béton."
+          "light_aspect:naturelle": "Le mur-rideau de verre laisse entrer le jour le long de l’aile des ateliers, sur trois niveaux.",
+          "material_aspect:verre": "L’enveloppe vitrée passe devant l’ossature en béton et tourne aux angles de l’aile des ateliers.",
+          "visual_effect:transparent": "Depuis l’extérieur, le vitrage permet de distinguer les espaces de travail et la structure. Depuis les ateliers, il ouvre les vues vers les abords.",
+          "visual_effect:structuré": "Une passerelle aménagée sur deux niveaux relie l’aile vitrée des ateliers à celle de l’école technique."
+        },
+        "tag_labels": {
+          "light_aspect:naturelle": "Jour latéral dans l’aile des ateliers",
+          "material_aspect:verre": "Mur-rideau d’acier et de verre",
+          "visual_effect:transparent": "Ateliers visibles depuis l’extérieur",
+          "visual_effect:structuré": "Ailes reliées par une passerelle"
         }
       }
     },
@@ -3580,7 +3474,9 @@
         "https://www.alvaraalto.fi/en/architecture/paimio-sanatorium/",
         "https://paimiosanatorium.com/",
         "https://paimiosanatorium.com/sanatorium/foundation/",
-        "https://paimiosanatorium.com/the-architecture-of-empathy/"
+        "https://paimiosanatorium.com/the-architecture-of-empathy/",
+        "https://madoken.jp/en/series/39609/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2917967/"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -3605,23 +3501,26 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       },
       "ambiance": {
-        "description": "Face à la forêt de pins, les terrasses permettaient aux patients de passer du temps au soleil et à l’air libre.",
+        "description": "Dans les chambres à deux lits, une fenêtre à double châssis laisse entrer l’air et la forme des lavabos atténue le bruit de l’eau. La terrasse ouvre sur les pins.",
         "expressions": [
-          "terrasses ensoleillées",
-          "forêt de pins",
-          "séjour à l’air libre"
+          "aération par une fenêtre à double châssis",
+          "lavabos conçus pour réduire le bruit",
+          "terrasse de repos face aux pins"
         ],
         "tag_context": {
           "body_effect:sain": "Terrasses au soleil et à l’air libre pour les patients du sanatorium.",
           "body_effect:réparateur": "Les patients se reposaient sur la terrasse, face aux pins.",
           "visual_effect:chaud": "Des bandes jaunes au sol conduisent à l’escalier principal, dont les marches sont jaunes.",
-          "light_aspect:naturelle": "Les fenêtres éclairent les chambres de patients et les terrasses de repos étaient ouvertes au soleil.",
-          "thermal_context:ventilé": "Les terrasses au-dessus des ailes de chambres offraient aux patients un séjour au grand air, face aux pins.",
-          "climate_intention:ventiler naturellement": "Les patients séjournaient sur les terrasses ouvertes. Le fonctionnement de la ventilation des chambres reste à préciser dans la fiche."
+          "light_aspect:naturelle": "Les fenêtres éclairent les chambres de patients. Sur la terrasse, les patients pouvaient passer du temps au soleil.",
+          "thermal_context:ventilé": "L’air extérieur entre dans la chambre par une fenêtre dont les deux châssis s’ouvrent en sens opposés.",
+          "climate_intention:ventiler naturellement": "L’air extérieur traverse l’espace entre les deux châssis avant d’arriver dans la chambre. Ce trajet lui permet de se tempérer.",
+          "sound_effect:silencieux": "Dans les chambres à deux lits, la forme du lavabo limite le bruit de l’eau à l’usage, pour éviter de déranger l’autre patient."
         },
         "tag_labels": {
-          "thermal_context:ventilé": "Air libre sur les terrasses de repos",
-          "climate_intention:ventiler naturellement": "Terrasses de repos à l’air libre"
+          "thermal_context:ventilé": "Admission d’air dans les chambres",
+          "climate_intention:ventiler naturellement": "Fenêtre à double châssis pour l’aération",
+          "light_aspect:naturelle": "Jour par les fenêtres des chambres",
+          "sound_effect:silencieux": "Bruit de l’eau atténué au lavabo"
         }
       }
     },
@@ -3667,7 +3566,8 @@
       "sources": [
         "https://www.alvaraalto.fi/en/architecture/saynatsalo-town-hall/",
         "https://visitjyvaskyla.fi/en/attractions/saynatsalo-town-hall/",
-        "https://www.architecturelab.net/saynatsalo-town-hall-alvar-aalto/"
+        "https://www.architecturelab.net/saynatsalo-town-hall-alvar-aalto/",
+        "https://en.docomomo.fi/projects/saynatsalo-town-hall/"
       ],
       "intention_tags": [
         "site_intention:fusionner avec la nature",
@@ -3692,14 +3592,24 @@
         "license_url": "https://creativecommons.org/licenses/by/3.0"
       },
       "ambiance": {
-        "description": "En montant vers la cour de brique, on quitte le niveau de la rue pour gagner un espace planté qui rassemble les accès.",
+        "description": "Un escalier de granit monte de la rue à la cour plantée. Dans la salle du conseil, des fermes en bois se déploient au-dessus des murs de brique.",
         "expressions": [
-          "montée par les escaliers",
-          "cour plantée surélevée",
-          "brique rouge"
+          "escalier de granit depuis la rue",
+          "cour haute plantée",
+          "fermes en bois de la salle du conseil"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "La cour plantée, surélevée au-dessus de la rue et entourée d’ailes de brique, reçoit le jour à ciel ouvert."
+          "light_aspect:naturelle": "La cour plantée, surélevée au-dessus de la rue et entourée d’ailes de brique, reçoit le jour à ciel ouvert.",
+          "path_aspect:progressif": "L’escalier de granit franchit la différence de niveau entre la rue et la cour intérieure, qui dessert la bibliothèque et l’hôtel de ville.",
+          "material_aspect:brique": "La brique rouge revêt les façades autour de la cour et reste visible à l’intérieur de la salle du conseil.",
+          "material_aspect:bois": "Les pièces obliques des fermes en bois restent apparentes sous le plafond haut de la salle du conseil.",
+          "symbolic_atmosphere:solennel": "La hauteur de la salle du conseil et sa charpente visible marquent l’arrivée dans la pièce où se tenaient les délibérations."
+        },
+        "tag_labels": {
+          "path_aspect:progressif": "Montée de la rue à la cour",
+          "material_aspect:brique": "Brique apparente jusque dans la salle du conseil",
+          "material_aspect:bois": "Fermes en bois de la salle du conseil",
+          "symbolic_atmosphere:solennel": "Montée vers la salle du conseil"
         }
       }
     },
@@ -3820,7 +3730,8 @@
       "sources": [
         "https://theglasshouse.org/explore/the-glass-house/",
         "https://savingplaces.org/places/glass-house",
-        "https://theglasshouse.org/explore/landscape/"
+        "https://theglasshouse.org/explore/landscape/",
+        "https://npgallery.nps.gov/GetAsset/1634a249-bec8-44e1-9ddd-ef6747cf6c04/#page=4"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -3845,14 +3756,24 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "ambiance": {
-        "description": "Le jardin se voit à travers les quatre façades vitrées, tandis qu’un cylindre de brique fait écran au regard à l’intérieur.",
+        "description": "Dans le séjour vitré sur quatre côtés, le regard porte jusqu’à l’étang et au bois. Au milieu du pavillon, la salle de bains se loge dans un cylindre de brique.",
         "expressions": [
-          "vue à travers le pavillon",
-          "parois vitrées sur quatre côtés",
-          "noyau de brique"
+          "vue vers l’étang et le bois",
+          "séjour vitré sur quatre côtés",
+          "salle de bains dans le cylindre de brique"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "Le jour traverse les quatre façades vitrées du pavillon, autour du noyau opaque en brique."
+          "light_aspect:naturelle": "Le jour traverse les quatre façades vitrées du pavillon, autour du noyau opaque en brique.",
+          "material_aspect:brique": "Le cylindre de brique enferme la salle de bains et porte le foyer du côté du séjour.",
+          "visual_effect:panoramique": "Depuis le séjour, les façades vitrées ouvrent des vues sur les abords, l’étang et le bois.",
+          "spatial_intention:plan libre": "Le mobilier répartit les usages dans un espace continu. Le cylindre de brique délimite la salle de bains.",
+          "site_intention:cadrer le paysage": "Le pavillon est implanté sur un promontoire, avec des vues vers l’étang en contrebas et le bois au-delà."
+        },
+        "tag_labels": {
+          "material_aspect:brique": "Cylindre de brique autour de la salle de bains",
+          "visual_effect:panoramique": "Vues du séjour vers le paysage",
+          "spatial_intention:plan libre": "Pièce de vie continue autour du noyau",
+          "site_intention:cadrer le paysage": "Pavillon sur un promontoire au-dessus de l’étang"
         }
       }
     },
@@ -4744,15 +4665,14 @@
         "social_intention:démocratiser la culture"
       ],
       "image": {
-        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Pompidou_Centre.jpg/1280px-Pompidou_Centre.jpg",
-        "alt": "Façade du Centre Pompidou à Paris, avec structure apparente, tuyaux colorés et escalators.",
-        "credit": "Image : Wikimedia Commons, fichier Pompidou Centre",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Pompidou_Centre.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Paris_in_1981_-_Place_Georges-Pompidou.jpg/1280px-Paris_in_1981_-_Place_Georges-Pompidou.jpg",
+        "alt": "La place Georges-Pompidou vue depuis les circulations du Centre en 1981, avec les longues ombres des passants.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Paris_in_1981_-_Place_Georges-Pompidou.jpg",
         "local_url": "images/references/centre_pompidou.jpg",
         "rights_status": "open-license",
-        "author": "Infinitescreen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+        "author": "Todor Atanassov",
+        "license": "Réutilisation libre déclarée par Vassia Atanassova"
       },
       "ambiance": {
         "description": "Les passages et les rassemblements sur la place se déploient au pied d’une façade où tuyaux colorés et circulations restent à vue.",
@@ -5071,7 +4991,9 @@
         "material_aspect:pierre",
         "light_aspect:réfléchie",
         "light_aspect:variable",
-        "path_aspect:exploratoire"
+        "path_aspect:exploratoire",
+        "spatial_device:atrium",
+        "light_aspect:zénithale"
       ],
       "subjective_tags": [
         "visual_effect:monumental",
@@ -5096,12 +5018,15 @@
         "variation lumineuse",
         "icône",
         "sublime",
-        "organique"
+        "organique",
+        "Guggenheim Bilbao"
       ],
       "sources": [
         "https://www.guggenheim-bilbao.eus/en/the-building/the-construction/",
         "https://www.guggenheim-bilbao.eus/en/did-you-know/frank-gehry",
-        "https://www.britannica.com/topic/Guggenheim-Museum-Bilbao"
+        "https://www.britannica.com/topic/Guggenheim-Museum-Bilbao",
+        "https://www.guggenheim-bilbao.eus/en/the-building/inside-the-museum",
+        "https://www.guggenheim-bilbao.eus/en/the-building/outside-the-museum"
       ],
       "intention_tags": [
         "site_intention:ouvrir sur la ville",
@@ -5127,15 +5052,25 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       },
       "ambiance": {
-        "description": "Au bord du Nervión, les reflets changent d’une courbe de titane à l’autre quand on longe le musée.",
+        "description": "Au bord du Nervión, les reflets changent sur les courbes de titane. À l’intérieur, les passerelles relient les galeries autour du grand atrium éclairé par le haut.",
         "expressions": [
-          "reflets sur le titane",
-          "parois courbes",
-          "parcours au bord du fleuve"
+          "reflets sur les plaques de titane",
+          "passerelles courbes autour de l’atrium",
+          "jour par le lanterneau de l’atrium"
         ],
         "tag_context": {
           "light_aspect:réfléchie": "Les plaques de titane des façades courbes renvoient la lumière du ciel sur le côté du musée qui longe le Nervión.",
-          "light_aspect:variable": "En longeant le musée au bord du Nervión, les reflets se déplacent d’une surface de titane à l’autre avec le point de vue."
+          "light_aspect:variable": "En longeant le musée au bord du Nervión, les reflets se déplacent d’une surface de titane à l’autre avec le point de vue.",
+          "light_aspect:zénithale": "Un lanterneau vitré en partie haute laisse entrer le jour au-dessus du grand atrium central.",
+          "spatial_device:atrium": "Depuis le hall, le grand atrium donne accès aux niveaux d’exposition par des passerelles courbes, des escaliers et des ascenseurs.",
+          "path_aspect:exploratoire": "Les passerelles, escaliers et ascenseurs distribuent les galeries autour du vide central, avec des changements de niveau.",
+          "material_aspect:métal": "Les plaques de titane épousent la courbure des volumes visibles depuis la promenade du Nervión."
+        },
+        "tag_labels": {
+          "light_aspect:zénithale": "Jour par le lanterneau au-dessus de l’atrium",
+          "spatial_device:atrium": "Atrium qui distribue les trois niveaux",
+          "path_aspect:exploratoire": "Choix de parcours autour de l’atrium",
+          "material_aspect:métal": "Plaques de titane des volumes en bord du fleuve"
         }
       }
     },
@@ -5356,7 +5291,8 @@
       "sources": [
         "https://www.herzogdemeuron.com/projects/126-tate-modern/",
         "https://dome.mit.edu/handle/1721.3/180163",
-        "https://www.tate.org.uk/visit/tate-modern"
+        "https://www.tate.org.uk/visit/tate-modern",
+        "https://www.artnewspaper.fr/2026/10/29/tarek-atoui-je-vois-la-turbine-hall-comme-un-vaisseau-sonore"
       ],
       "intention_tags": [
         "site_intention:ouvrir sur la ville",
@@ -5381,20 +5317,29 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "ambiance": {
-        "description": "En descendant la rampe de l’ancienne centrale, on prend la mesure de la hauteur et de la longueur de la salle des turbines.",
+        "description": "En descendant la rampe ouest, on découvre toute la hauteur de l’ancienne salle des turbines. Plus loin, une plateforme traverse la halle et donne accès aux galeries.",
         "expressions": [
-          "descente par une rampe",
-          "grande hauteur sous plafond",
-          "ancienne halle industrielle"
+          "rampe ouest dans la salle des turbines",
+          "plateforme au-dessus de la halle",
+          "sons qui se prolongent dans le grand volume"
         ],
         "tag_context": {
-          "memory_effect:strate": "La salle des turbines rappelle l’ancienne centrale au sein du musée.",
-          "atmosphere_effect:réparation": "La rampe descend dans l’immense volume de l’ancienne centrale, où la hauteur et les grandes fenêtres rappellent l’échelle industrielle.",
-          "climate_intention:exploiter l'inertie": "Le musée occupe la centrale en brique. Le rôle de cette enveloppe dans le confort des galeries doit être distingué de leurs installations techniques."
+          "memory_effect:strate": "La plateforme conserve une portion de l’ancien plancher de la centrale. Elle relie désormais les deux côtés du musée au-dessus de la salle des turbines.",
+          "atmosphere_effect:réparation": "La salle des turbines sert aujourd’hui de passage et de lieu d’exposition. Les galeries de la première phase ont été aménagées dans l’ancienne chaufferie au nord.",
+          "climate_intention:exploiter l'inertie": "Le musée occupe la centrale en brique. Le rôle de cette enveloppe dans le confort des galeries doit être distingué de leurs installations techniques.",
+          "path_aspect:progressif": "La rampe relie le parvis ouest au sol de la salle des turbines. En descendant, on voit le volume sur toute sa longueur.",
+          "visual_effect:vaste": "La rampe donne une vue dans la longueur de la halle. Depuis la plateforme qui la traverse, on en perçoit aussi la profondeur vers le niveau bas.",
+          "sound_effect:réverbérant": "Pour son installation de 2026, Tarek Atoui a choisi des percussions et des instruments à pavillon en tenant compte de la façon dont leurs sons se prolongent dans la halle.",
+          "site_intention:reconvertir l'existant": "Les galeries de la première phase occupent l’ancienne chaufferie. La salle des turbines conserve son grand volume et distribue les différents espaces."
         },
         "tag_labels": {
-          "atmosphere_effect:réparation": "Salle des turbines devenue lieu de visite",
-          "climate_intention:exploiter l'inertie": "Maçonnerie de l’ancienne centrale"
+          "atmosphere_effect:réparation": "Ancienne halle industrielle ouverte à la visite",
+          "climate_intention:exploiter l'inertie": "Maçonnerie de l’ancienne centrale",
+          "path_aspect:progressif": "Descente par la rampe ouest",
+          "visual_effect:vaste": "Halle visible de la rampe et de la plateforme",
+          "memory_effect:strate": "Ancien plancher conservé en travers de la halle",
+          "sound_effect:réverbérant": "Sons prolongés dans la salle des turbines",
+          "site_intention:reconvertir l'existant": "Ancienne chaufferie transformée en galeries"
         }
       }
     },
@@ -5409,7 +5354,8 @@
         "material_aspect:rugueux",
         "light_device:grille",
         "light_aspect:filtrée",
-        "vegetal_aspect:naturel"
+        "vegetal_aspect:naturel",
+        "path_aspect:traversant"
       ],
       "subjective_tags": [
         "visual_effect:bas",
@@ -5463,20 +5409,25 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       },
       "ambiance": {
-        "description": "La lumière passe entre les pierres de basalte là où les gabions sont moins serrés, laissant ailleurs la paroi dans l’ombre.",
+        "description": "Le chemin des vignes traverse le chai sous un passage couvert. Là où le basalte est moins serré dans ses cages de métal, le jour passe entre les pierres.",
         "expressions": [
-          "lumière ponctuelle entre les pierres",
-          "basalte à surface rugueuse",
-          "gabions plus ou moins denses"
+          "passage couvert dans l’axe du chemin des vignes",
+          "gabions de basalte plus ou moins serrés",
+          "points de jour entre les pierres"
         ],
         "tag_context": {
-          "light_device:grille": "En façade du chai, des cages grillagées retiennent les pierres de basalte tout en laissant des jours entre elles.",
-          "light_aspect:filtrée": "Dans le chai, des points de jour traversent les interstices des gabions là où les pierres sont moins serrées.",
-          "climate_intention:exploiter l'inertie": "Les architectes ont ajouté une épaisseur de pierres aux façades du chai pour atténuer les écarts de température entre le jour et la nuit."
+          "light_device:grille": "Devant les façades du chai, un treillis métallique retient les pierres de basalte. Les ouvertures visibles varient selon le remplissage des cages.",
+          "light_aspect:filtrée": "Dans les parties où les pierres sont moins serrées, le jour entre par les interstices. La nuit, la lumière intérieure peut ressortir par ces mêmes ouvertures.",
+          "climate_intention:exploiter l'inertie": "Les architectes ont placé cette épaisseur de pierre devant les façades pour limiter l’effet de la chaleur du jour et du froid nocturne dans les locaux.",
+          "material_aspect:pierre": "Le basalte, du vert sombre au noir, remplit des cages ajoutées devant les façades. Dans les parties les plus denses, la pierre masque davantage les ouvertures.",
+          "path_aspect:traversant": "Le plus grand passage traverse le chai dans l’axe du chemin des vignes. Il dessert le chai à barriques, la salle de dégustation et la cuverie."
         },
         "tag_labels": {
-          "light_device:grille": "Interstices des gabions de basalte",
-          "climate_intention:exploiter l'inertie": "Gabions de basalte devant les façades"
+          "light_device:grille": "Cages grillagées remplies de basalte",
+          "climate_intention:exploiter l'inertie": "Masse de basalte devant les façades du chai",
+          "light_aspect:filtrée": "Jour à travers les interstices du basalte",
+          "material_aspect:pierre": "Pierres de basalte local en façade",
+          "path_aspect:traversant": "Chemin des vignes à travers le passage couvert"
         }
       }
     },
@@ -6554,7 +6505,7 @@
       "physical_tags": [
         "path_aspect:fluide",
         "light_aspect:naturelle",
-        "light_device:lanterne",
+        "light_device:fenêtre",
         "sound_aspect:public",
         "vegetal_aspect:jardiné"
       ],
@@ -6591,7 +6542,8 @@
         "https://www.epfl.ch/campus/visitors/buildings/rolex-learning-center/building/",
         "https://www.architecturalrecord.com/articles/8237-rolex-learning-center-by-sanaa",
         "https://www.archilovers.com/projects/30672/rolex-learning-center.html",
-        "https://www.epfl.ch/campus/visitors/wp-content/uploads/2019/02/ENGLISH-Kit2012.pdf#page=5"
+        "https://www.epfl.ch/campus/visitors/wp-content/uploads/2019/02/ENGLISH-Kit2012.pdf#page=5",
+        "https://www.epfl.ch/campus/visitors/wp-content/uploads/2019/02/ENGLISH-Kit2012.pdf#page=3"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -6616,18 +6568,25 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "ambiance": {
-        "description": "Les pentes et les patios ménagent des replis pour lire et des passages pour se croiser dans un même espace continu.",
+        "description": "Le plancher monte et redescend autour de patios vitrés. Les replis des pentes accueillent des places de lecture, tandis que des salles fermées reçoivent le travail en groupe.",
         "expressions": [
-          "sols en pente",
-          "patios au milieu du bâtiment",
-          "espaces de lecture et de rencontre"
+          "pentes et terrasses autour des patios",
+          "jour par les vitrages des patios",
+          "places de lecture et salles de groupe dans le même bâtiment"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "Les façades vitrées du pourtour et des patios apportent le jour jusqu’aux espaces de lecture du plateau.",
-          "light_device:lanterne": "Les patios à ciel ouvert éclairent les espaces de lecture par leurs vitrages verticaux."
+          "light_aspect:naturelle": "Les vitrages du pourtour éclairent les bords du bâtiment. Plus loin des façades, les vitrages verticaux des patios à ciel ouvert apportent le jour aux espaces d’étude voisins.",
+          "light_device:fenêtre": "La lumière passe latéralement à travers les baies qui bordent les patios et atteint les zones intérieures qui leur font face.",
+          "path_aspect:fluide": "Dans le grand plateau, les pentes et les patios infléchissent les trajets. Les terrasses offrent des surfaces planes où s’arrêter ou travailler.",
+          "atmosphere_effect:studieux": "Des places d’étude calme occupent des zones le long des pentes. Des salles de groupe permettent de tenir des réunions ou des séminaires à l’écart de ces places.",
+          "spatial_intention:plan libre": "La bibliothèque et les espaces communs se répartissent sur un même plateau. Les patios, les différences de niveau et quelques salles fermées définissent les usages."
         },
         "tag_labels": {
-          "light_device:lanterne": "Prises de jour par les patios"
+          "light_aspect:naturelle": "Jour du pourtour et des patios",
+          "light_device:fenêtre": "Baies verticales autour des patios à ciel ouvert",
+          "path_aspect:fluide": "Chemins entre pentes, terrasses et patios",
+          "atmosphere_effect:studieux": "Zones de lecture réparties le long des pentes",
+          "spatial_intention:plan libre": "Plateau continu entre bibliothèque et lieux de rencontre"
         }
       }
     },
@@ -6642,7 +6601,8 @@
         "material_aspect:verre",
         "light_aspect:diffuse",
         "vegetal_aspect:naturel",
-        "path_aspect:progressif"
+        "path_aspect:progressif",
+        "light_aspect:zénithale"
       ],
       "subjective_tags": [
         "visual_effect:bas",
@@ -6679,7 +6639,9 @@
         "https://www.architecturaldigest.com/story/musee-du-louvre-lens-sanaa-imrey-culbert-france",
         "https://www.davesinteriors.com/louvre-lens-sanaa-architecture-highlights-key-facts-about-sanaa-design/",
         "https://www.architecturalrecord.com/articles/5814-disappearing-act-sanaas-louvre-lens",
-        "https://www.louvrelens.fr/la-galerie-du-temps/"
+        "https://www.louvrelens.fr/la-galerie-du-temps/",
+        "https://www.louvrelens.fr/le-louvre-lens/architecture-et-parc/",
+        "https://www.louvrelens.fr/le-louvre-lens/les-espaces/pavillon-de-verre/"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -6704,15 +6666,28 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "ambiance": {
-        "description": "Dans le parc de l’ancienne mine, les façades basses reflètent les arbres et se fondent dans les variations du paysage.",
+        "description": "Dans le parc de l’ancienne mine, les arbres se reflètent dans les façades basses d’aluminium. À l’intérieur, le jour descend sur les œuvres de la Galerie du temps, avant que le Pavillon de verre ne rouvre la vue sur le parc.",
         "expressions": [
-          "reflets du parc",
-          "façades basses",
-          "ancienne mine"
+          "arbres reflétés dans l’aluminium anodisé",
+          "jour par le toit de la Galerie du temps",
+          "vues du Pavillon de verre vers le parc et les terrils"
         ],
         "tag_context": {
-          "light_aspect:diffuse": "Dans la Galerie du Temps, des lames suspendues sous la toiture répartissent le jour sur les œuvres et les parois d’aluminium.",
-          "visual_effect:clair": "Dans la Galerie du temps, le jour descend du plafond et les murs d’aluminium produisent des reflets diffus."
+          "light_aspect:diffuse": "Dans la Galerie du temps, la lumière venue du toit se répartit dans la grande salle, sur les œuvres et les murs d’aluminium.",
+          "visual_effect:clair": "Dans la Galerie du temps, le jour descend du plafond et les murs d’aluminium produisent des reflets diffus.",
+          "material_aspect:métal": "Dans le parc, les plaques d’aluminium anodisé des volumes d’exposition reflètent les arbres et le ciel. Dans la Galerie du temps, les murs en aluminium renvoient aussi une partie du jour reçu par le toit.",
+          "material_aspect:verre": "Dans le prolongement de la Galerie du temps, des vitrages sur toute la hauteur du pavillon ouvrent des vues sur le parc, les terrils jumeaux et le stade.",
+          "light_aspect:zénithale": "La Galerie du temps reçoit le jour par le plafond. Sa lumière se distingue de celle qui arrive latéralement par les façades du Pavillon de verre.",
+          "visual_effect:transparent": "Depuis le Pavillon de verre, on voit le parc et des repères du territoire, dont les terrils jumeaux de Loos-en-Gohelle.",
+          "memory_effect:historique": "Le parc du musée occupe l’ancien site des puits 9 et 9 bis. Depuis le Pavillon de verre, les terrils restent visibles dans le paysage."
+        },
+        "tag_labels": {
+          "material_aspect:métal": "Façades basses en aluminium anodisé",
+          "material_aspect:verre": "Façades vitrées du Pavillon de verre",
+          "light_aspect:diffuse": "Jour diffus dans la Galerie du temps",
+          "light_aspect:zénithale": "Jour par la toiture de la Galerie du temps",
+          "visual_effect:transparent": "Vues du Pavillon de verre vers le parc",
+          "memory_effect:historique": "Musée sur l’ancien carreau de fosse"
         }
       }
     },
@@ -6816,10 +6791,11 @@
       "physical_tags": [
         "material_aspect:béton",
         "material_aspect:verre",
-        "spatial_device:voûte",
+        "spatial_device:volume",
         "light_aspect:naturelle",
         "vegetal_aspect:naturel",
-        "path_aspect:fluide"
+        "path_aspect:fluide",
+        "thermal_context:ventilé"
       ],
       "subjective_tags": [
         "visual_effect:ouvert",
@@ -6853,7 +6829,10 @@
       "sources": [
         "https://www.tamabi.ac.jp/en/about/library/",
         "https://www.wallpaper.com/architecture/toyo-ito-architecture-guide",
-        "https://www.archute.com/the-tama-art-university-library-toyo-ito/"
+        "https://www.archute.com/the-tama-art-university-library-toyo-ito/",
+        "https://libopac.tamabi.ac.jp/drupal/ja/hachioji/feature/composition",
+        "https://libopac.tamabi.ac.jp/drupal/en/hachioji/feature/facilities",
+        "https://openjicareport.jica.go.jp/pdf/12182440_02.pdf#page=18"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -6864,7 +6843,8 @@
         "symbolic_intention:moderniser une institution",
         "perceptual_intention:apaiser",
         "perceptual_intention:ralentir",
-        "site_intention:fusionner avec la nature"
+        "site_intention:fusionner avec la nature",
+        "climate_intention:ventiler mécaniquement"
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Tama_bijutsu_daigaku_library.jpg",
@@ -6878,18 +6858,29 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       },
       "ambiance": {
-        "description": "Le sol en pente prolonge le relief du campus sous les arches de béton, où l’on peut s’installer pour lire face aux arbres.",
+        "description": "Au rez-de-chaussée, la pente du campus se poursuit sous les arches. À l’étage, la moquette et les places de lecture individuelles accompagnent le passage vers les rayonnages.",
         "expressions": [
-          "sol en pente",
-          "arches de béton",
-          "lecture face aux arbres"
+          "galerie traversante sur sol de béton en pente",
+          "arches d’acier enrobées de béton",
+          "étage de lecture sur sol moquetté"
         ],
         "tag_context": {
-          "light_aspect:naturelle": "Au rez-de-chaussée, les grands vitrages entre les arches de béton font entrer le jour du campus dans l’espace de lecture.",
-          "symbolic_effect:suggestif": "Au rez-de-chaussée, la pente semble se poursuivre depuis le terrain du campus jusque dans l’espace de lecture."
+          "light_aspect:naturelle": "Au rez-de-chaussée, les vitrages placés entre les arches de façade éclairent la galerie traversante et laissent voir les abords du campus.",
+          "symbolic_effect:suggestif": "Le sol de la galerie du rez-de-chaussée reprend l’inclinaison du chemin d’accès. Les vitrages entre les arches laissent le terrain visible depuis le passage.",
+          "material_aspect:béton": "Les arches qui traversent la bibliothèque sont formées de plaques d’acier enrobées de béton. Au rez-de-chaussée, le sol en béton suit la pente du terrain.",
+          "spatial_device:volume": "Les arches se croisent selon plusieurs directions et portent les planchers. Au rez-de-chaussée, elles laissent une galerie traversante en continuité avec le chemin du campus.",
+          "thermal_context:ventilé": "Dans les bureaux du rez-de-chaussée et à l’étage, de petites bouches au sol diffusent l’air dans la zone occupée. Le vide sous le plancher sert au passage de l’air.",
+          "climate_intention:ventiler mécaniquement": "Le système de traitement d’air alimente les bouches par le vide du plancher surélevé. L’air est envoyé près des usagers, au niveau des espaces de travail et de lecture.",
+          "atmosphere_effect:studieux": "Les rayonnages en libre accès et les places de lecture individuelles sont regroupés à l’étage. Le sol de ce niveau est couvert de moquette."
         },
         "tag_labels": {
-          "symbolic_effect:suggestif": "Pente du campus prolongée sous les arches"
+          "symbolic_effect:suggestif": "Pente du campus prolongée sous les arches",
+          "material_aspect:béton": "Acier enrobé de béton dans les arches",
+          "spatial_device:volume": "Espaces reliés sous des arches porteuses",
+          "light_aspect:naturelle": "Jour par les vitrages entre les arches de façade",
+          "thermal_context:ventilé": "Air traité diffusé par le plancher",
+          "climate_intention:ventiler mécaniquement": "Bouches de soufflage dans le plancher",
+          "atmosphere_effect:studieux": "Places individuelles près des rayonnages à l’étage"
         }
       }
     },
@@ -7034,7 +7025,8 @@
       "sources": [
         "https://londonaquaticscentre.org/about/architecture/",
         "https://www.domusweb.it/en/architecture/2014/02/27/london_aquatics_centre.html",
-        "https://www.archimagazine.com/alonaquatics.htm"
+        "https://www.archimagazine.com/alonaquatics.htm",
+        "https://eumiesawards.com/heritageobject/london-aquatics-centre/"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -7059,18 +7051,25 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       },
       "ambiance": {
-        "description": "Quand les bassins sont occupés, le bruit des plongeons et des éclaboussures anime la grande halle sous le toit ondulant.",
+        "description": "Sous le grand toit ondulant, le jour arrive au bord du bassin de compétition et de la fosse de plongeon, où les impacts dans l’eau rythment les séances.",
         "expressions": [
-          "bruit des plongeons",
-          "bassins de natation",
-          "toit ondulant"
+          "impacts dans l’eau sous les plongeoirs",
+          "vitrages latéraux au niveau des bassins",
+          "toiture ondulante au-dessus de la grande halle"
         ],
         "tag_context": {
           "body_effect:sain": "Bassins dédiés à la nage et au plongeon.",
           "sound_aspect:public": "Des plongeons et des éclaboussures sont audibles quand les bassins sont occupés.",
-          "light_aspect:naturelle": "Les grandes façades vitrées latérales font entrer le jour au niveau des bassins, sous la toiture ondulante.",
-          "water_aspect:bassin": "Les bassins de natation et de plongeon sont regroupés sous le grand toit.",
-          "sound_aspect:aquatique": "Les nageurs et les plongeurs produisent des éclaboussures quand les bassins sont occupés."
+          "light_aspect:naturelle": "Après les Jeux, les tribunes latérales provisoires ont laissé place à des façades vitrées. Le jour entre par ces façades au bord des deux bassins de la halle.",
+          "water_aspect:bassin": "Le bassin de compétition et la fosse de plongeon occupent la grande halle. Le bassin d’entraînement se situe sous le pont de Stratford City.",
+          "sound_aspect:aquatique": "Les mouvements des nageurs et l’impact des plongeurs dans l’eau produisent des éclaboussures au niveau des deux bassins de la halle.",
+          "spatial_device:toiture": "Une même toiture couvre la halle du bassin de compétition et de la fosse de plongeon. Son profil varie au-dessus des bassins."
+        },
+        "tag_labels": {
+          "water_aspect:bassin": "Bassin de compétition, fosse de plongeon et bassin d’entraînement",
+          "sound_aspect:aquatique": "Éclaboussures au bassin de nage et à la fosse de plongeon",
+          "light_aspect:naturelle": "Jour par les vitrages de la halle",
+          "spatial_device:toiture": "Toit ondulant au-dessus de la nage et du plongeon"
         }
       }
     },
@@ -7309,7 +7308,9 @@
       "sources": [
         "https://www.marchvalencia.com/en/blog/estadio-municipal-de-braga-by-souto-de-moura/",
         "https://archjourney.org/projects/braga-municipal-stadium/",
-        "https://arquitecturaviva.com/works/estadio-municipal-de-braga"
+        "https://arquitecturaviva.com/works/estadio-municipal-de-braga",
+        "https://www.centrepompidou.fr/en/ressources/oeuvre/cg4Xgb",
+        "https://www.cm-braga.pt/en/1201/conhecer/historia-e-patrimonio/outros-espacos-patrimoniais-relevantes/item/item-1-678"
       ],
       "intention_tags": [
         "site_intention:cadrer le paysage",
@@ -7333,19 +7334,27 @@
         "license_url": "https://creativecommons.org/licenses/by/2.0"
       },
       "ambiance": {
-        "description": "Entre les deux tribunes de béton, le regard débouche d’un côté sur la paroi rocheuse de la carrière et de l’autre sur la vallée.",
+        "description": "Depuis les deux tribunes de béton, le terrain reste ouvert derrière les buts, entre la roche de la carrière d’un côté et la vallée de l’autre.",
         "expressions": [
-          "stade ouvert derrière les buts",
-          "paroi de carrière",
-          "vue dégagée sur la vallée"
+          "deux tribunes latérales en béton",
+          "paroi de carrière derrière un but",
+          "câbles tendus au-dessus du terrain"
         ],
         "tag_context": {
           "sound_aspect:extérieur": "Les sons du public viennent des deux tribunes de part et d’autre du terrain. La propagation au-delà des extrémités ouvertes reste à préciser.",
-          "climate_intention:protéger du soleil": "Les deux couvertures portées par des câbles abritent les gradins. La zone effectivement à l’ombre varie avec le soleil."
+          "climate_intention:protéger du soleil": "Deux couvertures protègent les gradins. Elles sont soutenues par des câbles tendus entre les sommets des tribunes.",
+          "material_aspect:béton": "Les deux tribunes occupent les longs côtés du terrain. L’une s’appuie du côté de la carrière, l’autre se dresse du côté de la vallée.",
+          "structure_intention:montrer la structure": "Les câbles traversent le vide au-dessus du terrain et relient les deux structures de couverture.",
+          "site_intention:cadrer le paysage": "Les extrémités du terrain sont sans tribune. La paroi de carrière ferme une vue, tandis que l’autre s’ouvre sur la vallée.",
+          "sound_aspect:public": "Pendant les rencontres, les spectateurs se trouvent dans deux gradins en vis-à-vis, le long du terrain."
         },
         "tag_labels": {
           "sound_aspect:extérieur": "Bruits de tribune pendant les matchs",
-          "climate_intention:protéger du soleil": "Couvertures au-dessus des tribunes"
+          "climate_intention:protéger du soleil": "Couvertures au-dessus des gradins",
+          "material_aspect:béton": "Tribunes latérales en béton",
+          "structure_intention:montrer la structure": "Câbles visibles entre les tribunes",
+          "site_intention:cadrer le paysage": "Roche et vallée visibles derrière les buts",
+          "sound_aspect:public": "Son du public dans les gradins latéraux"
         }
       }
     },
@@ -7940,7 +7949,8 @@
       "sources": [
         "https://www.spl.org/hours-and-locations/central-library/central-library-highlights/central-library-architecture",
         "https://www.oma.com/projects/seattle-central-library",
-        "https://www.archdaily.com/11651/seattle-central-library-oma-lmn"
+        "https://www.archdaily.com/11651/seattle-central-library-oma-lmn",
+        "https://www.spl.org/Seattle-Public-Library/documents/transcriptions/tours/Central-Library-Audio-Tour.pdf#page=7"
       ],
       "intention_tags": [
         "spatial_intention:promenade architecturale",
@@ -7950,7 +7960,8 @@
         "symbolic_intention:moderniser une institution",
         "perceptual_intention:ralentir",
         "perceptual_intention:surprendre",
-        "site_intention:ouvrir sur la ville"
+        "site_intention:ouvrir sur la ville",
+        "spatial_intention:rampe continue"
       ],
       "image": {
         "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Seattle_Library_01.jpg/1280px-Seattle_Library_01.jpg",
@@ -7964,19 +7975,28 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
       },
       "ambiance": {
-        "description": "Le lecteur passe de la grande salle publique à une pente bordée de livres, où les collections se suivent sans rupture d’étage.",
+        "description": "Depuis la Cinquième Avenue, on entre dans un grand salon vitré. Plus haut, une rampe en spirale relie quatre niveaux de rayonnages, jusqu’aux abords de la salle de lecture aménagée pour le calme.",
         "expressions": [
-          "rayonnages en pente continue",
-          "salle publique sous verrière",
-          "parcours de lecture"
+          "salon public vitré côté Cinquième Avenue",
+          "rampe continue des rayonnages, niveaux 6 à 9",
+          "plafond absorbant de la salle de lecture"
         ],
         "tag_context": {
           "affective_effect:généreux": "Une grande salle publique et un parcours continu le long des collections.",
-          "light_aspect:naturelle": "Dans le grand salon de lecture public, le jour traverse l’enveloppe vitrée à trame d’acier en losanges.",
-          "social_intention:démocratiser la culture": "Le grand salon public, les salles de réunion et le parcours continu le long des livres offrent différents usages dans la bibliothèque."
+          "light_aspect:naturelle": "Côté Cinquième Avenue, le grand salon du niveau 3 reçoit le jour à travers la façade à trame d’acier en losanges. Au niveau 10, des vitrages du même type éclairent la salle de lecture.",
+          "social_intention:démocratiser la culture": "Le salon public se trouve près de l’entrée de la Cinquième Avenue. La bibliothèque met aussi à disposition des ordinateurs au niveau 5 et une rampe accessible le long des collections des niveaux 6 à 9.",
+          "path_aspect:progressif": "La Books Spiral relie quatre niveaux de rayonnages de documents non fictionnels. On peut en suivre tout le parcours en pente sans escalier.",
+          "spatial_intention:rampe continue": "Les collections suivent la rampe des niveaux 6 à 9. Elle permet de parcourir les rayons dans l’ordre sans rupture entre les étages.",
+          "sound_effect:feutré": "Des coussins de nylon renforcé placés au plafond absorbent une partie du son dans la salle de lecture. Ce dispositif est situé au niveau 10, au-dessus de la spirale de rayonnages.",
+          "sound_aspect:public": "Les échanges ont notamment lieu au salon du niveau 3 et autour des postes informatiques du niveau 5. La salle de lecture est aménagée séparément au niveau 10."
         },
         "tag_labels": {
-          "social_intention:démocratiser la culture": "Espaces de lecture et de rencontre"
+          "social_intention:démocratiser la culture": "Lire, se renseigner et consulter les collections",
+          "light_aspect:naturelle": "Jour par l’enveloppe vitrée du salon public et de la salle de lecture",
+          "path_aspect:progressif": "Rampe des collections du niveau 6 au niveau 9",
+          "spatial_intention:rampe continue": "Rayonnages disposés le long d’une pente continue",
+          "sound_effect:feutré": "Plafond absorbant dans la salle de lecture du niveau 10",
+          "sound_aspect:public": "Activités du salon public et du niveau des ordinateurs"
         }
       }
     },
@@ -8073,7 +8093,9 @@
         "material_aspect:béton",
         "material_aspect:verre",
         "color_aspect:blanc",
-        "path_aspect:fluide"
+        "path_aspect:fluide",
+        "material_aspect:bois",
+        "light_aspect:naturelle"
       ],
       "subjective_tags": [
         "visual_effect:vaste",
@@ -8112,7 +8134,8 @@
         "https://www.oma.com/projects/casa-da-musica",
         "https://casadamusica.com/en/building/",
         "https://www.archdaily.com/619294/casa-da-musica-oma",
-        "https://casadamusica.com/wp-content/uploads/2025/11/Plano-de-Atividades-e-Orcamento-2026.pdf#page=38"
+        "https://casadamusica.com/wp-content/uploads/2025/11/Plano-de-Atividades-e-Orcamento-2026.pdf#page=38",
+        "https://casadamusica.com/en/space/"
       ],
       "intention_tags": [
         "spatial_intention:parcours fluide",
@@ -8136,19 +8159,29 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
       },
       "ambiance": {
-        "description": "Dans le grand auditorium, la musique se joue entre deux baies de verre ondulé qui laissent la ville entrer dans le champ du regard.",
+        "description": "Dans la salle Suggia, deux grandes baies ondulées cadrent la ville aux extrémités de l’auditorium, entre les parois habillées de contreplaqué de pin.",
         "expressions": [
-          "musique en salle",
-          "baies en verre ondulé",
-          "vues sur la ville depuis l’auditorium"
+          "vues sur Porto aux extrémités de la salle",
+          "baies ondulées qui dispersent les réflexions sonores",
+          "parois de contreplaqué de pin"
         ],
         "tag_context": {
           "social_intention:démocratiser la culture": "La programmation associe les concerts à des ateliers et des activités pédagogiques. Il s’agit d’un usage du lieu.",
-          "climate_intention:exploiter l'inertie": "L’enveloppe en béton blanc entoure des espaces aux ouvertures variées. L’utilisation de la masse de béton pour le confort intérieur reste à documenter."
+          "climate_intention:exploiter l'inertie": "L’enveloppe en béton blanc entoure des espaces aux ouvertures variées. L’utilisation de la masse de béton pour le confort intérieur reste à documenter.",
+          "material_aspect:bois": "Les parois et le plafond du grand auditorium sont habillés de contreplaqué de pin nordique, choisi pour l’acoustique de la salle.",
+          "sound_effect:clair": "Dans la salle Suggia, le relief des baies aux extrémités disperse une partie des réflexions sonores.",
+          "sound_effect:musical": "Le son vient des musiciens sur scène dans la salle Suggia, l’auditorium principal.",
+          "light_aspect:naturelle": "Le jour atteint le grand auditorium par les grandes baies vitrées ondulées placées aux deux extrémités de la salle.",
+          "visual_effect:transparent": "Les vitrages relient visuellement la salle Suggia à la ville aux deux extrémités de l’auditorium."
         },
         "tag_labels": {
           "social_intention:démocratiser la culture": "Ateliers et concerts",
-          "climate_intention:exploiter l'inertie": "Volume extérieur en béton blanc"
+          "climate_intention:exploiter l'inertie": "Volume extérieur en béton blanc",
+          "material_aspect:bois": "Contreplaqué de pin de la salle Suggia",
+          "sound_effect:clair": "Réflexions sonores dispersées par le vitrage ondulé",
+          "sound_effect:musical": "Concerts dans la salle Suggia",
+          "light_aspect:naturelle": "Jour par les vitrages de la salle Suggia",
+          "visual_effect:transparent": "Vues sur Porto depuis l’auditorium"
         }
       }
     },
@@ -9558,7 +9591,8 @@
         "path_aspect:sinueux",
         "path_aspect:exploratoire",
         "vegetal_aspect:végétal",
-        "sound_aspect:public"
+        "sound_aspect:public",
+        "color_aspect:vert"
       ],
       "subjective_tags": [
         "symbolic_effect:labyrinthique",
@@ -9592,7 +9626,8 @@
       "sources": [
         "https://www.bofill.com/projects/walden-7",
         "https://ricardobofill.com/projects/walden-7/",
-        "https://archinect.com/ricardo_bofill_taller_arquitectura/project/walden-7"
+        "https://archinect.com/ricardo_bofill_taller_arquitectura/project/walden-7",
+        "https://patrimonicultural.diba.cat/index.php/element/walden-7"
       ],
       "intention_tags": [
         "site_intention:composer avec l'existant",
@@ -9616,17 +9651,25 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
       },
       "ambiance": {
-        "description": "Dans les cours bleues, les passerelles relient les logements à plusieurs niveaux et mettent les balcons des voisins en vis-à-vis.",
+        "description": "Derrière les façades couleur terre cuite, des passerelles traversent les cours bleues et vertes et relient les logements à plusieurs niveaux.",
         "expressions": [
-          "cours intérieures bleues",
-          "passerelles entre logements",
-          "balcons en vis-à-vis"
+          "façades extérieures couleur terre cuite",
+          "cours bleues et vertes",
+          "passerelles entre les étages de logements"
         ],
         "tag_context": {
-          "atmosphere_effect:domestique": "Les passerelles et les coursives relient les logements autour des cours où se font face les balcons."
+          "atmosphere_effect:domestique": "Les coursives donnent accès aux logements, dont les balcons se font face de part et d’autre des cours.",
+          "color_aspect:rouge": "Les façades extérieures sont dans des tons de terre cuite, visibles depuis la rue.",
+          "color_aspect:bleu": "Des tons bleus distinguent les façades intérieures le long des passerelles et des balcons.",
+          "color_aspect:vert": "Des tons vert céladon alternent avec les bleus sur les façades intérieures.",
+          "symbolic_effect:labyrinthique": "Les changements de niveau et les bifurcations du réseau d’escaliers et de passerelles rendent le parcours moins direct entre les cours."
         },
         "tag_labels": {
-          "atmosphere_effect:domestique": "Logements autour de cours communes"
+          "atmosphere_effect:domestique": "Logements autour de cours communes",
+          "color_aspect:rouge": "Tons terre cuite à l’extérieur",
+          "color_aspect:bleu": "Bleus dans les cours intérieures",
+          "color_aspect:vert": "Verts dans les cours intérieures",
+          "symbolic_effect:labyrinthique": "Escaliers et passerelles sur plusieurs niveaux"
         }
       }
     },
@@ -9901,12 +9944,15 @@
         "perceptual_intention:ouvrir l'imaginaire"
       ],
       "image": {
-        "url": "https://flv-prd-oxud8mggj93od145.imgix.net/4f5f7fc5-c5a4-4d84-9f01-421ab0325723/27890-DetailarchitecturaldubatimentdelaFondationLouisVuitton..jpg?fm=pjpg&q=80&dpi=72&cs=srgb&s=a8c3b93dc34095a8d465ccc3c8ccd34b",
-        "alt": "Détail architectural de la Fondation Louis Vuitton, voiles de verre conçus par Frank Gehry.",
-        "credit": "Image : Fondation Louis Vuitton",
-        "source_url": "https://www.fondationlouisvuitton.fr/en/fondation/the-building",
-        "rights_status": "needs-permission",
-        "rights_note": "Aucune licence ouverte de réutilisation large n'est enregistrée dans les données pour cette source."
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/View_of_Paris_from_Fondation_Louis_Vuitton.jpg/1280px-View_of_Paris_from_Fondation_Louis_Vuitton.jpg",
+        "alt": "Vue vers le bois de Boulogne et La Défense depuis la Fondation Louis Vuitton, entre les verrières.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Paris_from_Fondation_Louis_Vuitton.jpg",
+        "local_url": "images/references/fondation_louis_vuitton.jpg",
+        "rights_status": "open-license",
+        "author": "Gerda Arendt",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "ambiance": {
         "description": "Sur les terrasses, les voiles de verre courbe laissent alterner les vues sur les arbres et les reflets du ciel.",
@@ -10347,52 +10393,6 @@
       }
     },
     {
-      "id": "hikma_dandaji",
-      "name": "Complexe communautaire Hikma",
-      "architect_or_period": "Mariam Issoufou Architects (atelier masōmī) et Studio Chahar",
-      "location": "Dandaji, Niger",
-      "year": "2018",
-      "physical_tags": [
-        "material_aspect:terre"
-      ],
-      "subjective_tags": [
-        "atmosphere_effect:studieux",
-        "symbolic_atmosphere:rituel"
-      ],
-      "keywords_fr": [
-        "bibliothèque communautaire",
-        "mosquée",
-        "adobe",
-        "blocs de terre comprimée",
-        "prière",
-        "lecture"
-      ],
-      "sources": [
-        "https://studiochahar.com/hikma-complex/",
-        "https://awards.holcimfoundation.org/past-winners/hikma-complex",
-        "https://www.mariamissoufou.com/3-hikma"
-      ],
-      "intention_tags": [
-        "site_intention:reconvertir l'existant",
-        "social_intention:étudier",
-        "social_intention:rassembler"
-      ],
-      "ambiance": {
-        "description": "On vient lire et étudier dans l’ancienne mosquée en terre, à quelques pas de la nouvelle salle de prière.",
-        "expressions": [
-          "lecture dans l’ancienne mosquée",
-          "murs en terre de la bibliothèque",
-          "proximité de la salle de prière"
-        ],
-        "tag_context": {
-          "material_aspect:terre": "La bibliothèque conserve les murs en adobe de l’ancienne mosquée. La nouvelle mosquée emploie des blocs de terre comprimée.",
-          "atmosphere_effect:studieux": "La bibliothèque installe la lecture et l’étude dans l’ancienne mosquée.",
-          "symbolic_atmosphere:rituel": "La nouvelle salle de prière maintient le culte à côté de la bibliothèque.",
-          "site_intention:reconvertir l'existant": "L’ancienne mosquée est restaurée et aménagée en bibliothèque communautaire."
-        }
-      }
-    },
-    {
       "id": "bibliotheque_muyinga",
       "name": "Bibliothèque de Muyinga",
       "architect_or_period": "BC architects & studies",
@@ -10446,7 +10446,8 @@
           "light_device:perforation": "Ajours entre les blocs de terre",
           "thermal_context:ventilé": "Ventilation traversante de la salle de lecture"
         }
-      }
+      },
+      "photo_gallery_url": "https://www.archdaily.com/467129/library-of-muyinga-bc-architects"
     },
     {
       "id": "sala_beckett_poblenou",
@@ -10496,6 +10497,17 @@
         "tag_labels": {
           "memory_effect:strate": "Traces de l’ancienne coopérative"
         }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Sala_Beckett_-_Pere_IV.jpg/1280px-Sala_Beckett_-_Pere_IV.jpg",
+        "alt": "Ancienne coopérative de Poblenou reconvertie en Sala Beckett, à l’angle de la rue Pere IV.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sala_Beckett_-_Pere_IV.jpg",
+        "local_url": "images/references/sala_beckett_poblenou.jpg",
+        "rights_status": "open-license",
+        "author": "Herodotptlomeu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     },
     {
@@ -10548,7 +10560,8 @@
         "tag_labels": {
           "thermal_context:ventilé": "Ventilation naturelle du gymnase ouvert"
         }
-      }
+      },
+      "photo_gallery_url": "https://www.atelierone.com/green-school-gymnasium"
     },
     {
       "id": "parque_educativo_saberes_ancestrales",
@@ -10603,6 +10616,18 @@
         "tag_labels": {
           "thermal_context:ventilé": "Ventilation traversante par les façades ajourées"
         }
+      },
+      "image": {
+        "url": "https://live.staticflickr.com/3697/14091405658_1c71d0ac6c_b.jpg",
+        "alt": "Rampe, enveloppe en bois et bâtiments sur pilotis du parc éducatif Saberes Ancestrales.",
+        "credit": "Photo sur Flickr",
+        "source_url": "https://www.flickr.com/photos/41252468@N02/14091405658/",
+        "local_url": "images/references/parque_educativo_saberes_ancestrales.jpg",
+        "rights_status": "limited-license",
+        "author": "Taller Síntesis, compte du projet",
+        "license": "CC BY-NC-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "rights_note": "Usage non commercial. Image affichée sans recadrage. Crédit de l’album : Alejandro Arango, équipe de conception et Gobernación de Antioquia."
       }
     },
     {
@@ -10650,6 +10675,1593 @@
           "structure_intention:suspendre": "Les cabanes sont suspendues à la toiture par des tirants en acier et reliées au sol par un socle ou un escalier.",
           "affective_effect:refuge": "Chaque cabane de résidence réunit un logement individuel et un espace réservé au travail d’écriture.",
           "site_intention:cadrer le paysage": "Depuis la place centrale, la vue s’ouvre sur le Léman et les Alpes."
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fondation_Jan_Michalski-09.jpg/1280px-Fondation_Jan_Michalski-09.jpg",
+        "alt": "Cabanes de la Maison de l’écriture sous la toiture ajourée, vues depuis l’escalier.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fondation_Jan_Michalski-09.jpg",
+        "local_url": "images/references/maison_ecriture_montricher.jpg",
+        "rights_status": "open-license",
+        "author": "MHM55",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "friendship_centre_gaibandha",
+      "name": "Friendship Centre",
+      "architect_or_period": "Kashef Mahboob Chowdhury / URBANA",
+      "location": "Gaibandha, Bangladesh",
+      "year": "2011",
+      "physical_tags": [
+        "material_aspect:brique",
+        "water_aspect:bassin",
+        "path_aspect:progressif",
+        "light_aspect:naturelle"
+      ],
+      "subjective_tags": [
+        "affective_effect:abrité"
+      ],
+      "keywords_fr": [
+        "centre de formation",
+        "digue en terre",
+        "brique moulée à la main",
+        "cours intérieures",
+        "galeries couvertes",
+        "bassins réfléchissants"
+      ],
+      "sources": [
+        "https://the.akdn/akdn/akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/friendship-centre",
+        "https://s3.amazonaws.com/media.archnet.org/system/publications/contents/10678/original/DTP103063.pdf#page=1"
+      ],
+      "intention_tags": [
+        "site_intention:ancrer dans le site",
+        "climate_intention:ventiler naturellement",
+        "social_intention:apprendre",
+        "social_intention:rassembler"
+      ],
+      "ambiance": {
+        "description": "Depuis la digue, on descend vers un ensemble de cours en brique, où les passages couverts longent des bassins à ciel ouvert.",
+        "expressions": [
+          "descente depuis la digue",
+          "galeries couvertes en brique",
+          "bassins ouverts dans les cours"
+        ],
+        "tag_context": {
+          "material_aspect:brique": "La brique locale moulée à la main est apparente sur les pavillons et les passages couverts du centre de formation.",
+          "water_aspect:bassin": "Des bassins à ciel ouvert se trouvent entre les pavillons. Leurs surfaces reflètent les façades de brique et le ciel.",
+          "path_aspect:progressif": "Depuis les deux accès, des escaliers descendent de la digue de protection vers le niveau des pavillons et des cours.",
+          "light_aspect:naturelle": "Le jour arrive par les cours à ciel ouvert, entre les pavillons bas en brique, et atteint les galeries sur leurs bords.",
+          "affective_effect:abrité": "Les galeries couvertes offrent des passages abrités au bord des cours et des bassins.",
+          "climate_intention:ventiler naturellement": "Les cours à ciel ouvert ponctuent l’ensemble de pavillons et font partie du dispositif de ventilation naturelle du centre."
+        },
+        "tag_labels": {
+          "water_aspect:bassin": "Bassins à ciel ouvert entre les pavillons",
+          "light_aspect:naturelle": "Jour reçu par les cours ouvertes"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Friendship_Centre_Gaibandha%2C_December_2016_09.jpg/1280px-Friendship_Centre_Gaibandha%2C_December_2016_09.jpg",
+        "alt": "Bassin à ciel ouvert entre des pavillons en brique du Friendship Centre.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Friendship_Centre_Gaibandha%2C_December_2016_09.jpg",
+        "local_url": "images/references/friendship_centre_gaibandha.jpg",
+        "rights_status": "open-license",
+        "author": "Afifa Afrin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "mapungubwe_interpretation_centre",
+      "name": "Centre d’interprétation de Mapungubwe",
+      "architect_or_period": "Peter Rich Architects, avec Michael Ramage, John Ochsendorf, Philippe Block et Henry Fagan pour les voûtes",
+      "location": "Parc national de Mapungubwe, Limpopo, Afrique du Sud",
+      "year": "2009",
+      "physical_tags": [
+        "material_aspect:terre",
+        "material_aspect:pierre",
+        "spatial_device:voûte",
+        "path_aspect:progressif"
+      ],
+      "subjective_tags": [
+        "visual_effect:haut"
+      ],
+      "keywords_fr": [
+        "centre d’interprétation",
+        "voûtes minces",
+        "carreaux en terre stabilisée",
+        "parement de pierre",
+        "rampe en zigzag",
+        "archéologie"
+      ],
+      "sources": [
+        "https://www.peterricharchitects.com/mapungubwe-interpretation-centre",
+        "https://web.mit.edu/masonry/projects/projects_mapungubwe.html"
+      ],
+      "intention_tags": [
+        "site_intention:ancrer dans le site",
+        "structure_intention:faire forme porteuse",
+        "material_intention:mettre en valeur l'artisanat",
+        "social_intention:exposer"
+      ],
+      "ambiance": {
+        "description": "En montant par les rampes en zigzag, on passe du paysage rocheux aux salles d’exposition, sous des voûtes minces en terre stabilisée.",
+        "expressions": [
+          "rampes en zigzag dans la pente",
+          "voûtes en carreaux de terre stabilisée",
+          "parement de pierre visible depuis le paysage"
+        ],
+        "tag_context": {
+          "material_aspect:terre": "Les voûtes sont maçonnées avec des carreaux minces fabriqués sur place à partir de terre stabilisée au ciment.",
+          "material_aspect:pierre": "Les voûtes vues de l’extérieur portent un revêtement de pierre qui prolonge la présence du rocher dans le paysage.",
+          "spatial_device:voûte": "Les voûtes de maçonnerie mince couvrent les salles d’exposition. Leurs bords arqués se lisent à l’approche du centre.",
+          "path_aspect:progressif": "Les rampes suivent le relief en zigzag et desservent les espaces d’exposition.",
+          "visual_effect:haut": "Dans les salles, la courbure des voûtes porte le regard vers leur sommet, au-dessus du parcours d’exposition.",
+          "structure_intention:faire forme porteuse": "Les carreaux de terre stabilisée forment une maçonnerie porteuse non armée qui travaille principalement en compression."
+        },
+        "tag_labels": {
+          "material_aspect:terre": "Carreaux en terre stabilisée des voûtes",
+          "spatial_device:voûte": "Voûtes minces des salles d’exposition"
+        }
+      },
+      "photo_gallery_url": "https://www.peterricharchitects.com/mapungubwe-interpretation-centre"
+    },
+    {
+      "id": "thread_sinthian",
+      "name": "Thread – Résidence d’artistes et centre culturel",
+      "architect_or_period": "Toshiko Mori Architect, avec Jordan MacTavish",
+      "location": "Sinthian, Sénégal",
+      "year": "2015",
+      "physical_tags": [
+        "material_aspect:terre",
+        "spatial_device:toiture",
+        "water_aspect:ruisselant",
+        "water_aspect:canal",
+        "thermal_context:ventilé"
+      ],
+      "subjective_tags": [
+        "affective_effect:abrité"
+      ],
+      "keywords_fr": [
+        "résidence d’artistes",
+        "atelier",
+        "cour",
+        "chaume",
+        "bambou",
+        "citernes",
+        "récupération des eaux pluviales"
+      ],
+      "sources": [
+        "https://tmarch.com/thread",
+        "https://www.albersfoundation.org/foundation/residencies/thread",
+        "https://www.architecturalrecord.com/articles/7998-thread-artists-residence-amp-cultural-center"
+      ],
+      "intention_tags": [
+        "climate_intention:protéger du soleil",
+        "climate_intention:ventiler naturellement",
+        "social_intention:rassembler",
+        "social_intention:travailler"
+      ],
+      "ambiance": {
+        "description": "Les ateliers restent à l’ombre autour des cours, sous un toit de chaume dont les pans inclinés dirigent la pluie vers les citernes.",
+        "expressions": [
+          "ateliers ombragés autour des cours",
+          "toit de chaume incliné vers les cours",
+          "pluie recueillie dans des citernes"
+        ],
+        "tag_context": {
+          "material_aspect:terre": "Les murs du centre utilisent des blocs de terre comprimée avec une structure de toiture en bambou.",
+          "spatial_device:toiture": "La toiture en bambou et chaume se creuse au droit des cours et forme un abri continu au-dessus des espaces de travail en bordure.",
+          "water_aspect:ruisselant": "Lors des pluies, l’eau ruisselle sur les pans de chaume inclinés en direction des cours.",
+          "water_aspect:canal": "Des rigoles recueillent l’eau de pluie descendue du toit et la conduisent jusqu’aux citernes couvertes.",
+          "thermal_context:ventilé": "Les intervalles laissés entre certains blocs de terre laissent circuler l’air dans les espaces intérieurs.",
+          "climate_intention:protéger du soleil": "Les débords de toiture ombragent les espaces de travail le long des cours.",
+          "climate_intention:ventiler naturellement": "L’orientation des espaces et les murs ajourés participent au passage de l’air entre l’extérieur et l’intérieur."
+        },
+        "tag_labels": {
+          "water_aspect:ruisselant": "Eau de pluie sur les pans de chaume",
+          "water_aspect:canal": "Rigoles de collecte vers les citernes",
+          "thermal_context:ventilé": "Passage de l’air par les murs ajourés"
+        }
+      },
+      "photo_gallery_url": "https://iwan.com/portfolio/sinthian-center-senegal/"
+    },
+    {
+      "id": "te_kura_whare_taneatua",
+      "name": "Te Kura Whare",
+      "architect_or_period": "Jasmax, pour Ngāi Tūhoe",
+      "location": "Tāneatua, Aotearoa / Nouvelle-Zélande",
+      "year": "2014",
+      "physical_tags": [
+        "material_aspect:bois",
+        "material_aspect:terre",
+        "spatial_device:atrium",
+        "light_aspect:latérale",
+        "thermal_context:ventilé"
+      ],
+      "subjective_tags": [
+        "memory_effect:mémoriel"
+      ],
+      "keywords_fr": [
+        "maison de gouvernance",
+        "Ngāi Tūhoe",
+        "troncs apparents",
+        "briques de terre",
+        "noms gravés",
+        "ventilation saisonnière",
+        "récupération de chaleur"
+      ],
+      "sources": [
+        "https://jasmax.com/projects/te-kura-whare",
+        "https://living-future.org/case-studies/te-kura-whare/",
+        "https://living-future.org/case-studies/te-kura-whare-2/"
+      ],
+      "intention_tags": [
+        "climate_intention:ventiler naturellement",
+        "climate_intention:ventiler mécaniquement",
+        "climate_intention:exploiter l'inertie",
+        "structure_intention:montrer la structure",
+        "social_intention:rassembler"
+      ],
+      "ambiance": {
+        "description": "Dans l’atrium de la maison de gouvernance de Ngāi Tūhoe, des troncs portent la charpente. Les murs de terre gardent les noms de personnes qui ont participé à la construction.",
+        "expressions": [
+          "troncs visibles dans l’atrium",
+          "noms gravés dans les murs de terre",
+          "fenêtres ouvrantes des espaces de travail"
+        ],
+        "tag_context": {
+          "material_aspect:bois": "Dans les espaces communs, des troncs en bois servent de poteaux et des pièces de bois restent visibles en toiture.",
+          "material_aspect:terre": "Les briques de terre des murs intérieurs ont été fabriquées avec l’aide de volontaires de la communauté.",
+          "spatial_device:atrium": "L’atrium forme un espace commun de grande hauteur où la structure en bois reste visible.",
+          "light_aspect:latérale": "Dans les espaces de travail, le jour entre par les vitrages de façade. Des protections solaires limitent les apports directs en été.",
+          "thermal_context:ventilé": "Les fenêtres ouvrantes apportent de l’air extérieur dans les pièces en façade. En hiver, une ventilation mécanique avec récupération de chaleur complète ce dispositif.",
+          "memory_effect:mémoriel": "Des noms gravés dans les murs de terre rappellent la participation des membres de la communauté à la construction.",
+          "climate_intention:ventiler mécaniquement": "En hiver, le système de ventilation récupère une partie de la chaleur de l’air extrait pour préchauffer l’air neuf.",
+          "climate_intention:exploiter l'inertie": "Les murs en briques de terre et les couches de béton des planchers apportent de l’inertie thermique dans un bâtiment à structure majoritairement en bois."
+        },
+        "tag_labels": {
+          "light_aspect:latérale": "Jour des façades dans les espaces de travail",
+          "thermal_context:ventilé": "Fenêtres ouvrantes et ventilation mécanique en hiver",
+          "memory_effect:mémoriel": "Noms des participants gravés dans la terre"
+        }
+      },
+      "image": {
+        "url": "https://live.staticflickr.com/65535/50347802781_5f10c68d6b_b.jpg",
+        "alt": "Façade d’entrée de Te Kura Whare, avec des éléments de bois de part et d’autre du seuil.",
+        "credit": "Photo sur Flickr",
+        "source_url": "https://www.flickr.com/photos/stefan_marks/50347802781/",
+        "local_url": "images/references/te_kura_whare_taneatua.jpg",
+        "rights_status": "limited-license",
+        "author": "Stefan Marks",
+        "license": "CC BY-NC-ND 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+        "rights_note": "Usage non commercial. Image affichée sans recadrage."
+      }
+    },
+    {
+      "id": "hazelwood_school_glasgow",
+      "name": "École Hazelwood",
+      "architect_or_period": "Gordon Murray & Alan Dunlop Architects",
+      "location": "Glasgow, Écosse, Royaume-Uni",
+      "year": "2007",
+      "physical_tags": [
+        "path_aspect:sinueux",
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [
+        "visual_effect:lisible"
+      ],
+      "keywords_fr": [
+        "école",
+        "surdicécité",
+        "accessibilité sensorielle",
+        "mur-guide",
+        "liège",
+        "orientation tactile",
+        "fenêtres hautes"
+      ],
+      "sources": [
+        "https://www.alandunloparchitects.com/work/selected-work/hazelwood-school",
+        "https://www.oecd.org/content/dam/oecd/en/publications/reports/2011/09/designing-for-education_g1g137f1/9789264112308-en.pdf#page=94",
+        "https://mspace.lib.umanitoba.ca/bitstream/handle/1993/33371/jones_emily.pdf#page=90"
+      ],
+      "intention_tags": [
+        "perceptual_intention:orienter",
+        "material_intention:rendre tactile",
+        "social_intention:apprendre"
+      ],
+      "ambiance": {
+        "description": "Dans le couloir qui longe les salles de classe, les élèves peuvent suivre du bout des doigts un mur de liège dont les reliefs les aident à se repérer.",
+        "expressions": [
+          "mur-guide en liège",
+          "repères tactiles dans le couloir",
+          "fenêtres hautes côté nord"
+        ],
+        "tag_context": {
+          "path_aspect:sinueux": "La circulation principale suit le tracé courbe du bâtiment et dessert les salles de classe.",
+          "light_aspect:latérale": "Dans la circulation principale, des fenêtres en partie haute de la façade nord apportent le jour le long du parcours.",
+          "visual_effect:lisible": "Les contrastes de couleur et le jour reçu par les fenêtres hautes complètent les repères tactiles pour les élèves qui perçoivent la lumière ou les contrastes.",
+          "perceptual_intention:orienter": "Dans le couloir principal, la main peut suivre le revêtement de liège, dont les reliefs donnent des repères le long du cheminement.",
+          "material_intention:rendre tactile": "Le liège du mur-guide offre une surface que les élèves peuvent reconnaître et suivre au toucher."
+        },
+        "tag_labels": {
+          "path_aspect:sinueux": "Couloir qui suit la courbe du bâtiment",
+          "light_aspect:latérale": "Jour par les fenêtres hautes au nord",
+          "visual_effect:lisible": "Repères visuels le long du parcours",
+          "perceptual_intention:orienter": "Mur-guide pour se repérer au toucher",
+          "material_intention:rendre tactile": "Liège au contact de la main"
+        }
+      },
+      "image": {
+        "url": "https://live.staticflickr.com/4083/5040472338_e4f16287fe_b.jpg",
+        "alt": "Couloir de l’école Hazelwood avec un mur-guide en liège le long du passage.",
+        "credit": "Photo sur Flickr",
+        "source_url": "https://www.flickr.com/photos/markhogan/5040472338/",
+        "local_url": "images/references/hazelwood_school_glasgow.jpg",
+        "rights_status": "limited-license",
+        "author": "Mark Hogan",
+        "license": "CC BY-NC-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+        "rights_note": "Usage non commercial. Image affichée sans recadrage."
+      }
+    },
+    {
+      "id": "zero_waste_centre_kamikatsu",
+      "name": "Kamikatsu Zero Waste Center WHY",
+      "architect_or_period": "Hiroshi Nakamura & NAP",
+      "location": "Kamikatsu, Tokushima, Japon",
+      "year": "2020",
+      "physical_tags": [
+        "material_aspect:bois",
+        "material_aspect:verre",
+        "light_aspect:latérale",
+        "path_aspect:sinueux"
+      ],
+      "subjective_tags": [
+        "visual_effect:structuré"
+      ],
+      "keywords_fr": [
+        "centre de tri",
+        "réemploi",
+        "cèdre japonais",
+        "menuiseries récupérées",
+        "façade vitrée",
+        "recyclage"
+      ],
+      "sources": [
+        "https://www.nakam.info/en/works/kamikatsu0/",
+        "https://www.japan.go.jp/kizuna/2021/04/zero-waste_world.html"
+      ],
+      "intention_tags": [
+        "material_intention:réemployer",
+        "structure_intention:montrer la structure",
+        "social_intention:apprendre"
+      ],
+      "ambiance": {
+        "description": "Le parcours de tri suit le bâtiment en fer à cheval. Les fenêtres et portes vitrées récupérées composent une façade dont les cadres de tailles différentes découpent les vues.",
+        "expressions": [
+          "parcours de tri en fer à cheval",
+          "châssis vitrés de réemploi",
+          "poteaux en cèdre local"
+        ],
+        "tag_context": {
+          "material_aspect:bois": "Des pièces de cèdre local forment la structure et une partie des aménagements intérieurs.",
+          "material_aspect:verre": "La façade assemble des fenêtres et des portes vitrées récupérées auprès des habitants, avec des cadres de tailles variées.",
+          "light_aspect:latérale": "Le jour entre latéralement à travers les vitrages assemblés dans la façade. Les châssis de dimensions différentes rythment les vues.",
+          "path_aspect:sinueux": "L’aire de collecte et de tri suit la courbe du bâtiment en fer à cheval.",
+          "visual_effect:structuré": "Les montants des fenêtres et portes réemployées dessinent une trame de dimensions variées sur la façade.",
+          "material_intention:réemployer": "Les habitants ont donné des menuiseries pour la façade. Des éclats de vaisselle ont aussi été incorporés à des sols."
+        },
+        "tag_labels": {
+          "material_aspect:bois": "Structure en cèdre de Kamikatsu",
+          "material_aspect:verre": "Fenêtres et portes vitrées récupérées",
+          "light_aspect:latérale": "Jour par la façade de châssis récupérés",
+          "path_aspect:sinueux": "Parcours autour du centre de tri",
+          "visual_effect:structuré": "Trame irrégulière des anciens châssis",
+          "material_intention:réemployer": "Menuiseries et autres objets réemployés"
+        }
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Kamikatsucho-zero-waste-center.jpeg",
+        "alt": "Façade du centre de Kamikatsu composée de fenêtres récupérées, devant les collines boisées.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kamikatsucho-zero-waste-center.jpeg",
+        "local_url": "images/references/zero_waste_centre_kamikatsu.jpg",
+        "rights_status": "open-license",
+        "author": "Sorrysorry",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    {
+      "id": "ilulissat_icefjord_centre",
+      "name": "Kangiata Illorsua – Centre du fjord glacé d’Ilulissat",
+      "architect_or_period": "Dorte Mandrup",
+      "location": "Ilulissat, Groenland",
+      "year": "2021",
+      "physical_tags": [
+        "material_aspect:bois",
+        "material_aspect:métal",
+        "spatial_device:toiture",
+        "path_aspect:progressif"
+      ],
+      "subjective_tags": [
+        "visual_effect:paysage"
+      ],
+      "keywords_fr": [
+        "centre d’interprétation",
+        "toit accessible",
+        "sentiers",
+        "fjord glacé",
+        "chêne",
+        "portiques d’acier"
+      ],
+      "sources": [
+        "https://isfjordscentret.gl/en/about-us/architecture/",
+        "https://eumiesawards.com/heritageobject/ilulissat-icefjord-centre/",
+        "https://visitgreenland.com/activities/ilulissat-icefjord/"
+      ],
+      "intention_tags": [
+        "site_intention:cadrer le paysage",
+        "spatial_intention:promenade architecturale",
+        "structure_intention:montrer la structure",
+        "social_intention:exposer"
+      ],
+      "ambiance": {
+        "description": "Le sentier monte sur le toit en bois, où l’on marche au-dessus du centre en regardant vers le paysage du fjord.",
+        "expressions": [
+          "toit en bois dans le prolongement du sentier",
+          "vue ouverte vers le fjord",
+          "portiques d’acier de géométries différentes"
+        ],
+        "tag_context": {
+          "material_aspect:bois": "La toiture praticable et les terrasses sont en bois, principalement en chêne européen. Le bois est également présent à l’intérieur.",
+          "material_aspect:métal": "Cinquante-deux portiques d’acier portent le bâtiment. Leur géométrie varie le long du centre.",
+          "spatial_device:toiture": "Le toit rejoint le réseau de sentiers et devient un parcours extérieur sur le bâtiment.",
+          "path_aspect:progressif": "La pente de la toiture permet de passer du niveau du terrain au parcours surélevé.",
+          "visual_effect:paysage": "La promenade au-dessus des salles d’exposition dégage la vue sur le relief et le paysage du fjord."
+        },
+        "tag_labels": {
+          "material_aspect:bois": "Bois du toit et des terrasses",
+          "material_aspect:métal": "Portiques d’acier de géométries variables",
+          "spatial_device:toiture": "Toit accessible dans le prolongement du sentier",
+          "path_aspect:progressif": "Montée depuis le sentier jusqu’au toit",
+          "visual_effect:paysage": "Vue sur le paysage du fjord depuis le toit"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Ilulissat_Isfjordscenter%2C_Greenland_%2854067577094%29.jpg/1280px-Ilulissat_Isfjordscenter%2C_Greenland_%2854067577094%29.jpg",
+        "alt": "Toiture inclinée accessible du centre d’Ilulissat et façades vitrées dans le paysage rocheux.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ilulissat_Isfjordscenter%2C_Greenland_(54067577094).jpg",
+        "local_url": "images/references/ilulissat_icefjord_centre.jpg",
+        "rights_status": "open-license",
+        "author": "Christoph Strässler",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+      }
+    },
+    {
+      "id": "rietveld_schroder_house",
+      "name": "Maison Rietveld–Schröder",
+      "architect_or_period": "Gerrit Rietveld et Truus Schröder-Schräder",
+      "location": "Utrecht, Pays-Bas",
+      "year": "1924",
+      "physical_tags": [
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "cloisons coulissantes à l’étage",
+        "séjour ouvert sur plusieurs façades",
+        "chambres séparables"
+      ],
+      "sources": [
+        "https://www.rietveldschroderhuis.nl/en/explore/biography-of-the-house",
+        "https://www.centraalmuseum.nl/en/collection/12589-maquette-rietveld-schroderhuis-gerrit-rietveld"
+      ],
+      "intention_tags": [
+        "spatial_intention:plan libre"
+      ],
+      "ambiance": {
+        "description": "À l’étage, les cloisons coulissantes permettent de passer d’un séjour ouvert à des chambres séparées, éclairées par les fenêtres des façades.",
+        "expressions": [
+          "cloisons coulissantes à l’étage",
+          "séjour ouvert sur plusieurs façades",
+          "chambres séparables"
+        ],
+        "tag_context": {
+          "light_aspect:latérale": "Le jour entre par les fenêtres de l’étage. Lorsque les cloisons sont repliées, le séjour bénéficie des ouvertures sur plusieurs façades.",
+          "spatial_intention:plan libre": "Les panneaux coulissants et pivotants permettent de modifier la distribution de l’étage selon l’usage."
+        },
+        "tag_labels": {
+          "light_aspect:latérale": "Jour par les fenêtres du séjour à l’étage",
+          "spatial_intention:plan libre": "Étage ouvert ou divisé par des cloisons coulissantes"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG/1280px-Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG",
+        "alt": "Volumes blancs et menuiseries colorées de la maison Rietveld–Schröder à Utrecht.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG",
+        "local_url": "images/references/rietveld_schroder_house.jpg",
+        "rights_status": "open-license",
+        "author": "Picture by Hay Kranen / CC-BY",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "id": "bagsvaerd_church",
+      "name": "Église de Bagsværd",
+      "architect_or_period": "Jørn Utzon",
+      "location": "Bagsværd, Danemark",
+      "year": "1976",
+      "physical_tags": [
+        "material_aspect:béton",
+        "spatial_device:voûte",
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "baies hautes de la nef",
+        "coques de béton blanc",
+        "jour latéral au-dessus des bancs"
+      ],
+      "sources": [
+        "https://www.bagsvaerdkirke.dk/in-english/architecture/utzons-article",
+        "https://dac.dk/en/magazine/places/bagsvaerd-church-2"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Dans la nef, le jour arrive par des baies hautes et éclaire les courbes des coques en béton blanc.",
+        "expressions": [
+          "baies hautes de la nef",
+          "coques de béton blanc",
+          "jour latéral au-dessus des bancs"
+        ],
+        "tag_context": {
+          "material_aspect:béton": "Les coques de béton armé dessinent le plafond ondulant de la nef.",
+          "spatial_device:voûte": "Une succession de coques courbes couvre l’espace où prend place l’assemblée.",
+          "light_aspect:latérale": "Des baies hautes font entrer le jour par le côté de la nef, à hauteur des coques blanches."
+        },
+        "tag_labels": {
+          "material_aspect:béton": "Coques en béton blanc au-dessus de la nef",
+          "spatial_device:voûte": "Plafond ondulant au-dessus des bancs",
+          "light_aspect:latérale": "Jour latéral dans la nef"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Bagsv%C3%A6rd_Church_interior_July_2007.jpg/1280px-Bagsv%C3%A6rd_Church_interior_July_2007.jpg",
+        "alt": "Nef de l’église de Bagsværd et plafond ondulant de béton blanc.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_Church_interior_July_2007.jpg",
+        "local_url": "images/references/bagsvaerd_church.jpg",
+        "rights_status": "open-license",
+        "author": "Erik Christensen",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "black_diamond_copenhagen",
+      "name": "Le Diamant noir – Bibliothèque royale",
+      "architect_or_period": "Schmidt Hammer Lassen",
+      "location": "Copenhague, Danemark",
+      "year": "1999",
+      "physical_tags": [
+        "spatial_device:atrium",
+        "material_aspect:pierre",
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [
+        "visual_effect:paysage"
+      ],
+      "keywords_fr": [
+        "atrium ouvert sur le port",
+        "façade vitrée au bord de l’eau",
+        "granit noir poli"
+      ],
+      "sources": [
+        "https://www.shl.dk/en/work/the-royal-library",
+        "https://www.kb.dk/en/visit-us/black-diamond-copenhagen/about-building",
+        "https://img.kb.dk/export/sites/kb_dk/da/kb/downloadfiler/factsheet_BlackDiamond.pdf#page=2"
+      ],
+      "intention_tags": [
+        "site_intention:composer avec l'existant"
+      ],
+      "ambiance": {
+        "description": "Depuis l’atrium, le regard traverse la façade vitrée jusqu’au port, entre les deux volumes revêtus de granit noir.",
+        "expressions": [
+          "atrium ouvert sur le port",
+          "façade vitrée au bord de l’eau",
+          "granit noir poli"
+        ],
+        "tag_context": {
+          "spatial_device:atrium": "Ce vide intérieur dessert plusieurs niveaux et ouvre la bibliothèque sur le quai.",
+          "material_aspect:pierre": "Le granit noir poli revêt les façades des deux volumes qui bordent l’atrium.",
+          "light_aspect:latérale": "La grande paroi vitrée reçoit le jour du côté du port sur plusieurs niveaux.",
+          "visual_effect:paysage": "La paroi vitrée laisse voir le bassin du port depuis les circulations de l’atrium.",
+          "site_intention:composer avec l'existant": "Des passerelles enjambent la rue pour relier le Diamant noir à l’ancienne bibliothèque."
+        },
+        "tag_labels": {
+          "spatial_device:atrium": "Atrium entre les deux volumes de granit",
+          "material_aspect:pierre": "Granit noir poli des façades",
+          "light_aspect:latérale": "Jour par la façade de l’atrium côté quai",
+          "visual_effect:paysage": "Vue sur le port depuis l’atrium",
+          "site_intention:composer avec l'existant": "Passerelles entre l’extension et la bibliothèque historique"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/SHL_-_Black_Diamond.jpg/1280px-SHL_-_Black_Diamond.jpg",
+        "alt": "Façade vitrée du Diamant noir entre les deux volumes qui donnent sur le quai.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SHL_-_Black_Diamond.jpg",
+        "local_url": "images/references/black_diamond_copenhagen.jpg",
+        "rights_status": "open-license",
+        "author": "Jeroen Pulles",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0"
+      }
+    },
+    {
+      "id": "neues_museum_berlin",
+      "name": "Neues Museum",
+      "architect_or_period": "Friedrich August Stüler. Restauration par David Chipperfield Architects avec Julian Harrap.",
+      "location": "Berlin, Allemagne",
+      "year": "1841–1859 / 2009",
+      "physical_tags": [
+        "material_aspect:béton",
+        "material_aspect:brique"
+      ],
+      "subjective_tags": [
+        "memory_effect:strate"
+      ],
+      "keywords_fr": [
+        "escalier de béton clair",
+        "murs anciens en brique apparente",
+        "agrégats de marbre dans le béton"
+      ],
+      "sources": [
+        "https://davidchipperfield.com/projects/neues-museum",
+        "https://www.smb.museum/en/museums-institutions/museum-fuer-vor-und-fruehgeschichte/online-offers/detail/portrait-of-the-neues-museum/"
+      ],
+      "intention_tags": [
+        "site_intention:composer avec l'existant"
+      ],
+      "ambiance": {
+        "description": "Le nouvel escalier de béton clair s’insère entre les murs de brique du hall, mis à nu par les destructions de la guerre.",
+        "expressions": [
+          "escalier de béton clair",
+          "murs anciens en brique apparente",
+          "agrégats de marbre dans le béton"
+        ],
+        "tag_context": {
+          "material_aspect:béton": "Le béton de l’escalier mêle ciment blanc et éclats de marbre de Saxe.",
+          "material_aspect:brique": "Les murs de brique du hall ont été conservés après la perte de leur ornementation.",
+          "memory_effect:strate": "Le hall réunit les murs de brique anciens et le nouvel escalier réalisé lors de la restauration.",
+          "site_intention:composer avec l'existant": "Le nouvel escalier reprend la disposition de l’original, avec des éléments contemporains plus sobres."
+        },
+        "tag_labels": {
+          "material_aspect:béton": "Escalier préfabriqué en béton clair",
+          "material_aspect:brique": "Brique apparente dans le hall de l’escalier",
+          "memory_effect:strate": "Maçonnerie ancienne autour de l’escalier contemporain",
+          "site_intention:composer avec l'existant": "Forme de l’escalier historique reprise en béton"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Neues_Museum%2C_Berlin._2016-08.jpg/1280px-Neues_Museum%2C_Berlin._2016-08.jpg",
+        "alt": "Façade du Neues Museum sur l’île des Musées à Berlin.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Neues_Museum,_Berlin._2016-08.jpg",
+        "local_url": "images/references/neues_museum_berlin.jpg",
+        "rights_status": "open-license",
+        "author": "Ismoon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "palau_musica_catalana",
+      "name": "Palau de la Música Catalana",
+      "architect_or_period": "Lluís Domènech i Montaner",
+      "location": "Barcelone, Espagne",
+      "year": "1905–1908",
+      "physical_tags": [
+        "light_aspect:zénithale",
+        "light_aspect:colorée",
+        "light_device:vitrail",
+        "spatial_device:voûte"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "coupole inversée en vitrail",
+        "jour coloré au-dessus du parterre",
+        "vitraux des murs latéraux"
+      ],
+      "sources": [
+        "https://www.palaumusica.cat/en/the-history-of-the-palau-de-la-musica_1671659",
+        "https://www.arquitecturacatalana.cat/en/works/palau-de-la-musica-catalana"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Au-dessus des fauteuils de la salle de concert, une verrière de vitraux bleus et dorés descend en coupole inversée et colore le jour.",
+        "expressions": [
+          "coupole inversée en vitrail",
+          "jour coloré au-dessus du parterre",
+          "vitraux des murs latéraux"
+        ],
+        "tag_context": {
+          "light_aspect:zénithale": "La lumière entre au centre du plafond de la salle de concert par une verrière en coupole inversée.",
+          "light_aspect:colorée": "Le verre bleu et doré de la coupole centrale colore la lumière naturelle qui entre dans la salle.",
+          "light_device:vitrail": "Le vitrail forme à la fois la verrière centrale de la salle et des baies sur les côtés.",
+          "spatial_device:voûte": "La verrière forme une coupole inversée au-dessus du public."
+        },
+        "tag_labels": {
+          "light_aspect:zénithale": "Jour par la verrière au-dessus du parterre",
+          "light_aspect:colorée": "Jour teinté par les vitraux de la salle",
+          "light_device:vitrail": "Vitraux du plafond et des murs latéraux",
+          "spatial_device:voûte": "Coupole de verre en saillie vers la salle"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Skylight_and_ceiling_at_Palau_de_la_m%C3%BAsica_catalana.jpg/1280px-Skylight_and_ceiling_at_Palau_de_la_m%C3%BAsica_catalana.jpg",
+        "alt": "Verrière en vitrail au plafond de la salle du Palau de la Música Catalana.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Skylight_and_ceiling_at_Palau_de_la_m%C3%BAsica_catalana.jpg",
+        "local_url": "images/references/palau_musica_catalana.jpg",
+        "rights_status": "open-license",
+        "author": "Elena.laps",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "national_museum_african_american_history_culture",
+      "name": "Musée national de l’histoire et de la culture afro-américaines",
+      "architect_or_period": "Freelon Adjaye Bond / SmithGroup",
+      "location": "Washington, D.C., États-Unis",
+      "year": "2016",
+      "physical_tags": [
+        "material_aspect:métal",
+        "light_aspect:filtrée",
+        "light_device:oculus",
+        "water_aspect:cascade"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "aluminium ajouré couleur bronze",
+        "oculus de la cour de contemplation",
+        "eau en chute dans la cour intérieure"
+      ],
+      "sources": [
+        "https://www.si.edu/newsdesk/factsheets/design-and-construction",
+        "https://cms-collaborative.com/project/national-museum-african-american-history-culture/",
+        "https://www.architecturalrecord.com/articles/11964-national-museum-of-african-american-history-and-culture"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Les panneaux ajourés couleur bronze filtrent le jour en façade, tandis qu’un oculus laisse entrer la lumière au-dessus de la chute d’eau de la cour de contemplation.",
+        "expressions": [
+          "aluminium ajouré couleur bronze",
+          "oculus de la cour de contemplation",
+          "eau en chute dans la cour intérieure"
+        ],
+        "tag_context": {
+          "material_aspect:métal": "La façade est enveloppée de panneaux en aluminium moulé dont la finition est couleur bronze.",
+          "light_aspect:filtrée": "Les ajours des panneaux en aluminium laissent passer une partie du jour et ménagent des vues au travers de l’enveloppe.",
+          "light_device:oculus": "Une ouverture circulaire fait entrer le jour par le haut dans la salle en contrebas.",
+          "water_aspect:cascade": "L’eau tombe au centre de la salle, sous l’oculus."
+        },
+        "tag_labels": {
+          "material_aspect:métal": "Écran extérieur en aluminium moulé",
+          "light_aspect:filtrée": "Jour filtré par les panneaux de façade",
+          "light_device:oculus": "Oculus au-dessus de la cour de contemplation",
+          "water_aspect:cascade": "Chute d’eau dans la cour de contemplation"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Detail_of_Facade_of_National_Museum_of_African_American_History_and_Culture_-_Washington_-_DC_-_USA_%2846978916824%29.jpg/1280px-Detail_of_Facade_of_National_Museum_of_African_American_History_and_Culture_-_Washington_-_DC_-_USA_%2846978916824%29.jpg",
+        "alt": "Détail du motif ajouré des panneaux métalliques de la façade du musée à Washington.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Detail_of_Facade_of_National_Museum_of_African_American_History_and_Culture_-_Washington_-_DC_-_USA_(46978916824).jpg",
+        "local_url": "images/references/national_museum_african_american_history_culture.jpg",
+        "rights_status": "open-license",
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "id": "milwaukee_art_museum_quadracci_pavilion",
+      "name": "Pavillon Quadracci – Milwaukee Art Museum",
+      "architect_or_period": "Santiago Calatrava",
+      "location": "Milwaukee, États-Unis",
+      "year": "2001",
+      "physical_tags": [
+        "light_aspect:zénithale",
+        "spatial_device:toiture"
+      ],
+      "subjective_tags": [
+        "visual_effect:paysage"
+      ],
+      "keywords_fr": [
+        "grand hall vitré",
+        "brise-soleil mobile au-dessus du hall",
+        "vue sur le lac Michigan"
+      ],
+      "sources": [
+        "https://mam.org/info/architecture/quadracci-pavilion/",
+        "https://mam.org/visit/burke-brise-soleil/",
+        "https://mam.org/visit/windhover-hall/"
+      ],
+      "intention_tags": [
+        "climate_intention:protéger du soleil"
+      ],
+      "ambiance": {
+        "description": "Dans le grand hall vitré, le regard s’ouvre sur le lac Michigan sous une toiture que protège un brise-soleil mobile.",
+        "expressions": [
+          "grand hall vitré",
+          "brise-soleil mobile au-dessus du hall",
+          "vue sur le lac Michigan"
+        ],
+        "tag_context": {
+          "light_aspect:zénithale": "La verrière fait entrer le jour au-dessus du hall d’accueil, sous le brise-soleil.",
+          "spatial_device:toiture": "Le hall monte jusqu’à une toiture vitrée portée par une structure d’acier.",
+          "climate_intention:protéger du soleil": "Les ailettes mobiles placées à l’extérieur modulent l’exposition de la toiture vitrée au soleil.",
+          "visual_effect:paysage": "Les vitrages du grand hall d’accueil dégagent la vue sur le lac Michigan."
+        },
+        "tag_labels": {
+          "light_aspect:zénithale": "Jour par la toiture vitrée du hall",
+          "spatial_device:toiture": "Toiture vitrée sous les ailettes mobiles",
+          "climate_intention:protéger du soleil": "Brise-soleil mobile au-dessus du hall",
+          "visual_effect:paysage": "Vue sur le lac depuis le hall"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/2012_Milwaukee_Art_Museum.jpg/1280px-2012_Milwaukee_Art_Museum.jpg",
+        "alt": "Pavillon Quadracci et son brise-soleil ouvert au bord du lac Michigan.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2012_Milwaukee_Art_Museum.jpg",
+        "local_url": "images/references/milwaukee_art_museum_quadracci_pavilion.jpg",
+        "rights_status": "open-license",
+        "author": "Nicholas Hartmann",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "getty_center",
+      "name": "Getty Center – Jardin central",
+      "architect_or_period": "Robert Irwin pour le jardin central. Richard Meier & Partners pour le Getty Center.",
+      "location": "Los Angeles, États-Unis",
+      "year": "1997",
+      "physical_tags": [
+        "water_aspect:cascade",
+        "water_aspect:bassin",
+        "sound_aspect:aquatique",
+        "path_aspect:progressif"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "sentier le long du ruisseau",
+        "cascade sur des gradins de pierre",
+        "bassin des azalées"
+      ],
+      "sources": [
+        "https://www.getty.edu/visit/center/top-things-to-do/architecture/",
+        "https://www.getty.edu/press/pdfs/Getty-Center_Visitor_Experience.pdf#page=2"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Dans le jardin central, on suit le bruit du ruisseau en descendant jusqu’à la cascade qui se déverse dans le bassin des azalées.",
+        "expressions": [
+          "sentier le long du ruisseau",
+          "cascade sur des gradins de pierre",
+          "bassin des azalées"
+        ],
+        "tag_context": {
+          "water_aspect:cascade": "Le ruisseau se déverse dans le bassin sur un mur à gradins de pierre.",
+          "water_aspect:bassin": "Le bassin en contrebas reçoit l’eau du ruisseau et entoure un ensemble d’azalées.",
+          "sound_aspect:aquatique": "Le parcours longe et franchit le ruisseau. Près du bassin, on entend l’eau tomber sur la pierre.",
+          "path_aspect:progressif": "Le sentier descend en suivant le ruisseau jusqu’à la cascade et au bassin."
+        },
+        "tag_labels": {
+          "water_aspect:cascade": "Cascade de pierre en bas du parcours",
+          "water_aspect:bassin": "Bassin circulaire planté d’azalées",
+          "sound_aspect:aquatique": "Bruit du ruisseau et de la cascade",
+          "path_aspect:progressif": "Descente du sentier vers le bassin"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flickr_-_brewbooks_-_The_Central_Garden%2C_Getty_Center.jpg/1280px-Flickr_-_brewbooks_-_The_Central_Garden%2C_Getty_Center.jpg",
+        "alt": "Bassin des azalées du jardin central du Getty Center.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flickr_-_brewbooks_-_The_Central_Garden,_Getty_Center.jpg",
+        "local_url": "images/references/getty_center.jpg",
+        "rights_status": "open-license",
+        "author": "brewbooks from near Seattle, USA",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+      }
+    },
+    {
+      "id": "fort_worth_water_gardens",
+      "name": "Fort Worth Water Gardens",
+      "architect_or_period": "Philip Johnson et John Burgee",
+      "location": "Fort Worth, États-Unis",
+      "year": "1974",
+      "physical_tags": [
+        "water_aspect:cascade",
+        "water_aspect:bassin",
+        "sound_aspect:aquatique",
+        "material_aspect:béton"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "grondement de l’eau sur les gradins",
+        "terrasses de béton",
+        "bassin en contrebas"
+      ],
+      "sources": [
+        "https://www.fortworthtexas.gov/departments/parks/parks-and-trails/fort-worth-water-gardens",
+        "https://www.tclf.org/landscapes/fort-worth-water-garden"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Depuis le rebord du grand bassin, on entend l’eau gronder en dévalant les gradins jusqu’au creux du jardin.",
+        "expressions": [
+          "grondement de l’eau sur les gradins",
+          "terrasses de béton",
+          "bassin en contrebas"
+        ],
+        "tag_context": {
+          "water_aspect:cascade": "Dans le bassin dit actif, l’eau descend sur des terrasses de béton disposées en gradins.",
+          "water_aspect:bassin": "Le grand bassin reçoit l’eau au point bas de l’aménagement, sous le niveau des cheminements du jardin.",
+          "sound_aspect:aquatique": "La chute continue de l’eau sur les terrasses produit le bruit que l’on entend autour du grand bassin.",
+          "material_aspect:béton": "Le béton forme les terrasses parcourues par l’eau et le passage en escalier qui descend vers le bassin."
+        },
+        "tag_labels": {
+          "water_aspect:cascade": "Eau en cascade sur les terrasses de béton",
+          "water_aspect:bassin": "Bassin au pied des cascades",
+          "sound_aspect:aquatique": "Grondement de l’eau sur les gradins",
+          "material_aspect:béton": "Gradins et blocs de béton du bassin"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Fort_Worth_Water_Gardens_Active_Pool1_-_panoramio.jpg/1280px-Fort_Worth_Water_Gardens_Active_Pool1_-_panoramio.jpg",
+        "alt": "Gradins parcourus par l’eau autour du grand bassin des Fort Worth Water Gardens.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Worth_Water_Gardens_Active_Pool1_-_panoramio.jpg",
+        "local_url": "images/references/fort_worth_water_gardens.jpg",
+        "rights_status": "open-license",
+        "author": "j2003af",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "toledo_glass_pavilion",
+      "name": "Glass Pavilion du Toledo Museum of Art",
+      "architect_or_period": "SANAA (Kazuyo Sejima et Ryue Nishizawa)",
+      "location": "Toledo, États-Unis",
+      "year": "2006",
+      "physical_tags": [
+        "material_aspect:verre",
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [
+        "visual_effect:transparent"
+      ],
+      "keywords_fr": [
+        "parois de verre courbe",
+        "vues d’une galerie à l’autre",
+        "patios entre les salles"
+      ],
+      "sources": [
+        "https://www.archdaily.com/54199/glass-pavilion-at-the-toledo-museum-of-art-sanaa-pritzker-prize-2010",
+        "https://projects.pilkington.com/usa/show/3732/Glass-Pavilion-at-the-Toledo-Museum-of-Art.aspx"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Entre les galeries, les parois de verre courbe superposent la vue des salles voisines et celle des arbres des patios.",
+        "expressions": [
+          "parois de verre courbe",
+          "vues d’une galerie à l’autre",
+          "patios entre les salles"
+        ],
+        "tag_context": {
+          "material_aspect:verre": "Le verre pauvre en fer, peu teinté, se retrouve en façade et dans de nombreuses cloisons.",
+          "visual_effect:transparent": "Depuis les circulations, le regard traverse les parois des galeries et peut atteindre des salles voisines ou les patios.",
+          "light_aspect:latérale": "Les parois vitrées tournées vers l’extérieur font entrer le jour par les côtés du pavillon."
+        },
+        "tag_labels": {
+          "material_aspect:verre": "Panneaux de verre courbe autour des salles",
+          "visual_effect:transparent": "Vues à travers plusieurs parois vitrées",
+          "light_aspect:latérale": "Jour par les vitrages des façades et des patios"
+        }
+      },
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Interior_del_Glass_Pavilion.jpg",
+        "alt": "Parois courbes transparentes à l’intérieur du Glass Pavilion de Toledo.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Interior_del_Glass_Pavilion.jpg",
+        "local_url": "images/references/toledo_glass_pavilion.jpg",
+        "rights_status": "open-license",
+        "author": "Kiko 2709 / Adam C Nelson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "beinecke_library",
+      "name": "Bibliothèque Beinecke",
+      "architect_or_period": "Gordon Bunshaft / Skidmore, Owings & Merrill",
+      "location": "New Haven, États-Unis",
+      "year": "1963",
+      "physical_tags": [
+        "material_aspect:pierre",
+        "light_aspect:filtrée"
+      ],
+      "subjective_tags": [
+        "visual_effect:chaud"
+      ],
+      "keywords_fr": [
+        "marbre translucide de la façade",
+        "jour ambré dans le hall",
+        "tour vitrée des livres rares"
+      ],
+      "sources": [
+        "https://beinecke.library.yale.edu/beinecke/about-us/history-and-architecture",
+        "https://www.som.com/projects/yale-university-beinecke-rare-book-and-manuscript-library/"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Dans le hall, le jour prend une teinte chaude en traversant les plaques de marbre qui entourent la tour vitrée des livres rares.",
+        "expressions": [
+          "marbre translucide de la façade",
+          "jour ambré dans le hall",
+          "tour vitrée des livres rares"
+        ],
+        "tag_context": {
+          "material_aspect:pierre": "Le marbre du Vermont est assez mince pour transmettre une partie de la lumière du jour.",
+          "light_aspect:filtrée": "Les plaques translucides laissent passer une partie du jour et limitent l’exposition directe des livres rares à la lumière du soleil.",
+          "visual_effect:chaud": "De jour, la lumière transmise par le marbre donne au hall une teinte ambrée."
+        },
+        "tag_labels": {
+          "material_aspect:pierre": "Plaques minces de marbre en façade",
+          "light_aspect:filtrée": "Jour traversant les plaques de marbre du hall",
+          "visual_effect:chaud": "Teinte ambrée du jour autour de la tour vitrée"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/BeineckeInterior.jpg/1280px-BeineckeInterior.jpg",
+        "alt": "Tour vitrée des livres rares et panneaux de marbre translucide de la bibliothèque Beinecke.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BeineckeInterior.jpg",
+        "local_url": "images/references/beinecke_library.jpg",
+        "rights_status": "open-license",
+        "author": "Jdbrandt at English Wikipedia",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0"
+      }
+    },
+    {
+      "id": "thorncrown_chapel",
+      "name": "Chapelle Thorncrown",
+      "architect_or_period": "E. Fay Jones",
+      "location": "Eureka Springs, États-Unis",
+      "year": "1980",
+      "physical_tags": [
+        "material_aspect:bois",
+        "light_aspect:latérale"
+      ],
+      "subjective_tags": [
+        "visual_effect:paysage"
+      ],
+      "keywords_fr": [
+        "charpente de bois apparente",
+        "vitrages toute hauteur",
+        "sous-bois visible depuis les bancs"
+      ],
+      "sources": [
+        "https://www.thorncrown.com/architecture",
+        "https://www.thorncrown.com/about"
+      ],
+      "intention_tags": [
+        "structure_intention:montrer la structure"
+      ],
+      "ambiance": {
+        "description": "Depuis les bancs, on voit le sous-bois à travers les parois vitrées, entre les montants et les diagonales de la charpente.",
+        "expressions": [
+          "charpente de bois apparente",
+          "vitrages toute hauteur",
+          "sous-bois visible depuis les bancs"
+        ],
+        "tag_context": {
+          "material_aspect:bois": "Les pièces de bois assemblées forment des montants et des diagonales visibles depuis les bancs.",
+          "light_aspect:latérale": "Le jour venant du sous-bois traverse les vitrages disposés le long des côtés de la nef.",
+          "visual_effect:paysage": "Les vitrages entre les montants laissent voir les troncs et le sous-bois autour de la chapelle.",
+          "structure_intention:montrer la structure": "Les montants et les diagonales restent apparents devant les parois vitrées."
+        },
+        "tag_labels": {
+          "material_aspect:bois": "Charpente en bois apparente dans la nef",
+          "light_aspect:latérale": "Jour par les vitrages latéraux de la nef",
+          "visual_effect:paysage": "Vue sur les arbres depuis les bancs",
+          "structure_intention:montrer la structure": "Trame de la charpente visible depuis les bancs"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Thorncrown_Chapel_interior.jpg/1280px-Thorncrown_Chapel_interior.jpg",
+        "alt": "Charpente en bois et parois vitrées de la chapelle Thorncrown.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thorncrown_Chapel_interior.jpg",
+        "local_url": "images/references/thorncrown_chapel.jpg",
+        "rights_status": "open-license",
+        "author": "EEJCC",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "zollverein_ruhr_museum",
+      "name": "Musée de la Ruhr – ancienne laverie de Zollverein",
+      "architect_or_period": "Fritz Schupp et Martin Kremmer. Reconversion par OMA et Böll & Krabel.",
+      "location": "Essen, Allemagne",
+      "year": "1928–1932 / 2010",
+      "physical_tags": [
+        "path_aspect:progressif"
+      ],
+      "subjective_tags": [
+        "memory_effect:strate"
+      ],
+      "keywords_fr": [
+        "montée extérieure à 24 mètres",
+        "éclairage orange de l’escalier mécanique",
+        "ancienne laverie de charbon"
+      ],
+      "sources": [
+        "https://ruhrmuseum.de/en/locations/locations-at-zollverein/ruhr-museum-in-the-coal-washing-plant/",
+        "https://www.zollverein.de/zollverein-unesco-world-heritage-site/history/"
+      ],
+      "intention_tags": [
+        "site_intention:reconvertir l'existant"
+      ],
+      "ambiance": {
+        "description": "Un escalier mécanique éclairé en orange longe la façade jusqu’à l’entrée de l’ancienne laverie de charbon, à 24 mètres au-dessus du sol.",
+        "expressions": [
+          "montée extérieure à 24 mètres",
+          "éclairage orange de l’escalier mécanique",
+          "ancienne laverie de charbon"
+        ],
+        "tag_context": {
+          "path_aspect:progressif": "L’escalier mécanique monte depuis l’extérieur jusqu’au niveau d’accueil de l’ancienne laverie, à 24 mètres.",
+          "memory_effect:strate": "Le parcours muséal occupe les anciens niveaux de traitement du charbon, dont des éléments de machinerie ont été conservés.",
+          "site_intention:reconvertir l'existant": "La reconversion utilise les volumes de la laverie pour accueillir les expositions du musée de la Ruhr."
+        },
+        "tag_labels": {
+          "path_aspect:progressif": "Montée le long de la façade industrielle",
+          "memory_effect:strate": "Installations industrielles conservées dans le musée",
+          "site_intention:reconvertir l'existant": "Musée aménagé dans l’ancienne laverie"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Rolltreppe_Zeche_Zollverein.JPG/1280px-Rolltreppe_Zeche_Zollverein.JPG",
+        "alt": "Escalier mécanique extérieur qui mène à l’ancienne laverie de charbon de Zollverein.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rolltreppe_Zeche_Zollverein.JPG",
+        "local_url": "images/references/zollverein_ruhr_museum.jpg",
+        "rights_status": "open-license",
+        "author": "Martin Falbisoner",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    {
+      "id": "biblioteca_vasconcelos",
+      "name": "Bibliothèque Vasconcelos",
+      "architect_or_period": "Alberto Kalach / Taller de Arquitectura X",
+      "location": "Mexico, Mexique",
+      "year": "2006",
+      "physical_tags": [
+        "spatial_device:atrium",
+        "material_aspect:métal"
+      ],
+      "subjective_tags": [
+        "visual_effect:haut"
+      ],
+      "keywords_fr": [
+        "rayonnages d’acier suspendus",
+        "allée sous les passerelles",
+        "dégagement vertical sur plusieurs niveaux"
+      ],
+      "sources": [
+        "https://mexicocity.cdmx.gob.mx/venues/vasconcelos-library/",
+        "https://architecture-history.org/library/AJ/Biblioteca%20Vasconcelos.pdf#page=6"
+      ],
+      "intention_tags": [
+        "structure_intention:suspendre"
+      ],
+      "ambiance": {
+        "description": "Depuis l’allée centrale, on voit les rayonnages d’acier suspendus se superposer de part et d’autre du vide.",
+        "expressions": [
+          "rayonnages d’acier suspendus",
+          "allée sous les passerelles",
+          "dégagement vertical sur plusieurs niveaux"
+        ],
+        "tag_context": {
+          "spatial_device:atrium": "L’allée traverse un vide ouvert sur les étages de rayonnages et sur les passerelles.",
+          "material_aspect:métal": "Les cadres des rayonnages et les circulations suspendues montrent leurs éléments métalliques depuis l’allée.",
+          "visual_effect:haut": "Depuis l’allée, on peut regarder entre les rayonnages et les passerelles jusqu’à la charpente.",
+          "structure_intention:suspendre": "Les ensembles de rayonnages sont suspendus à la structure du bâtiment. Leur disposition libère le niveau de l’allée centrale."
+        },
+        "tag_labels": {
+          "spatial_device:atrium": "Grand vide au-dessus de l’allée centrale",
+          "material_aspect:métal": "Rayonnages et passerelles en acier",
+          "visual_effect:haut": "Vue sur les niveaux de rayonnages depuis le sol",
+          "structure_intention:suspendre": "Rayonnages suspendus de part et d’autre de l’allée"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg/1280px-Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg",
+        "alt": "Rayonnages métalliques superposés dans le grand vide de la bibliothèque Vasconcelos.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg",
+        "local_url": "images/references/biblioteca_vasconcelos.jpg",
+        "rights_status": "open-license",
+        "author": "Jorge Mendoza",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    },
+    {
+      "id": "museo_nacional_antropologia_mexico",
+      "name": "Musée national d’anthropologie de Mexico",
+      "architect_or_period": "Pedro Ramírez Vázquez, Rafael Mijares Alcérreca et Jorge Campuzano",
+      "location": "Mexico, Mexique",
+      "year": "1964",
+      "physical_tags": [
+        "spatial_device:toiture",
+        "water_aspect:fontaine"
+      ],
+      "subjective_tags": [
+        "affective_effect:abrité"
+      ],
+      "keywords_fr": [
+        "toiture du Parapluie sur un seul pilier",
+        "rideau d’eau autour de la colonne",
+        "zone abritée au milieu de la cour"
+      ],
+      "sources": [
+        "https://lugares.inah.gob.mx/es/pagina-de-elemento/1988",
+        "https://www.inah.gob.mx/foto-del-dia/el-paraguas-emblema-arquitectonico-del-museo-nacional-de-antropologia"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Au milieu de la cour, une toiture abrite les visiteurs tandis qu’un rideau d’eau tombe autour de son unique pilier.",
+        "expressions": [
+          "toiture du Parapluie sur un seul pilier",
+          "rideau d’eau autour de la colonne",
+          "zone abritée au milieu de la cour"
+        ],
+        "tag_context": {
+          "spatial_device:toiture": "Une seule colonne centrale porte la grande couverture de la cour.",
+          "water_aspect:fontaine": "La fontaine laisse tomber l’eau près de la colonne, depuis le centre de la couverture jusqu’au sol de la cour.",
+          "affective_effect:abrité": "La grande toiture permet de traverser une partie de la cour à couvert."
+        },
+        "tag_labels": {
+          "spatial_device:toiture": "Toiture du Parapluie dans la cour centrale",
+          "water_aspect:fontaine": "Rideau d’eau du Parapluie",
+          "affective_effect:abrité": "Abri au milieu de la cour du musée"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Fuente_Paraguas.jpg/1280px-Fuente_Paraguas.jpg",
+        "alt": "Toiture du Parapluie dans la cour du musée et chute d’eau autour du pilier.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fuente_Paraguas.jpg",
+        "local_url": "images/references/museo_nacional_antropologia_mexico.jpg",
+        "rights_status": "open-license",
+        "author": "Ideasbasicas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "galleria_vittorio_emanuele_ii",
+      "name": "Galerie Vittorio Emanuele II",
+      "architect_or_period": "Giuseppe Mengoni",
+      "location": "Milan, Italie",
+      "year": "1865–1877",
+      "physical_tags": [
+        "light_aspect:zénithale",
+        "material_aspect:verre",
+        "path_aspect:traversant"
+      ],
+      "subjective_tags": [],
+      "keywords_fr": [
+        "coupole de verre sur ossature de fer",
+        "jour au croisement des galeries",
+        "mosaïques au sol de l’octogone"
+      ],
+      "sources": [
+        "https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00142/",
+        "https://www.italia.it/en/lombardy/milan/vittorio-emanuele-ii-gallery"
+      ],
+      "intention_tags": [],
+      "ambiance": {
+        "description": "Au croisement des deux galeries, le jour descend à travers la coupole de verre et de fer et éclaire les mosaïques de l’octogone.",
+        "expressions": [
+          "coupole de verre sur ossature de fer",
+          "jour au croisement des galeries",
+          "mosaïques au sol de l’octogone"
+        ],
+        "tag_context": {
+          "light_aspect:zénithale": "Le jour entre par le haut à travers la coupole vitrée, au croisement des deux axes du passage couvert.",
+          "material_aspect:verre": "Les toitures vitrées des passages se rejoignent sous une coupole de verre portée par une ossature de fer.",
+          "path_aspect:traversant": "L’axe principal relie les deux places en passant par l’espace octogonal sous la coupole."
+        },
+        "tag_labels": {
+          "light_aspect:zénithale": "Jour par la coupole au centre de la galerie",
+          "material_aspect:verre": "Verrières sur les galeries et l’octogone",
+          "path_aspect:traversant": "Passage couvert entre les places du Duomo et de la Scala"
+        }
+      },
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Galleria_Vittorio_Emanuele_II_2382.jpg/1280px-Galleria_Vittorio_Emanuele_II_2382.jpg",
+        "alt": "La coupole vitrée et les galeries de la Galleria Vittorio Emanuele II, à Milan.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II_2382.jpg",
+        "local_url": "images/references/galleria_vittorio_emanuele_ii.jpg",
+        "rights_status": "open-license",
+        "author": "C messier",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    {
+      "id": "tij_bird_observatory",
+      "name": "Observatoire à oiseaux Tij",
+      "architect_or_period": "RAU Architects et RO&AD Architecten",
+      "location": "Stellendam, Pays-Bas",
+      "year": "2019",
+      "physical_tags": [
+        "material_aspect:bois",
+        "path_aspect:progressif",
+        "spatial_device:abri"
+      ],
+      "subjective_tags": [
+        "visual_effect:cadré",
+        "affective_effect:abrité"
+      ],
+      "intention_tags": [
+        "site_intention:cadrer le paysage",
+        "material_intention:réemployer"
+      ],
+      "keywords_fr": [
+        "tunnel sous le sable",
+        "treillis en bois et couverture de roseaux",
+        "vues sur les îlots de nidification"
+      ],
+      "sources": [
+        "https://www.rau.eu/nl/portfolio/het-nest/",
+        "https://www.archdaily.com/915456/tij-observatory-ro-and-ad-architecten"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vogelobservatorium_Tij_P1370026.jpg/1280px-Vogelobservatorium_Tij_P1370026.jpg",
+        "alt": "Sentier bordé de pieux en bois vers la partie visible de l’observatoire Tij, couvert de roseaux.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vogelobservatorium_Tij_P1370026.jpg",
+        "local_url": "images/references/tij_bird_observatory.jpg",
+        "rights_status": "open-license",
+        "author": "G.Lanting",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "ambiance": {
+        "description": "Après un tunnel recouvert de sable, les ouvertures de l’abri en bois et roseaux cadrent les îlots où nichent les sternes.",
+        "expressions": [
+          "tunnel sous le sable",
+          "treillis en bois et couverture de roseaux",
+          "vues sur les îlots de nidification"
+        ],
+        "tag_context": {
+          "path_aspect:progressif": "Le chemin traverse la réserve puis s’efface dans un tunnel couvert de sable à l’approche du poste d’observation.",
+          "visual_effect:cadré": "Depuis l’abri, les ouvertures donnent sur les îlots de nidification du Haringvliet.",
+          "spatial_device:abri": "Une structure en treillis de bois couverte de roseaux abrite les visiteurs qui observent les oiseaux.",
+          "material_intention:réemployer": "Les parois du tunnel sont construites avec d’anciens pieux d’amarrage."
+        },
+        "tag_labels": {
+          "path_aspect:progressif": "Approche par un tunnel sous le sable",
+          "visual_effect:cadré": "Vues sur les îlots de nidification",
+          "spatial_device:abri": "Abri en treillis de bois couvert de roseaux",
+          "material_intention:réemployer": "Pieux d’amarrage réemployés dans le tunnel"
+        }
+      }
+    },
+    {
+      "id": "wadden_sea_centre",
+      "name": "Centre de la mer des Wadden",
+      "architect_or_period": "Dorte Mandrup",
+      "location": "Vester Vedsted, près de Ribe, Danemark",
+      "year": "2017–2021",
+      "physical_tags": [
+        "spatial_device:toiture",
+        "material_aspect:bois"
+      ],
+      "subjective_tags": [
+        "visual_effect:bas"
+      ],
+      "intention_tags": [
+        "site_intention:composer avec l'existant",
+        "material_intention:mettre en valeur l'artisanat"
+      ],
+      "keywords_fr": [
+        "chaume de roseaux",
+        "avant-toits taillés en biais",
+        "volumes bas dans le marais"
+      ],
+      "sources": [
+        "https://dac.dk/en/magazine/places/wadden-sea-centre-in-ribe-389",
+        "https://eumiesawards.com/heritageobject/wadden-sea-centre/",
+        "https://www.vadehavscentret.dk/en/exhibition/about-the-wadden-sea-center/"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Vadehavscentret_2020_1.jpg/1280px-Vadehavscentret_2020_1.jpg",
+        "alt": "Vue extérieure du Centre de la mer des Wadden de Dorte Mandrup à Vester Vedsted.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vadehavscentret_2020_1.jpg",
+        "local_url": "images/references/wadden_sea_centre.jpg",
+        "rights_status": "open-license",
+        "author": "Hjart",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "ambiance": {
+        "description": "Au milieu des marais plats, le chaume de roseaux se prolonge du toit jusque sous les avant-toits et sur les façades basses.",
+        "expressions": [
+          "chaume de roseaux",
+          "avant-toits taillés en biais",
+          "volumes bas dans le marais"
+        ],
+        "tag_context": {
+          "spatial_device:toiture": "À l’extérieur, les longues coupes dans le chaume de roseaux dessinent les débords du toit.",
+          "visual_effect:bas": "Les volumes bas se lisent sur l’horizon plat du marais.",
+          "material_intention:mettre en valeur l'artisanat": "La couverture en roseaux, savoir-faire de la région, est employée sur les façades et les toits."
+        },
+        "tag_labels": {
+          "spatial_device:toiture": "Débords du toit revêtus de roseaux",
+          "visual_effect:bas": "Volumes bas dans le paysage du marais",
+          "material_intention:mettre en valeur l'artisanat": "Couverture de roseaux selon le savoir-faire local"
+        }
+      }
+    },
+    {
+      "id": "fogo_island_inn",
+      "name": "Fogo Island Inn",
+      "architect_or_period": "Todd Saunders / Saunders Architecture",
+      "location": "Joe Batt’s Arm, Terre-Neuve-et-Labrador, Canada",
+      "year": "2013",
+      "physical_tags": [
+        "light_aspect:naturelle",
+        "material_aspect:verre",
+        "light_device:fenêtre"
+      ],
+      "subjective_tags": [
+        "visual_effect:horizon",
+        "visual_effect:cadré"
+      ],
+      "intention_tags": [
+        "site_intention:cadrer le paysage",
+        "material_intention:mettre en valeur l'artisanat",
+        "symbolic_intention:renouveler une tradition"
+      ],
+      "keywords_fr": [
+        "horizon atlantique depuis les chambres",
+        "baies pleine hauteur",
+        "textiles fabriqués sur l’île"
+      ],
+      "sources": [
+        "https://fogoislandinn.ca/our-inn/our-radical-approach/architecture-design/",
+        "https://www.archdaily.com/441419/fogo-island-inn-saunders-architecture",
+        "https://www.architecturalrecord.com/articles/5826-on-the-edge-of-the-world",
+        "https://www.azuremagazine.com/article/todd-saunders-breathtaking-fogo-island-inn/"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Fogo_Island_Inn_%2833878935285%29.jpg/1280px-Fogo_Island_Inn_%2833878935285%29.jpg",
+        "alt": "Fogo Island Inn et ses pilotis à Joe Batt’s Arm, sur le littoral de Terre-Neuve.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fogo_Island_Inn_(33878935285).jpg",
+        "local_url": "images/references/fogo_island_inn.jpg",
+        "rights_status": "open-license",
+        "author": "Paul Asman and Jill Lenoble",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "ambiance": {
+        "description": "Au dernier étage, de hautes baies cadrent l’Atlantique depuis des chambres où l’on retrouve le poêle à bois et les textiles de l’île.",
+        "expressions": [
+          "horizon atlantique depuis les chambres",
+          "baies pleine hauteur",
+          "textiles fabriqués sur l’île"
+        ],
+        "tag_context": {
+          "light_aspect:naturelle": "Dans les chambres Newfoundland du dernier étage, le jour arrive par de grandes baies tournées vers l’Atlantique.",
+          "light_device:fenêtre": "Les chambres Newfoundland du dernier étage disposent de baies pleine hauteur avec des parties ouvrantes.",
+          "material_intention:mettre en valeur l'artisanat": "Le mobilier et les textiles des chambres ont été fabriqués avec des artisans de l’île.",
+          "symbolic_intention:renouveler une tradition": "Les pilotis reprennent le principe des appuis des anciennes installations de pêche sur le littoral rocheux."
+        },
+        "tag_labels": {
+          "light_aspect:naturelle": "Jour par les baies des chambres du dernier étage",
+          "light_device:fenêtre": "Baies toute hauteur orientées vers l’Atlantique",
+          "material_intention:mettre en valeur l'artisanat": "Mobilier et textiles fabriqués sur l’île",
+          "symbolic_intention:renouveler une tradition": "Pilotis inspirés des constructions de pêche"
+        }
+      }
+    },
+    {
+      "id": "igualada_cemetery",
+      "name": "Cimetière-parc d’Igualada",
+      "architect_or_period": "Enric Miralles et Carme Pinós",
+      "location": "Igualada, Catalogne, Espagne",
+      "year": "1985–1994",
+      "physical_tags": [
+        "material_aspect:béton",
+        "material_aspect:bois",
+        "path_aspect:sinueux",
+        "path_aspect:progressif"
+      ],
+      "subjective_tags": [
+        "visual_effect:resserrement",
+        "symbolic_atmosphere:rituel",
+        "memory_effect:mémoriel"
+      ],
+      "intention_tags": [
+        "spatial_intention:séquence rituelle",
+        "site_intention:ancrer dans le site"
+      ],
+      "keywords_fr": [
+        "descente en lacets",
+        "niches funéraires en béton",
+        "traverses de bois incrustées"
+      ],
+      "sources": [
+        "https://www.arquitecturacatalana.cat/en/works/cementiri-nou-digualada",
+        "https://cpinos.com/porfolio/cementerio-de-igualada/"
+      ],
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Nou_cementiri_d%27Igualada_-_2014_-_03.JPG/1280px-Nou_cementiri_d%27Igualada_-_2014_-_03.JPG",
+        "alt": "Vue du cimetière-parc d’Igualada, conçu par Enric Miralles et Carme Pinós.",
+        "credit": "Photo sur Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nou_cementiri_d%27Igualada_-_2014_-_03.JPG",
+        "local_url": "images/references/igualada_cemetery.jpg",
+        "rights_status": "open-license",
+        "author": "Jordiferrer",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "ambiance": {
+        "description": "Le chemin descend dans le terrain entre des niches de béton, sur un sol où des traverses de bois affleurent par endroits.",
+        "expressions": [
+          "descente en lacets",
+          "niches funéraires en béton",
+          "traverses de bois incrustées"
+        ],
+        "tag_context": {
+          "path_aspect:sinueux": "Depuis l’entrée, le tracé descend en zigzag dans le relief vers la zone des sépultures.",
+          "memory_effect:mémoriel": "La descente place le visiteur au niveau des niches et lie la promenade au souvenir des personnes enterrées.",
+          "spatial_intention:séquence rituelle": "Le parcours funéraire descend depuis l’entrée du cimetière jusqu’aux niches.",
+          "material_aspect:bois": "Des traverses de chemin de fer sont incrustées dans le sol des accès et devant les niches."
+        },
+        "tag_labels": {
+          "path_aspect:sinueux": "Descente dans le relief vers les niches",
+          "memory_effect:mémoriel": "Parcours à hauteur des niches funéraires",
+          "spatial_intention:séquence rituelle": "Parcours funéraire depuis l’entrée",
+          "material_aspect:bois": "Traverses de bois incrustées dans le sol"
         }
       }
     }

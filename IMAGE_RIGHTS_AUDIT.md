@@ -1,27 +1,26 @@
 # Audit des droits des images
 
-Dernière vérification : 16 mai 2026.
+Dernière vérification des nouveaux visuels le 10 décembre 2026.
 
-Ce document est un audit technique des licences publiées par les sources. Ce n'est pas un avis juridique. Pour un usage éditorial/commercial ou institutionnel sensible, demander une validation juridique ou une autorisation écrite.
+## État du corpus
 
-## Résultat
+- 144 fiches sur 150 affichent une photographie vérifiée. Le corpus comprend 139 photos sous licence ouverte et 5 sous licence limitée.
+- Les quatre photos Flickr à usage non commercial et celle de la Villa Savoye publiée par l’UNESCO sont affichées sans recadrage avec leur crédit. Les fichiers Flickr sont repris dans leur version diffusée par la source.
+- Les 20 nouvelles photographies et leurs licences sont référencées dans [SOURCES.md](SOURCES.md#nouvelles-r%C3%A9f%C3%A9rences-131-%C3%A0-150). Les visuels du lot précédent et leurs licences sont référencés dans [SOURCES.md](SOURCES.md#photographies-ajout%C3%A9es-au-corpus). À la Fondation Louis Vuitton, le visuel présente la vue depuis une terrasse, avec les verrières au premier plan.
+- Six fiches renvoient à une galerie de photographies consultable sur le site source.
 
-- 120 références ont une image dans `data/references_seed.json`.
-- 115 images viennent de Wikimedia Commons. L'API Commons les déclare sous licence ouverte ou domaine public ; aucune page manquante ou marquée non libre n'a été trouvée.
-- 100 images Commons demandent une attribution. Les métadonnées `author`, `license` et `license_url` ont été ajoutées dans les données pour que le site affiche auteur et licence dans la fiche de détail.
-- 1 image, Villa Savoye, vient de l'UNESCO World Heritage Centre avec une licence limitée `BY-NC-ND`. Elle reste affichée seulement si l'image est conservée telle quelle, avec attribution, pour le site pédagogique non commercial.
-- 4 images issues de sites officiels ou de fondations ne montrent pas de licence ouverte suffisante dans les sources consultées. Elles sont marquées `needs-permission` et ne sont plus affichées par le rendu public tant qu'une autorisation écrite ou une image de remplacement sous licence ouverte n'est pas disponible.
+## Photographies à autoriser ou à trouver
 
-## Images à remplacer ou autoriser
+| Référence | Motif |
+| --- | --- |
+| Chapelle Notre-Dame du Haut, Ronchamp | La chapelle et la Fondation Le Corbusier demandent une autorisation de reproduction. |
+| Unité d’habitation de Marseille | Les œuvres architecturales et les photographies du dossier de la Fondation Le Corbusier demandent une vérification des droits avant réutilisation. |
+| Bibliothèque de Muyinga | Les photographies trouvées sont créditées à leurs auteurs. La réutilisation n’est pas précisée. |
+| The Arc at Green School | Les photographies d’architecture trouvées sont créditées à leurs auteurs. La réutilisation n’est pas précisée. |
+| Centre d’interprétation de Mapungubwe | Une licence du photographe est signalée pour certaines vues. Les droits de reproduction de l’architecture représentée restent à confirmer. |
+| Thread à Sinthian | Les photographies consultées sont créditées à Iwan Baan. La réutilisation n’est pas précisée. |
 
-| Référence | Source actuelle | Décision |
-| --- | --- | --- |
-| `ronchamp` | Sites Le Corbusier | Remplacer ou obtenir une autorisation écrite. |
-| `cy_twombly_gallery` | Menil Collection | Remplacer ou obtenir une autorisation écrite. |
-| `unite_habitation_marseille` | Le Corbusier World Heritage | Remplacer ou obtenir une autorisation écrite FLC/ADAGP. |
-| `fondation_louis_vuitton` | Fondation Louis Vuitton | Remplacer ou obtenir une autorisation écrite. |
-
-## Remplacements Commons effectués
+## Remplacements de mai 2026
 
 Ces remplacements ont été choisis visuellement, importés localement et enrichis par l'audit Commons le 16 mai 2026.
 
@@ -33,7 +32,10 @@ Ces remplacements ont été choisis visuellement, importés localement et enrich
 
 Pour `ronchamp`, `unite_habitation_marseille` et `fondation_louis_vuitton`, le sujet architectural est juridiquement plus sensible, notamment parce que les sources françaises/fondations mentionnent des droits réservés ou des demandes préalables. Les remplacer par Commons doit être revérifié au cas par cas, pas seulement choisi par disponibilité visuelle. Pour `cy_twombly_gallery`, aucune image Commons directement satisfaisante n'a encore été retenue.
 
-Note : `therme_vals` reste sous licence Commons ouverte, mais les métadonnées Commons ne renseignent pas l'auteur. La page source doit rester liée clairement et cette image doit être remplacée si une alternative équivalente avec attribution complète est trouvée.
+## Remplacements d’anciennes photos en décembre 2026
+
+- Centre Pompidou. Vue de la Piazza depuis le Centre en 1981, par Todor Atanassov. La réutilisation libre est déclarée par Vassia Atanassova sur Commons.
+- Thermes de Vals. Vue de la façade de pierre par p2cl, sous CC BY-SA 2.0.
 
 ## Sources et règles consultées
 
@@ -61,4 +63,4 @@ Commande :
 npm run images:audit-rights
 ```
 
-La commande sort avec un code non nul tant qu'il reste des images `needs-permission`. C'est voulu : cela permet de ne pas oublier les cas à remplacer ou autoriser.
+La commande contrôle les licences des photos Commons et Flickr et liste les fiches sans photographie intégrée. Elle signale les images à autoriser ou remplacer avec un code de sortie non nul.

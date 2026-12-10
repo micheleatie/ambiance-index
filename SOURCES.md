@@ -27,8 +27,6 @@ Sources consultées le 15 mai 2026 pour la première série d'images :
 - [Steven Holl Architects - Chapel of St. Ignatius](https://www.stevenholl.com/projects/st-ignatius-chapel)
 - [The Menil Collection - Cy Twombly Gallery](https://www.menil.org/campus/cy-twombly-gallery)
 - [Wikimedia Commons - Riehen - Fondation Beyeler](https://commons.wikimedia.org/wiki/File:Riehen_-_Fondation_Beyeler.jpg)
-- [Wikimedia Commons - Hagia Sophia (228968325)](https://commons.wikimedia.org/wiki/File:Hagia_Sophia_(228968325).jpeg)
-- [Wikimedia Commons - Mezquita de Córdoba desde el aire](https://commons.wikimedia.org/wiki/File:Mezquita_de_C%C3%B3rdoba_desde_el_aire_(C%C3%B3rdoba,_Espa%C3%B1a).jpg)
 - [Wikimedia Commons - Notre Dame de Chartres](https://commons.wikimedia.org/wiki/File:Notre_Dame_de_Chartres.jpg)
 
 Sources consultées le 16 mai 2026 pour la deuxième série d'images :
@@ -501,13 +499,7 @@ Sources de cadrage utilisées pour stabiliser les rubriques :
 - [The High Line — Nature in the City, vent, température et plantations](https://files.thehighline.org/pdf/2025_Nature_in_the_City.pdf#page=10).
 - [Herzog & de Meuron — Rôle thermique des gabions de basalte](https://www.herzogdemeuron.com/projects/137-dominus-winery/).
 
-## Équipements de proximité et lieux de travail, six nouvelles références
-
-### Complexe communautaire Hikma
-
-- [Studio Chahar — programme et équipe du complexe Hikma](https://studiochahar.com/hikma-complex/).
-- [Holcim Foundation — entretien avec Mariam Issoufou sur la reconversion](https://awards.holcimfoundation.org/past-winners/hikma-complex).
-- [Mariam Issoufou Architects — dossier du complexe et photographies](https://www.mariamissoufou.com/3-hikma).
+## Équipements de proximité et lieux de travail
 
 ### Bibliothèque de Muyinga
 
@@ -537,3 +529,126 @@ Sources de cadrage utilisées pour stabiliser les rubriques :
 
 - [Fondation Jan Michalski — toiture, bibliothèque et construction des cabanes](https://fondation-janmichalski.com/en/fondation).
 - [Fondation Jan Michalski — fonction et conception des résidences](https://fondation-janmichalski.com/fr/residences).
+
+## Précisions sur les parcours, les matériaux et les vues
+
+- [Phillips Exeter Academy — conception et matériaux de la bibliothèque](https://exeter.edu/library-design/).
+- [Phillips Exeter Academy — atrium, rayonnages et postes de lecture en chêne](https://exeter.edu/a-beacon-for-exeter/).
+- [Stiftung Bauhaus Dessau — mur-rideau des ateliers et liaison entre les ailes](https://bauhaus-dessau.de/en/venues/bauhaus-building/).
+- [Docomomo Finland — cour, bibliothèque et charpente de la salle du conseil à Säynätsalo](https://en.docomomo.fi/projects/saynatsalo-town-hall/).
+- [National Park Service — pavillon vitré et cylindre de brique de la Glass House](https://npgallery.nps.gov/GetAsset/1634a249-bec8-44e1-9ddd-ef6747cf6c04/#page=4).
+- [Diputació de Barcelona — matériaux, couleurs et circulations de Walden 7](https://patrimonicultural.diba.cat/index.php/element/walden-7).
+
+## Centres de formation, d’exposition et de rassemblement
+
+### Friendship Centre
+
+- [Aga Khan Development Network — digue, cours et bassins du centre de formation](https://the.akdn/akdn/akdn/en/how-we-work/our-agencies/aga-khan-trust-culture/akaa/friendship-centre).
+- [Aga Khan Award for Architecture — dossier architectural sur Archnet](https://s3.amazonaws.com/media.archnet.org/system/publications/contents/10678/original/DTP103063.pdf#page=1).
+
+### Centre d’interprétation de Mapungubwe
+
+- [Peter Rich Architects — parcours dans la pente et salles sous les voûtes](https://www.peterricharchitects.com/mapungubwe-interpretation-centre).
+- [MIT Masonry Research — mise au point des voûtes et des carreaux de terre stabilisée](https://web.mit.edu/masonry/projects/projects_mapungubwe.html).
+
+### Thread
+
+- [Toshiko Mori Architect — ateliers, toiture inversée et ventilation](https://tmarch.com/thread).
+- [Josef and Anni Albers Foundation — résidence d’artistes et usages de l’eau de pluie](https://www.albersfoundation.org/foundation/residencies/thread).
+- [Architectural Record — cheminement de l’eau du chaume aux citernes](https://www.architecturalrecord.com/articles/7998-thread-artists-residence-amp-cultural-center).
+
+### Te Kura Whare
+
+- [Jasmax — structure en bois et fabrication collective des briques de terre](https://jasmax.com/projects/te-kura-whare).
+- [Living Future — ventilation naturelle, récupération de chaleur et inertie thermique](https://living-future.org/case-studies/te-kura-whare/).
+- [Living Future — usages des espaces communs et inscriptions dans les murs](https://living-future.org/case-studies/te-kura-whare-2/).
+
+## Confort des chambres, acoustique et parcours
+
+- [Window Research Institute — fenêtre à double châssis de la chambre](https://madoken.jp/en/series/39609/).
+- [CMAJ — chambres et lavabos du sanatorium](https://pmc.ncbi.nlm.nih.gov/articles/PMC2917967/).
+- [Centre Pompidou — implantation dans la carrière et câbles du stade de Braga](https://www.centrepompidou.fr/en/ressources/oeuvre/cg4Xgb).
+- [Ville de Braga — paroi de carrière et ouverture vers la vallée](https://www.cm-braga.pt/en/1201/conhecer/historia-e-patrimonio/outros-espacos-patrimoniais-relevantes/item/item-1-678).
+- [Casa da Música — salle Suggia et aménagements acoustiques](https://casadamusica.com/en/space/).
+- [EUmies Awards — implantation des bassins et transformation après les Jeux](https://eumiesawards.com/heritageobject/london-aquatics-centre/).
+- [Guggenheim Bilbao — atrium, passerelles et galeries](https://www.guggenheim-bilbao.eus/en/the-building/inside-the-museum).
+- [Guggenheim Bilbao — lanterneau de l’atrium et parcours extérieur](https://www.guggenheim-bilbao.eus/en/the-building/outside-the-museum).
+
+## Nouvelles références sur les repères, le réemploi et les transitions
+
+### École Hazelwood
+
+- [Alan Dunlop — école Hazelwood et besoins des élèves](https://www.alandunloparchitects.com/work/selected-work/hazelwood-school).
+- [OCDE — projet, matériaux et année de réalisation](https://www.oecd.org/content/dam/oecd/en/publications/reports/2011/09/designing-for-education_g1g137f1/9789264112308-en.pdf#page=94).
+- [Université du Manitoba — étude du mur tactile et des fenêtres hautes](https://mspace.lib.umanitoba.ca/bitstream/handle/1993/33371/jones_emily.pdf#page=90).
+
+### Kamikatsu Zero Waste Center WHY
+
+- [Hiroshi Nakamura & NAP — structure de cèdre et menuiseries récupérées](https://www.nakam.info/en/works/kamikatsu0/).
+- [Gouvernement du Japon — façades de réemploi et programme du centre](https://www.japan.go.jp/kizuna/2021/04/zero-waste_world.html).
+
+### Kangiata Illorsua – Centre du fjord glacé d’Ilulissat
+
+- [Kangiata Illorsua — structure et matériaux du centre](https://isfjordscentret.gl/en/about-us/architecture/).
+- [EUmies Awards — toiture accessible reliée au réseau de sentiers](https://eumiesawards.com/heritageobject/ilulissat-icefjord-centre/).
+- [Visit Greenland — ouverture en 2021 et promenade sur le toit](https://visitgreenland.com/activities/ilulissat-icefjord/).
+
+## Photographies ajoutées au corpus
+
+- [Sala Beckett – Obrador Internacional de Dramatúrgia — Herodotptlomeu, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Sala_Beckett_-_Pere_IV.jpg).
+- [Maison de l’écriture – Fondation Jan Michalski — MHM55, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fondation_Jan_Michalski-09.jpg).
+- [Friendship Centre — Afifa Afrin, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Friendship_Centre_Gaibandha%2C_December_2016_09.jpg).
+- [Kamikatsu Zero Waste Center WHY — Sorrysorry, CC0 1.0](https://commons.wikimedia.org/wiki/File:Kamikatsucho-zero-waste-center.jpeg).
+- [Kangiata Illorsua – Centre du fjord glacé d’Ilulissat — Christoph Strässler, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Ilulissat_Isfjordscenter%2C_Greenland_(54067577094).jpg).
+- [École Hazelwood — Mark Hogan, CC BY-NC-SA 2.0](https://www.flickr.com/photos/markhogan/5040472338/).
+- [Parc éducatif Saberes Ancestrales — Taller Síntesis, compte du projet, CC BY-NC-SA 2.0](https://www.flickr.com/photos/41252468@N02/14091405658/).
+- [Te Kura Whare — Stefan Marks, CC BY-NC-ND 2.0](https://www.flickr.com/photos/stefan_marks/50347802781/).
+- [Cy Twombly Gallery — Keith Ewing, CC BY-NC 2.0](https://www.flickr.com/photos/kewing/5129415287/).
+- [Fondation Louis Vuitton — Gerda Arendt, CC0 1.0](https://commons.wikimedia.org/wiki/File:View_of_Paris_from_Fondation_Louis_Vuitton.jpg).
+- [Therme Vals — p2cl, CC BY-SA 2.0](https://commons.wikimedia.org/wiki/File:Therme_Vals_wall_structure%2C_Vals%2C_Graub%C3%BCnden%2C_Switzerland_-_20040530.jpg).
+- [Centre Pompidou — Todor Atanassov, Réutilisation libre déclarée par Vassia Atanassova](https://commons.wikimedia.org/wiki/File:Paris_in_1981_-_Place_Georges-Pompidou.jpg).
+
+## Galeries à consulter sur les sites sources
+
+- [Chapelle Notre-Dame du Haut](https://sites-le-corbusier.org/en/oeuvres/chapelle-notre-dame-du-haut-ronchamp/).
+- [Unité d'habitation de Marseille](https://lecorbusier-worldheritage.org/en/unite-habitation/).
+- [Bibliothèque de Muyinga](https://www.archdaily.com/467129/library-of-muyinga-bc-architects).
+- [The Arc at Green School](https://www.atelierone.com/green-school-gymnasium).
+- [Centre d’interprétation de Mapungubwe](https://www.peterricharchitects.com/mapungubwe-interpretation-centre).
+- [Thread – Résidence d’artistes et centre culturel](https://iwan.com/portfolio/sinthian-center-senegal/).
+
+## Dispositifs d’ambiance et parcours dans sept fiches existantes
+
+- [Salk Institute — visite de la cour, travertin et circuit de l’eau](https://www.salk.edu/about/visiting-salk/virtual-architecture-tour/).
+- [Inside Salk — citerne d’eau de pluie et puits de lumière des laboratoires](https://inside.salk.edu/fall-2026/tim-ball-and-the-facilities-services-team-maintaining-the-life-of-the-institute/).
+- [Tarek Atoui, entretien — réverbération et choix des instruments dans la salle des turbines](https://www.artnewspaper.fr/2026/10/29/tarek-atoui-je-vois-la-turbine-hall-comme-un-vaisseau-sonore).
+- [EPFL — bibliothèque, zones de lecture sur les pentes et salles de travail en groupe](https://www.epfl.ch/campus/visitors/wp-content/uploads/2019/02/ENGLISH-Kit2012.pdf#page=3).
+- [Louvre-Lens — ancien site minier, aluminium anodisé et vitrages](https://www.louvrelens.fr/le-louvre-lens/architecture-et-parc/).
+- [Louvre-Lens — façades vitrées du pavillon, vues sur le parc et les terrils](https://www.louvrelens.fr/le-louvre-lens/les-espaces/pavillon-de-verre/).
+- [Université d’art de Tama — répartition du rez-de-chaussée et de l’étage](https://libopac.tamabi.ac.jp/drupal/ja/hachioji/feature/composition).
+- [Université d’art de Tama — éclairage et diffusion d’air par le plancher](https://libopac.tamabi.ac.jp/drupal/en/hachioji/feature/facilities).
+- [JICA — coupe et composition des arches d’acier enrobées de béton](https://openjicareport.jica.go.jp/pdf/12182440_02.pdf#page=18).
+- [Seattle Public Library — salle de lecture, plafond absorbant et rampe des collections](https://www.spl.org/Seattle-Public-Library/documents/transcriptions/tours/Central-Library-Audio-Tour.pdf#page=7).
+
+## Nouvelles références 131 à 150
+
+- **Maison Rietveld–Schröder**. [source 1](https://www.rietveldschroderhuis.nl/en/explore/biography-of-the-house), [source 2](https://www.centraalmuseum.nl/en/collection/12589-maquette-rietveld-schroderhuis-gerrit-rietveld). Photo de Picture by Hay Kranen / CC-BY sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rietveld_Schr%C3%B6derhuis_HayKranen-20.JPG), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
+- **Église de Bagsværd**. [source 1](https://www.bagsvaerdkirke.dk/in-english/architecture/utzons-article), [source 2](https://dac.dk/en/magazine/places/bagsvaerd-church-2). Photo de Erik Christensen sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_Church_interior_July_2007.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- **Le Diamant noir – Bibliothèque royale**. [source 1](https://www.shl.dk/en/work/the-royal-library), [source 2](https://www.kb.dk/en/visit-us/black-diamond-copenhagen/about-building), [source 3](https://img.kb.dk/export/sites/kb_dk/da/kb/downloadfiler/factsheet_BlackDiamond.pdf#page=2). Photo de Jeroen Pulles sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SHL_-_Black_Diamond.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+- **Neues Museum**. [source 1](https://davidchipperfield.com/projects/neues-museum), [source 2](https://www.smb.museum/en/museums-institutions/museum-fuer-vor-und-fruehgeschichte/online-offers/detail/portrait-of-the-neues-museum/). Photo de Ismoon sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Neues_Museum,_Berlin._2016-08.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Palau de la Música Catalana**. [source 1](https://www.palaumusica.cat/en/the-history-of-the-palau-de-la-musica_1671659), [source 2](https://www.arquitecturacatalana.cat/en/works/palau-de-la-musica-catalana). Photo de Elena.laps sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Skylight_and_ceiling_at_Palau_de_la_m%C3%BAsica_catalana.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Musée national de l’histoire et de la culture afro-américaines**. [source 1](https://www.si.edu/newsdesk/factsheets/design-and-construction), [source 2](https://cms-collaborative.com/project/national-museum-african-american-history-culture/), [source 3](https://www.architecturalrecord.com/articles/11964-national-museum-of-african-american-history-and-culture). Photo de Adam Jones from Kelowna, BC, Canada sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Detail_of_Facade_of_National_Museum_of_African_American_History_and_Culture_-_Washington_-_DC_-_USA_(46978916824).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
+- **Pavillon Quadracci – Milwaukee Art Museum**. [source 1](https://mam.org/info/architecture/quadracci-pavilion/), [source 2](https://mam.org/visit/burke-brise-soleil/), [source 3](https://mam.org/visit/windhover-hall/). Photo de Nicholas Hartmann sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012_Milwaukee_Art_Museum.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Getty Center – Jardin central**. [source 1](https://www.getty.edu/visit/center/top-things-to-do/architecture/), [source 2](https://www.getty.edu/press/pdfs/Getty-Center_Visitor_Experience.pdf#page=2). Photo de brewbooks from near Seattle, USA sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Flickr_-_brewbooks_-_The_Central_Garden,_Getty_Center.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
+- **Fort Worth Water Gardens**. [source 1](https://www.fortworthtexas.gov/departments/parks/parks-and-trails/fort-worth-water-gardens), [source 2](https://www.tclf.org/landscapes/fort-worth-water-garden). Photo de j2003af sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fort_Worth_Water_Gardens_Active_Pool1_-_panoramio.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- **Glass Pavilion du Toledo Museum of Art**. [source 1](https://www.archdaily.com/54199/glass-pavilion-at-the-toledo-museum-of-art-sanaa-pritzker-prize-2010), [source 2](https://projects.pilkington.com/usa/show/3732/Glass-Pavilion-at-the-Toledo-Museum-of-Art.aspx). Photo de Kiko 2709 / Adam C Nelson sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Interior_del_Glass_Pavilion.jpg), [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/).
+- **Bibliothèque Beinecke**. [source 1](https://beinecke.library.yale.edu/beinecke/about-us/history-and-architecture), [source 2](https://www.som.com/projects/yale-university-beinecke-rare-book-and-manuscript-library/). Photo de Jdbrandt at English Wikipedia sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BeineckeInterior.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0).
+- **Chapelle Thorncrown**. [source 1](https://www.thorncrown.com/architecture), [source 2](https://www.thorncrown.com/about). Photo de EEJCC sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Thorncrown_Chapel_interior.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Musée de la Ruhr – ancienne laverie de Zollverein**. [source 1](https://ruhrmuseum.de/en/locations/locations-at-zollverein/ruhr-museum-in-the-coal-washing-plant/), [source 2](https://www.zollverein.de/zollverein-unesco-world-heritage-site/history/). Photo de Martin Falbisoner sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rolltreppe_Zeche_Zollverein.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- **Bibliothèque Vasconcelos**. [source 1](https://mexicocity.cdmx.gob.mx/venues/vasconcelos-library/), [source 2](https://architecture-history.org/library/AJ/Biblioteca%20Vasconcelos.pdf#page=6). Photo de Jorge Mendoza sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Estanter%C3%ADa_de_la_Biblioteca_Vasconcelos.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- **Musée national d’anthropologie de Mexico**. [source 1](https://lugares.inah.gob.mx/es/pagina-de-elemento/1988), [source 2](https://www.inah.gob.mx/foto-del-dia/el-paraguas-emblema-arquitectonico-del-museo-nacional-de-antropologia). Photo de Ideasbasicas sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuente_Paraguas.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Galerie Vittorio Emanuele II**. [source 1](https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00142/), [source 2](https://www.italia.it/en/lombardy/milan/vittorio-emanuele-ii-gallery). Photo de C messier sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Galleria_Vittorio_Emanuele_II_2382.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Observatoire à oiseaux Tij**. [source 1](https://www.rau.eu/nl/portfolio/het-nest/), [source 2](https://www.archdaily.com/915456/tij-observatory-ro-and-ad-architecten). Photo de G.Lanting sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vogelobservatorium_Tij_P1370026.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).
+- **Centre de la mer des Wadden**. [source 1](https://dac.dk/en/magazine/places/wadden-sea-centre-in-ribe-389), [source 2](https://eumiesawards.com/heritageobject/wadden-sea-centre/), [source 3](https://www.vadehavscentret.dk/en/exhibition/about-the-wadden-sea-center/). Photo de Hjart sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vadehavscentret_2020_1.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Fogo Island Inn**. [source 1](https://fogoislandinn.ca/our-inn/our-radical-approach/architecture-design/), [source 2](https://www.archdaily.com/441419/fogo-island-inn-saunders-architecture), [source 3](https://www.architecturalrecord.com/articles/5826-on-the-edge-of-the-world), [source 4](https://www.azuremagazine.com/article/todd-saunders-breathtaking-fogo-island-inn/). Photo de Paul Asman and Jill Lenoble sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fogo_Island_Inn_(33878935285).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+- **Cimetière-parc d’Igualada**. [source 1](https://www.arquitecturacatalana.cat/en/works/cementiri-nou-digualada), [source 2](https://cpinos.com/porfolio/cementerio-de-igualada/). Photo de Jordiferrer sur [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nou_cementiri_d%27Igualada_-_2014_-_03.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

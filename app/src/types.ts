@@ -38,6 +38,7 @@ export interface ReferenceRecord {
     tag_labels?: Partial<Record<string, string>>;
   };
   image?: ReferenceImage;
+  photo_gallery_url?: string;
 }
 
 export interface ReferenceImage {

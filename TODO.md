@@ -101,6 +101,8 @@
 - [ ] Ajouter dans l'interface un indicateur de nombre de sources et de niveau de confiance par référence.
 - [x] Rédiger les phrases des 120 références et préciser les expressions d’ambiance dans les fiches et les filtres.
 - [x] Ajouter six projets moins présents dans le corpus, avec expressions situées et sources par fiche.
+- [x] Préciser les parcours, matériaux et vues de six fiches existantes et ajouter quatre centres de formation, d’exposition et de rassemblement.
+- [x] Préciser cinq fiches sur le confort, l’acoustique et les parcours, et ajouter quatre projets sur les repères tactiles, le réemploi, le parcours sur le toit et l’accès à une salle de prière.
 - [ ] Valider les retraits proposés dans [la relecture du vocabulaire](research/13-relecture-du-vocabulaire.md).
 - [ ] Ajouter un champ de score : fréquence de citation, autorité de la source, pertinence pédagogique.
 - [ ] Décider si le prototype doit rester statique ou évoluer vers React/Next.js.
@@ -108,6 +110,11 @@
 - [ ] Définir le workflow de validation pour intégrer les exports d'annotations expertes dans les fichiers `data/`.
 - [ ] Définir les vrais rôles de comptes pour les annotations : auteur, expert, modérateur et administrateur.
 - [ ] Ajouter des citations courtes sourcées pour justifier les tags.
+
+- [x] Approfondir sept fiches existantes sur les parcours, les dispositifs lumineux, l’eau et l’acoustique.
+- [x] Retirer les quatre fiches incluant une mosquée et intégrer dix photographies vérifiées.
+- [x] Porter le corpus à 150 références. Les 20 nouvelles fiches ont chacune une description d’ambiance, des sources et une photo sous licence ouverte.
+- [ ] Compléter les six photographies pour lesquelles les fiches renvoient à une galerie externe (voir IMAGE_RIGHTS_AUDIT.md).
 
 ## Questions Ouvertes
 

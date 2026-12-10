@@ -536,7 +536,19 @@ function renderSourceLink(source: string): string {
 function renderImageCredit(reference: ReferenceRecord): string {
   const image = reference.image;
   const source = normalizeExternalHttpUrl(image?.source_url);
-  if (!image || !source || !isImageDisplayAllowed(image)) return "";
+  if (!image || !source || !isImageDisplayAllowed(image)) {
+    const galleryUrl = normalizeExternalHttpUrl(reference.photo_gallery_url ?? image?.source_url);
+    if (!galleryUrl) return "";
+
+    return `
+      <section class="detail-section image-credit-section">
+        <h3>Photographies</h3>
+        <a class="source-link" href="${escapeAttribute(galleryUrl)}" target="_blank" rel="noopener noreferrer">
+          Voir les photographies du projet
+        </a>
+      </section>
+    `;
+  }
   const licenseUrl = normalizeExternalHttpUrl(image.license_url);
 
   return `
@@ -694,8 +706,9 @@ function renderAtmosphereTile(
       ? `data-src="${escapeAttribute(imageUrl)}"`
       : `src="${escapeAttribute(imageUrl)}"`;
     const loading = deferImage ? "lazy" : "eager";
+    const preserveFrame = reference.image?.rights_status === "limited-license" ? " preserve-image-frame" : "";
     return `
-      <span class="${classes} has-image"${hidden} style="--tone-a:${palette[0]};--tone-b:${palette[1]};--tone-c:${palette[2]};--tone-d:${palette[3]}">
+      <span class="${classes} has-image${preserveFrame}"${hidden} style="--tone-a:${palette[0]};--tone-b:${palette[1]};--tone-c:${palette[2]};--tone-d:${palette[3]}">
         <img ${sourceAttribute} alt="${escapeAttribute(detailAlt)}" loading="${loading}" decoding="async" referrerpolicy="no-referrer" />
       </span>
     `;

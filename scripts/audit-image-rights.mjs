@@ -26,6 +26,7 @@ function sanitizeText(value) {
 }
 
 function parseCommonsTitle(sourceUrl) {
+  if (!sourceUrl) return null;
   const url = new URL(sourceUrl);
   if (url.hostname !== commonsHost) return null;
 
@@ -41,13 +42,36 @@ function normalizeLicenseUrl(value) {
   return licenseUrl;
 }
 
-function classifyNonCommonsImage(reference) {
+async function classifyNonCommonsImage(reference) {
   const sourceUrl = reference.image?.source_url || "";
   let host = "";
   try {
     host = new URL(sourceUrl).hostname;
   } catch {
     host = "";
+  }
+
+  if (host === "www.flickr.com") {
+    const response = await fetch(sourceUrl, { signal: AbortSignal.timeout(15_000) });
+    if (!response.ok) {
+      throw new Error(`Vérification Flickr impossible pour ${reference.id} (HTTP ${response.status}).`);
+    }
+
+    const page = await response.text();
+    const license = normalizeLicenseUrl(reference.image?.license_url);
+    const licenseLink = page.match(/<a href="([^"]+)"[^>]*rel="license [^"]*"/i)?.[1];
+    if (license.startsWith("https://creativecommons.org/licenses/") && licenseLink?.startsWith(license)) {
+      return {
+        id: reference.id,
+        name: reference.name,
+        host,
+        status: reference.image.rights_status,
+        license: reference.image.license,
+        license_url: license,
+        author: reference.image.author,
+        issue: reference.image.rights_note
+      };
+    }
   }
 
   if (host === "whc.unesco.org") {
@@ -124,15 +148,14 @@ async function fetchCommonsMetadata(references) {
   return metadata;
 }
 
-function applyRightsMetadata(reference, commonsRecord) {
+function applyRightsMetadata(reference, commonsRecord, nonCommons) {
   if (!reference.image) return;
 
   if (commonsRecord) {
     reference.image.rights_status = "open-license";
     if (commonsRecord.author) {
       reference.image.author = commonsRecord.author;
-    } else {
-      delete reference.image.author;
+    } else if (!reference.image.author) {
       reference.image.rights_note = "Auteur non renseigné dans les métadonnées Commons ; vérifier la page source avant réutilisation avancée.";
     }
 
@@ -141,7 +164,8 @@ function applyRightsMetadata(reference, commonsRecord) {
     return;
   }
 
-  const nonCommons = classifyNonCommonsImage(reference);
+  if (!nonCommons) return;
+
   reference.image.rights_status = nonCommons.status;
   reference.image.rights_note = nonCommons.issue;
 
@@ -158,6 +182,7 @@ async function main() {
 
   for (const reference of dataset.references) {
     const commonsRecord = commonsMetadata.get(reference.id);
+    const nonCommons = reference.image && !commonsRecord ? await classifyNonCommonsImage(reference) : null;
     if (commonsRecord) {
       commonsRecords.push({
         id: reference.id,
@@ -165,12 +190,12 @@ async function main() {
         source_url: reference.image?.source_url,
         ...commonsRecord
       });
-    } else if (reference.image) {
-      nonCommonsRecords.push(classifyNonCommonsImage(reference));
+    } else if (nonCommons) {
+      nonCommonsRecords.push(nonCommons);
     }
 
     if (writeMetadata) {
-      applyRightsMetadata(reference, commonsRecord);
+      applyRightsMetadata(reference, commonsRecord, nonCommons);
     }
   }
 
@@ -182,11 +207,15 @@ async function main() {
 
   const report = {
     totalReferences: dataset.references.length,
+    withoutEmbeddedPhoto: dataset.references
+      .filter((reference) => !reference.image || reference.image.rights_status === "needs-permission")
+      .map((reference) => reference.id),
     commons: {
       count: commonsRecords.length,
       byLicense,
       problematic: commonsRecords.filter(
-        (record) => record.missing || !record.license || /non.?free|fair use|copyrighted/i.test(`${record.license} ${record.usage_terms}`)
+        (record) => record.missing || !record.license ||
+          /non.?free|fair use|copyrighted(?! free use)/i.test(`${record.license} ${record.usage_terms}`)
       ),
       attributionRequired: commonsRecords.filter((record) => record.attribution_required).length,
       missingAuthor: commonsRecords.filter((record) => record.attribution_required && !record.author)
